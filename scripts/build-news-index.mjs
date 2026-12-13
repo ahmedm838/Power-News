@@ -109,6 +109,12 @@ const PREFERRED_SITES = [
   ["alarabiya.net", "ar", ""],
 ];
 
+// Direct WordPress feeds. `name` must match the outlet's name in Google News so
+// the same story from both routes is recognised as one.
+const DIRECT_FEEDS = [
+  { site: "powernews.cc", url: "https://powernews.cc/?feed=rss2", name: "جريدة باور نيوز الاخبارية", locale: "ar" },
+];
+
 const SITE_QUERY = {
   ar: `(الكهرباء OR "محطة توليد" OR "الطاقة المتجددة" OR "الطاقة الشمسية" OR "طاقة الرياح" OR عدادات OR النفط OR الغاز)`,
   en: `(electricity OR "power plant" OR grid OR renewable OR solar OR wind OR meter OR oil OR gas OR LNG)`,
@@ -151,6 +157,17 @@ const FEEDS = [
     directUrl: directUrl || "",
     limit: 40,
   })),
+
+  // Outlets' own RSS feeds, read in addition to their Google News search,
+  // because Google News indexes only part of what these sites publish.
+  ...DIRECT_FEEDS.map(({ site, url, name, locale }) => ({
+    query: `${site} (direct RSS)`,
+    locale,
+    site,
+    directUrl: url,
+    sourceName: name,
+    limit: 40,
+  })),
 ];
 
 function feedUrl(feed, edition) {
@@ -189,6 +206,9 @@ function cleanText(value = "") {
 function readSource(itemXml, feed) {
   if (feed.directUrl && feed.site === "egelectricgate.com") {
     return { name: "بوابة أخبار كهرباء مصر", url: "https://www.egelectricgate.com/" };
+  }
+  if (feed.directUrl && feed.sourceName) {
+    return { name: feed.sourceName, url: `https://${feed.site}/` };
   }
   const match = itemXml.match(/<source(?:\s+url="([^"]*)")?>([\s\S]*?)<\/source>/i);
   return {
