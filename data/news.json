@@ -1,34 +1,702 @@
 {
-  "generatedAt": "2026-12-20T21:42:18.306Z",
-  "successfulFeeds": 129,
+  "generatedAt": "2026-12-21T05:48:20.717Z",
+  "successfulFeeds": 130,
   "totalFeeds": 130,
-  "failedFeeds": 1,
+  "failedFeeds": 0,
   "byRegion": {
-    "UAE": 103,
-    "iraq": 90,
-    "egypt": 451,
-    "israel": 17,
-    "syria": 18,
+    "UAE": 107,
+    "saudi arabia": 304,
     "qatar": 27,
-    "kuwait": 68,
-    "sudan": 9,
-    "iran": 84,
-    "morocco": 56,
-    "mauritania": 17,
-    "algeria": 75,
-    "jordan": 81,
-    "oman": 38,
-    "saudi arabia": 297,
-    "libya": 45,
-    "tunisia": 64,
-    "mena": 52,
+    "iraq": 93,
+    "mena": 54,
+    "iran": 86,
+    "morocco": 60,
+    "egypt": 445,
     "turkey": 30,
+    "syria": 17,
+    "israel": 16,
+    "kuwait": 69,
+    "sudan": 8,
+    "mauritania": 16,
+    "algeria": 66,
+    "jordan": 79,
+    "oman": 38,
+    "libya": 42,
     "lebanon": 22,
+    "tunisia": 53,
     "bahrain": 7,
-    "yemen": 43,
+    "yemen": 42,
     "palestine": 23
   },
   "articles": [
+    {
+      "title": "Mubadala Energy makes final investment decision on Indonesian gas project - The National",
+      "description": "Mubadala Energy makes final investment decision on Indonesian gas project The National",
+      "content": "Mubadala Energy makes final investment decision on Indonesian gas project The National",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd1NpU2NzUy15M1VkWmU3N0RhVTNkMU5Qal82Nl9KNVg0RlNXd0gzUi00WWJ3OVJvcTFmQUFobEtmVW95U1BsMkRtNU9GSk1udjZvcERhY1l6R09zY0hTQW1PalF1SUF6SzBIeEZaMHRWOG4ydHJDN3ozOUxDUGJmMUh5eGxrU3czSGtlNlFHRUM0eFgwcnR6c0t0S0hLbm1zTjhrZTFheUlObFFlaU5vWEVJcUx0VjZ4Y0t0SFJyQnpNdWZmVGVBNnRBdXhGZw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:41:29.000Z",
+      "source": {
+        "name": "The National",
+        "url": "https://www.thenationalnews.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "UAE"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "thenationalnews.com"
+    },
+    {
+      "title": "ريسوت للإسمنت تعلن عن تسوية الالتزامات المالية مع شركة الغاز المتكاملة - Argaam",
+      "description": "ريسوت للإسمنت تعلن عن تسوية الالتزامات المالية مع شركة الغاز المتكاملة Argaam",
+      "content": "ريسوت للإسمنت تعلن عن تسوية الالتزامات المالية مع شركة الغاز المتكاملة Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTjBjQ2RETkRaaWpmZTBSN19XY21JRDNiSU1NbmEzMW5GTHhtazRCZ014blhkd2NUcjQ0SE84VXI1NEpzalFJbVdTMUc4eVJTYktiQmhqTzlRcE1JRnZ4UUd4VThUZ29nZmc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:32:00.000Z",
+      "source": {
+        "name": "Argaam",
+        "url": "https://www.argaam.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "argaam.com"
+    },
+    {
+      "title": "اقتصادي / ارتفاع أسعار النفط وبرنت يسجّل 90.50 دولارًا للبرميل - وكالة الأنباء السعودية",
+      "description": "اقتصادي / ارتفاع أسعار النفط وبرنت يسجّل 90.50 دولارًا للبرميل وكالة الأنباء السعودية",
+      "content": "اقتصادي / ارتفاع أسعار النفط وبرنت يسجّل 90.50 دولارًا للبرميل وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5GaDFrT044dVFUOGh2d1EyT0Fpd1NleS1TWW5YWlFwWWR5X2pGTDV0QTNBYnFXTGRKQy1QWktSTjY?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:11:40.000Z",
+      "source": {
+        "name": "وكالة الأنباء السعودية",
+        "url": "https://spa.gov.sa"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "spa.gov.sa"
+    },
+    {
+      "title": "وزير الاستثمار والتجارة والصناعة الأوزبكي في حوار مع \"الشرق\": أجندة تعاون واسعة مع قطر بقطاعات الطاقة والبنية التحتية - جريدة الشرق",
+      "description": "وزير الاستثمار والتجارة والصناعة الأوزبكي في حوار مع \"الشرق\": أجندة تعاون واسعة مع قطر بقطاعات الطاقة والبنية التحتية جريدة الشرق",
+      "content": "وزير الاستثمار والتجارة والصناعة الأوزبكي في حوار مع \"الشرق\": أجندة تعاون واسعة مع قطر بقطاعات الطاقة والبنية التحتية جريدة الشرق",
+      "url": "https://news.google.com/rss/articles/CBMi8AZBVV95cUxQRUc2UVcxLUF2NjJqU1g5d3dMS3kzNE9OeXBYNlkzeTA2TXpxcDluMDVBTjdJZzlRaHhjbTY2Y3hZbE9zR2U3NXNNbmhhaUctclJjbU5TWmlHVWtULW8xSHQ5Tzd3enpVTWtOcV9sVVhoTTVlVDNKaEZOS0V1ZWpSbnFuUG9PNFNneFZWZDJTUG1iWk1lRkFfSHVCZEh5b1JIeGV2NjRZMFI0RmxfSmRkR01SNXNoR09penJQTFRERElQUkNEdGtPeTVLTHlTWE5RT2VsX1BjaTZqS3lVSm1JUjl3VVhKZ1RlM2tWNERsQjJYT185VmlfVWpTX1hMRmRydmlBeWw2QUpkS2o3UFB2RDZnMGkydWNPT2txckhsendacFBhbndMWVNVSzZleUJHUEVKTU9vS2ZpaG9fOVdtZ2V2azhiZlN1OHBacjl2aHJSQlJuU2k5c0F6WmNjRi1QYUhxZHJWX3NYN3FrNnFiMWYwRDdLZ3Z1Rl9XQ3lhS1d4WWo5N3B1R3pJQzVVeVhla25JS3VZQ1p2R0RyTG1RUG1zQVFmRHNKNnVCb24wQjgxZjdFLW0yOGk4SXo0SVJFM1dXb3BpcEwxNUhoaHNqeTl5Q2VSSjhzcHdiNmpEWjE4VGZlOW5kVVdjM3pObTE5eEJrOW1SUDlEcU4xRHJ5dlJ5VkdxTEdaNEE0ZVNFN08xck9lYmxMNV9UaHc4NmwtVURwYnRlMTM4S0M1RklqckotajF4VEJzb1B0dmJraWFSUEoxakVzR1JNX05EWDJXOHRrTnlhMGJWRjRwZnJZdGtpejY5aWtPRUJkV1BUMHYxbWhVMTFjYld1SlR2VEs1WGpWY0RjVnAzeGNLZ2JqMW14WWVwUnhmRWZDMnpkd1hJLWlNdEpreTRpSmZIY1Y0X0pLQWlQNzFjck9oMUVybVdLVzZ2SVNHeHJNV1B2a3hpQmQwbTFqSWV6eS1CTXU4aDdXYzJmSUtYcHU3V0RZbnZQODR5cUFqT1ZQLWNmSFg5Sjd1ZjlSNXhHdlBhdklqZ2VacjE2QS1uNTlvVDRrYUtMZk94cUJ5ZWZDMEttVC14eGRiRFQ5Rl9qRUdieEROQVozR0dwemNBTm1mS2ZDSTczdmdjeWQyTmozcU5iU3FqcFVKbkowdEZpMHUzM1Z0?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:03:45.000Z",
+      "source": {
+        "name": "جريدة الشرق",
+        "url": "https://al-sharq.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "qatar"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
+      "title": "الكهرباء: لا زيادة في التعرفة » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "description": "الكهرباء: لا زيادة في التعرفة » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "content": "الكهرباء: لا زيادة في التعرفة » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBadWZFZXF2VkJQSl9RQm1NWTRyLVZwWjRtN2h5MWptMldjRDAwRWZTaF9oSHRIRFh0ZFNMeFlVdnRoNS1KV3VFLTR3bDY?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:01:17.000Z",
+      "source": {
+        "name": "وكالة الانباء العراقية (واع)",
+        "url": "https://ina.iq"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "power",
+      "preferredSite": "ina.iq"
+    },
+    {
+      "title": "العراق يمضى بخطة لرفع إنتاج النفط إلى 10 ملايين برميل يومياً - اليوم السابع",
+      "description": "العراق يمضى بخطة لرفع إنتاج النفط إلى 10 ملايين برميل يومياً اليوم السابع",
+      "content": "العراق يمضى بخطة لرفع إنتاج النفط إلى 10 ملايين برميل يومياً اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOZ1Mybm1oWFpVMS1YdEVjeG4tMXVmdkR6T1RJd3dtWThJWUhJZ2NBOUZYd0xBV0N2VFdjc2lZUnYxX0NoQVp3ajFpRW1BcVdmUlZnRFZMWTlHdnJ5ODRudmZEVXlhNWd6bnVGZ2g3U214WFpLWXRUNVc1Z24yMEFOekRGVGpaNXJ0WlMxUURGZDhLQ3ZjM2Y4YkRGdTZpbHE4a2cyaU82SXJOOFdocGdocjExY3VTVGtGNnZ4UThmNUhsUXc5MVdVVmhLM2JWM2JodjRNOC1oVVdVdG9TOUVsR2QyNXlRdlhxZEdGVVNYYnBmeGh3V3lqNE84aHdoZDhyUHI5WGlKUVlhS3o1a2FPaWZkOVQwdzU1Y284VGdOOTJhQzlZc2ZTb3pTbEI5Rk5wNTlqcWhPUHhPZTEzM1pHTzZuM0tudURiQl8xUzlvZ1l2SXYtelZuSl9xSG51ZGlrZnhZMHVSbG1QREhYV1FCRHNlc2NaaEp5Zl85bUJiMWlMUjdISWxRSWtYQVBacFk1cDN5d2p2VVNXOF9CbTM3OGNyeEtORlVoYTdzd0JtTUx2Zmtja3Z2d2tR0gG0A0FVX3lxTFB6OE9hVGNHUHMtLVVscnlRU09VZnRCVUFSemRsMmdpa29NRHozMFRFMEtLbGRJcFhPQTJCN2hEXzl6UE0ydllrUHhVNlRkOUlNd1Jma1k2cm5tNHdYYzFjZFhqSFNBQTJfOEZvQUMxSWFRVDF0dEg4Rk5oTGVtMkRpaU40dWoxcW9RMGF4Z3huRWdsdEF2Y09jcGZVZjRyd3AwSmtjN0hFc05fTU5razZrd2tYTWdxdWFiWTlUaW1admJrMlFLNXR2NDNRSjdhbnJuZFRVS3NlTnpjaDNhemJGa3J5NHFLWjlZbW5vM2ZNQmJFSGd0cWJjWkJGRE5Ednl5MWwyRmcyQkFuQmVDVkIxdFdYTC1NZmV5UEwyYWRYMTZMUVJ1VG9jYUd5SXZqUVhpNW5saURqSzNNZjFiMHlSNUFjb0hVR0txRVdyb2hEZFNCMnVPcWRTdXQ1MWVWaFoycDJaQkYzTjlDUDRLaGZRWFlLWWpROWtid2J5eDYzUEpJQ2NMTlI4TGN0QUpteTJlZjNIYmRiVlJhaTA0YTZCWEowOWFKVWJmNFg3bTJqazQ5QzQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "source": {
+        "name": "اليوم السابع",
+        "url": "https://www.youm7.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "youm7.com"
+    },
+    {
+      "title": "النفط يصعد متأثرا بمخاوف مرتبطة بالإمدادات واستمرار هجمات الشرق الأوسط - صحيفة الخليج",
+      "description": "النفط يصعد متأثرا بمخاوف مرتبطة بالإمدادات واستمرار هجمات الشرق الأوسط صحيفة الخليج",
+      "content": "النفط يصعد متأثرا بمخاوف مرتبطة بالإمدادات واستمرار هجمات الشرق الأوسط صحيفة الخليج",
+      "url": "https://news.google.com/rss/articles/CBMi_gVBVV95cUxQRURYS2M1NFlRMWN6cDhOczdoa0xEemRYZ3lBQ3BQWGladk9ON3lHcnZIa1haRHBUb2tNYVBwcFVpNzJWRmlQYWJ5b3dQQWtocVA1NnByRnBVVXcyU056RVBkWmtMMWVQTVpfRzU2eHpHOWM2SzVMLUtsOEJFblA5LVNUXzVSSFdkVkdEQk1ydEpicmUyRVkzMVByMDZPSHBWZmx5NWh5cEZKNElLU19LcjNnb0dtM1Q0NXhscWExZ3pIV3k5WDJRcU1oeDZjRWlSdFYwa1I3X0JVYjlNRWdjdUZwcFh0WGlDSUJGYjhXeWxzR0xIYUJ2R1UtanpKOVFKTmJFVmtkSXJxVlJQeHJVZURhOUl0SlVYY3JFcHNmX0xKTmRvbFFKb1gxT1REWHhYUDQ1X3F2OHNMdTFobVpfaXJ5dG1MX2FUMmxfZVNzaVZ1bENKd3pfRHpfdUtKTW5PajFJSm5MQzJGR0NyeWR4cmVWRWpIZEVIRGF3UjdfbXBIcE41YjVhMTZCNzZ5STFfVmxxRGVBVTRLVFM1Q3Ixa2d6djdvYTRRYlRvQzZlaWNzb25kR25yOEhLemlzQUpnTXhpQXhBM3VvTEZBR2VhYkVqRjM5YTFpZDhJRGJYc1U0MUdQeGk3c2ZMYWFWMXFjWkR0SUVTN1pUaGlPLURtZWctT2FCWGp6ZEp1SHVYTlBXQnU0d3ZxSmJuU1QzTzRxdW1BSzVQZVFnUm1QVUJPWWhyelZXRjhNQ0hhRGpKb252VjZGeGpLVy1VUjRGUEFqLVZiMFlDYzgybEIxMDFRM213U0FXMnRxaUZITmswQWF1ME9PTTRhbWtkNUV5MEhBNnJLLXRvN25WZHR6QU5ScHFrU0lQTFkzRlpNQUtpOUVGX25jdTBZRzVfWEFZdnNqSG5IWE5xWjBEWFZsY2FySzY0azVMNkM5TjFzQTV6R1lZVXhQQnk2UjFEeS11UXBWcklvQ3VEU1NFTlB6TzkxYlVsLXNPM3pUNl96S1Fn?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:51:07.000Z",
+      "source": {
+        "name": "صحيفة الخليج",
+        "url": "https://www.alkhaleej.ae"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "mena"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "alkhaleej.ae"
+    },
+    {
+      "title": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns - Gulf News",
+      "description": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns Gulf News",
+      "content": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaElIektGbzllOTJXaVd4TXdzdWRpZzJxcnVCZHJ6d3BGRTEwWkJaOVF5RmwxLWd4QUtDLXN2TzFiNjF4Q3FINnkxeE9NanByV19naFBsVUVPR0RxS2ZSREZOX1BUcUFtS1FPZUZpT2FaVmxmTDZ2dkZXblVLSU1kc2FPR1Y1ZmI0LVRBczJ5V1IzZWFpSmNzY1dlZE45TGlpVkFfbHZqRnVBY2pQTExtcWVBNThFck4wT29mNWNaOXAyYVQyZGwzVGlrNFlVaFdGTUhFanN0SmZCcWJK0gHvAUFVX3lxTE1ZVjc1TXM5VWR4M0E3UGJtWjdSSnNvcEVtZGVhTmQ5TlVjVHhVWWdoT2dsOUY3MU9fckJ2bkVLQlJfM1M1bHJEVU1wQ3N1OWxkNTN0WEo2alBLUUstX3hSTllMZ2N0ZjBEYmltVnRYYV8tNUdZWjB1LUhaQnZhejUyTEhtbVRpREdyVEw0RlozZWY2bzc1NVRUTUsycUd1ejNBSTU4eE9Ja1Mwek90U1Btd3lBZjczYkg0MzN0ZDFrekJfSWd2SVhjdXREcU9FSHEzb0JUUG9zR2NmQ2RxU2QxeUplUVh1Y0xfWGlaQXR3?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:33:29.000Z",
+      "source": {
+        "name": "Gulf News",
+        "url": "https://gulfnews.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "UAE"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "gulfnews.com"
+    },
+    {
+      "title": "UAE Business: Oil prices rise as Gulf attacks heighten supply fears - Gulf Daily News (Bahrain)",
+      "description": "UAE Business: Oil prices rise as Gulf attacks heighten supply fears Gulf Daily News (Bahrain)",
+      "content": "UAE Business: Oil prices rise as Gulf attacks heighten supply fears Gulf Daily News (Bahrain)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEZuVXQtV21KYVFUMDNNLTNldFJhOGVCdlVjeG45YkdZdTQxcnp0WEVuZTRvbDFEbVdzWFFBcnFPeEhkUFIzN3lHR2J3OFZ6S0taLU5sQmRiQ1VROV9GSklrR3o2TzNWM2RrWVJ6eV81Xy1uUnh5TGNic296UE4zTndTSWhydjFFaGVMNllvVlZkMXNpT216cVFESQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:32:54.000Z",
+      "source": {
+        "name": "Gulf Daily News (Bahrain)",
+        "url": "https://www.gdnonline.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "UAE"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "gdnonline.com"
+    },
+    {
+      "title": "انقطاع الكهرباء يوقف كلمة قيادي بالحرس الثوري الإيراني في طهران - تركيا عاجل",
+      "description": "انقطاع الكهرباء يوقف كلمة قيادي بالحرس الثوري الإيراني في طهران تركيا عاجل",
+      "content": "انقطاع الكهرباء يوقف كلمة قيادي بالحرس الثوري الإيراني في طهران تركيا عاجل",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOU1Y3UlJnMFA1REZtcVpQN2ZWUkVIa0RBUlNBZlktQ2FKM015cDZYc2p0Z21PWHlHeHpraGZnYlFESFpWY2NPVEYtLTFIMFRtdlVFZEF0bndfZ2pIbkpuMTJxaVhJNVdiX0N6NURmQW5ibVI3RUpqVXVkXy1LVTUxN3NOOVNKa1lwSDEzUm9LLU5XZW9GZ2oxZlEyNFVFajNSWExsSTNwN1RLTUFrb0FuNE5GbTdpY2prbjlKc0xic0Y2eVlSWW01TUwtRW1HNmNDSWVkVlMteFJtRG93WW1qaklWbWxBUDFOeWZLaTUzelkwY2RUeHphTE9XczFVSjJpYjNPOERxWVV1cHpQZ1lRUXN6OHNYcVJtUDl1Z2ZGV2FKMV9yZVRDTXh6V0F0ZUhEMmhWT2JydlN6SjVVTnZCa2owbUVBQQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:31:53.000Z",
+      "source": {
+        "name": "تركيا عاجل",
+        "url": "https://turkey-breaking.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "Energy: European Commission eyes electricity imports from Morocco - Table.Briefings",
+      "description": "Energy: European Commission eyes electricity imports from Morocco Table.Briefings",
+      "content": "Energy: European Commission eyes electricity imports from Morocco Table.Briefings",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTJpdGp2eWNIblB4ZlgyallfQVJGa3l0bGlxTmJweWpnU3RmUWdWSlRtUzFaYXhFUlpEODRHNWg1U2gzd0lmYTVxREozWV8xNEJocjF4bDAyNGhVNXF4Yy1XWkV1d0dKeDFFbHJuQkJ1TElkcXRDWmE4b0hlakdlZE1NZGh5Vk5aNVo0cElJU21QUEZMazVtRm9iTmlQOFVY?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:10:08.000Z",
+      "source": {
+        "name": "Table.Briefings",
+        "url": "https://table.media"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "morocco"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "Iraq Plans to Invite U.S. Oil Majors to Significantly Boost Production - Moomoo",
+      "description": "Iraq Plans to Invite U.S. Oil Majors to Significantly Boost Production Moomoo",
+      "content": "Iraq Plans to Invite U.S. Oil Majors to Significantly Boost Production Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3BjYnl3SUYySXVkeEI3MFZuNktjTzNtMFZQbUYxcXlqaXlKM0NjaWVRZGdiYVY2RmFBWDY2bUh4NHM2Y2p6dnJTTUtvVnFUTlBEWVJsb2JxVW9BU3dQVk96TjlXOHVHTExQQnpnSFNENGJXZkJ5TGpPYnBrNkFvVjY2SlQ0V1FxQXNwR0ZNQTdwc3BPd2RhWi1fcnFmZXB3cEg4?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T04:05:14.000Z",
+      "source": {
+        "name": "Moomoo",
+        "url": "https://www.moomoo.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks - Zawya",
+      "description": "Oil prices rise on supply worries stoked by Middle East attacks Zawya",
+      "content": "Oil prices rise on supply worries stoked by Middle East attacks Zawya",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN2lTY3BDTXI2ZEVQY09MMnZhbFBYbHZFNzRZbGl5S1dlNHVxLW5WUlI4c0hsU0xJeWt3eHZpMEJRUE80ck9QY3p2c0lmQjhVSmUxZmNrZUNmUTFJdnlaT216eXBFSmtIbWxjTkh3cFFNOXI1ZkRJZjFPUXlDRWlGWnY4eTUzRVFCa3A0LUllUTJVclR4QXR6S0NQZEZxRzlKTkpLWEowbDJOVWY4bzV2WnFB?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T03:18:00.000Z",
+      "source": {
+        "name": "Zawya",
+        "url": "https://www.zawya.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "mena"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "zawya.com"
+    },
+    {
+      "title": "خبير أسواق طاقة: أسعار النفط مرشحة لتجاوز 100 دولار في 2027 - اليوم السابع",
+      "description": "خبير أسواق طاقة: أسعار النفط مرشحة لتجاوز 100 دولار في 2027 اليوم السابع",
+      "content": "خبير أسواق طاقة: أسعار النفط مرشحة لتجاوز 100 دولار في 2027 اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQNDM3Nm9namVwOThvanpoN01SS3NwS1MyZVROU1lKR3NhUkJmLU5HYmdSRFRvTE82OWhaY0MySnVsSU82aDI4NTMyYzliUmh0OG9TY2VyWDdiZVEtOTVmRVpzWFpfNE5FdHhHQmw4bGZYQUFOdW9lZ0szSTNjUHdYUFp3NTkxazlCaVFYMGFKRS1welRQNUFqQTczc0MxQW5OWlRyRFFqaVVfTnBqRkczMUhuMVpKR3JuelJKWGY4V0IwaG1SYW8tX3gxZkVjYjAtODZrUzNCdTl1cUhJa0U3MzVzcEhfQlFkWEd5d3VQdW0wRXQzQnhOa195SWF1ZnlaYlJmQ2QxTGk1UHRRa25ielRkRGtDeWlYODJKWUVXeXBRUVdJbDJlN0NROE9OaUxuWUtTYml0UDNZSHUwX3l3MHUzMzFHMWpvU3dVNEFrdDVWa0JXRDMzclBvejItTnZ5cnhyWUtyN093MU56V05kWDN0cjdiOURrcW9YTDl6QzA5VlVnR2F5YmdyazRlSWY5VVdiMHZ5NHhza3JPZmQ0bVFYZE9BVXBzTm1JZzFB0gGuA0FVX3lxTFA0Mzc2b2dqZXA5OG9qemg3TVJLc3BLUzJlVE5TWUpHc2FSQmYtTkdiZ1JEVG9MTzY5aFpjQzJKdWxJTzZoMjg1MzJjOWJSaHQ4b1NjZXJYN2JlUS05NWZFWnNYWl80TkV0eEdCbDhsZlhBQU51b2VnSzNJM2NQd1hQWnc1OTFrOUJpUVgwYUpFLXB6VFA1QWpBNzNzQzFBbk5aVHJEUWppVV9OcGpGRzMxSG4xWkpHcm56UkpYZjhXQjBobVJhby1feDFmRWNiMC04NmtTM0J1OXVxSElrRTczNXNwSF9CUWRYR3l3dVB1bTBFdDNCeE5rX3lJYXVmeVpiUmZDZDFMaTVQdFFrbmJ6VGREa0N5aVg4MkpZRVd5cFFRV0lsMmU3Q1E4T05pTG5ZS1NiaXRQM1lIdTBfeXcwdTMzMUcxam9Td1U0QWt0NVZrQldEMzNyUG96Mi1OdnlyeHJZS3I3T3cxTnpXTmRYM3RyN2I5RGtxb1hMOXpDMDlWVWdHYXliZ3JrNGVJZjlVV2Iwdnk0eHNrck9mZDRtUVhkT0FVcHNObUlnMUE?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T03:04:15.000Z",
+      "source": {
+        "name": "اليوم السابع",
+        "url": "https://m.youm7.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "youm7.com"
+    },
+    {
+      "title": "إيران تتحدى العقوبات.. وتبحث عن مسارات بديلة لتصدير النفط والغاز - بوابة الأهرام",
+      "description": "إيران تتحدى العقوبات.. وتبحث عن مسارات بديلة لتصدير النفط والغاز بوابة الأهرام",
+      "content": "إيران تتحدى العقوبات.. وتبحث عن مسارات بديلة لتصدير النفط والغاز بوابة الأهرام",
+      "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNSlJJdlVKaVVCdEREUEtTM19BTnZqam85ODV1YjVwUmJ5RW5qdHRUdTh5X2ZyYTVLY0J2VnA0MHQ1U0gxZ2JneU1kVlo5ZkdpVDBMbURBTTZEMVVjaVg2NUgwTXNYVnNJLXVCejl4d0gtTkY3U0FnNnNlb09iQUNQRjVHVjBwTjZZaVJFTlNSUXhTWktMVEJ5enJ3NWFWRF9Yc0kzWmpucldCaEcySl9BQ2Zvb1dINnBmU3pldEpsQ2lvMFZkUjJQVlU0bUVjMmlNM1hXZFA1NUxJY1JGZlZiRWZhOXNRUkVESG5hN0xUNU9KNkJpVDlZdkEtS0p0WnNkeXVQVXVUOVFSLTlUZVFhT0Y3cFAxZjFCeXZNRkE4S1lYOWFYQkVYZTZNcEZBcm5hWFZxM0ZqSzZSOTlxOHBzQ3BRdFE1bDN6SjhZd1M2SzhHNng3cXlLb0xXblJvdXhORk5hcTM2ckIzZThGMmZNQkdId2JZS1gta2g3RjlsVmtzUkMtbC1UMlBnbmRKeXF6eXhYLWFpSUdLOGNyMFJwM3Y2eUNiTFhDUlhvZG5sSnJVaG4tdXZCMzR5c0lCdjczMjhDa1hqN2JhRDJFMkxpYWdCWlVpNFlPOFJXQWE3MEcycVpRV2dTWlNDMzhQNGdKOTBLaHpFLUhTc19IcEFyT2xrR25zRjE1ZnY2eVhmNkRqbjNJMVFpbnZPU0tJdEhSSHNNb0VRem12WEhmVjdkc3V0aWtuY2VGeXhBRVJUbkFYaUdTblA5QkJFZ0kxdE1fVmlEMg?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T02:48:45.000Z",
+      "source": {
+        "name": "بوابة الأهرام",
+        "url": "https://gate.ahram.org.eg"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "gate.ahram.org.eg"
+    },
+    {
+      "title": "2 مليون جنيه غرامة.. 3 مخالفات يعاقب عليها قانون الكهرباء الجديد (تعرف عليها) - المصري اليوم",
+      "description": "2 مليون جنيه غرامة.. 3 مخالفات يعاقب عليها قانون الكهرباء الجديد (تعرف عليها) المصري اليوم",
+      "content": "2 مليون جنيه غرامة.. 3 مخالفات يعاقب عليها قانون الكهرباء الجديد (تعرف عليها) المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sRWhlOUxWcFc3VEJUbHNlSDV1ZzIzWjNaTWl0ZUd1TXJKVUdLWHlxM2xIcXJvQ2k1N0U2RDlWVHNqRDZJMmhiS1VLRklLREZGeUh5SkozZGs0ZlQ3V2tF?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T02:48:00.000Z",
+      "source": {
+        "name": "المصري اليوم",
+        "url": "https://www.almasryalyoum.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almasryalyoum.com"
+    },
+    {
+      "title": "الكهرباء في الشتاء - المصري اليوم",
+      "description": "الكهرباء في الشتاء المصري اليوم",
+      "content": "الكهرباء في الشتاء المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzMS1RVXJQcDE3bXMxTXFIdWZPcHZYT1dEaUZZRG9nQTdXdTBtQXptMVpGMWFGM1M1OXhIYkM2UWFRWk9pZk5rOGpXT2pZQU1VTGtr?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T02:06:13.000Z",
+      "source": {
+        "name": "المصري اليوم",
+        "url": "https://www.almasryalyoum.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almasryalyoum.com"
+    },
+    {
+      "title": "توفير20% من فاتورة الكهرباء.. 5 أخطاء تجنبها عند استخدام السخان في الشتاء - المصري اليوم",
+      "description": "توفير20% من فاتورة الكهرباء.. 5 أخطاء تجنبها عند استخدام السخان في الشتاء المصري اليوم",
+      "content": "توفير20% من فاتورة الكهرباء.. 5 أخطاء تجنبها عند استخدام السخان في الشتاء المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95c0dETlBKX0FURVVBOGdmVllVTllFOWFjRXJGVjJ4UUxDdXlRWHpWSVNkS3lHdC1CalVMQWljQldMYlE0WHBrRXQxbHQ5bW10dXNUY2VMakhGcDhpdWZJ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T02:05:00.000Z",
+      "source": {
+        "name": "المصري اليوم",
+        "url": "https://www.almasryalyoum.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almasryalyoum.com"
+    },
+    {
+      "title": "Saudi Electricity stock tied to HUMAIN power infrastructure contracts - AD HOC NEWS",
+      "description": "Saudi Electricity stock tied to HUMAIN power infrastructure contracts AD HOC NEWS",
+      "content": "Saudi Electricity stock tied to HUMAIN power infrastructure contracts AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVNyUmNZSG5IUGVSOUlFNDhhMHF0TUxWSWczeTAtaEVvT1FXbm9Xd2UwMGNwNFNXa3F6bnNXYThZNXBILWVRRlJmeVlpVWc4UTdCZzR4SVJQN1RoYkpkQ2VXZWNrS3pUS3cxa2pmQnZ6VGZUcVhVYWhiZU5qeG1qRklzT3VYYUgyR0tzYkVmcE5BU052ejJ1eEtWWE9PU0huSGo2Q295VW5uYlJfZDVVRUdpSFB4VXl1VC1LVU5sWWdTRGNOWmtN?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T01:57:17.000Z",
+      "source": {
+        "name": "AD HOC NEWS",
+        "url": "https://www.ad-hoc-news.de"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "مشروع قانون أميركي يعزز دور مصر في شراكات الطاقة بشرق المتوسط ويستبعد تركيا من إطاره الحالي - برس بي",
+      "description": "مشروع قانون أميركي يعزز دور مصر في شراكات الطاقة بشرق المتوسط ويستبعد تركيا من إطاره الحالي برس بي",
+      "content": "مشروع قانون أميركي يعزز دور مصر في شراكات الطاقة بشرق المتوسط ويستبعد تركيا من إطاره الحالي برس بي",
+      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxOSmdrQ1BMTlJPSFA4Mk5Ham9iWkRTc3lTcERXcWV3cGFoaFVQY2NSMlY1NjZKaF92ZENTNjZVRzlQLUlWeFZMeUgyeWdaVEQ0eEtVNzhhSlFCMmo3TThLTFpkNlpDYnhZN3VnVVh1QjdpWDloRjFBSEVLQmhZV1ZJcFctQ0szblFRQ0NXSV9JRkQ5OTlibWFHSGVJamtJbkJvOHlTU0x3dkFXSUNKdUpSbk8wTDlaQll3RGROS2pmMUxBTFdEVEU4dHQwTFh5SHYxTVB5b1c4R2RpVWU1QUxCckY0V2x1Y2JnZS01NldGWmhNRHpSVW1UTDhUZ3hXZERvQXhta2d1bmFpZFZSeWdUWWJrUURGdVFva2ZfUXRCNmdXRTFRSS1zNlRVbTVBRnRlYVRNRlZJWHdrcFNBdG5ZeUZkdWVYbjlnQXFVOFYzTmF2R09tSThTSVQtVkJjS0U3V1pWRERtTVZvUUVXdmxqVGlKSEdqUmZ0OFBOVU9CbVJ0MmhVQ05zQzAtemlXUGRTWmhSNFpOSkRtN08ySnVFTU1Eb1FMbWVpVzA4QjdOQ0tKdmZKaVNtVDhnZmpFOXlrcUl0OW5SX3Ffb3EyRV9palNyTHVWRWJQZkV4RFgxUUczZzhhTXhFdG1kUVJBWlpCcl9VRGJsZGJWaVlsZWp3NExaMS1BMktXeF9QTnI5ZnNTTE1jcEpFWHh2ZHgzLTJX0gFeQVVfeXFMT2o4QTh6S2pYZ0JGMEdZbzNPSHgtNUpybmFKdUx6UENoR0ZlN25maVFJUm5BQ3pLRmFhUV9JdU5XZ1NWSU1DWGhkajNSQ1ZrY0dwQnpEbm9hZUF4WWYwUQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T01:18:18.000Z",
+      "source": {
+        "name": "برس بي",
+        "url": "https://arabic.pressbee.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt",
+        "turkey"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
+      "title": "كيف تبحث إيران عن طريق بديل لتصدير النفط بعد تضييق البحر؟ - العربية",
+      "description": "كيف تبحث إيران عن طريق بديل لتصدير النفط بعد تضييق البحر؟ العربية",
+      "content": "كيف تبحث إيران عن طريق بديل لتصدير النفط بعد تضييق البحر؟ العربية",
+      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQVDhWbW1MRTg5VEpqQUZoUDZ5TDVwdzFDVWVFOVdnVDYyc1NWM1NaWmpsanFBT3N5Y2JTM1dpY2xiNWRqbWpjUTVhMVVRVE02bWxDQnRoeWdVbUp1Wm5nclVPUWNaOVpMckhoTEtJV05qOFZEWVRVTHE1OGcwQXJBNXB6SUVfM2FSWVF0SEVxMUNKOXFXeHhIR3h6c0g4MENUYnZySTJMcTZEMnZZRWtYeElkNUJMSzNSejcza1NoZzBNT2paTmEwdVdqcWVvWlVvWHRyZkc0a28zZHI1Ulc4VVlNSjRWeFVTV3hhb2pOQURtMkU2aXZOb05TMHNfeU9DODNTNi1IZng5cU9ScGd5T3BQZWpLZThtSGJPTWZsak9xWDg1c2prSTk0V2F3a3RQeEJhZVF4RHQ5TFFpTGZNU0lFeHFFZEpiZi1uRHdZN2ladVF2a3JvR3ZxTkZncWt6UzNoWVE0NXFnRlRCbjd5ek40WUtoU3VMbTBjUG5FWXR2eGdPQk1QNU95c1kzeHpWWVJIS0xkWHYyMy1DOXZoakNoTE10b2J2T19UTVRWc0xqRHREYUpOY2RRSWViWVNkeE5RZ1N0bEZIQ1VBSERjSHBvZTNqdnBFZmVBWHZQeGlidw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T01:04:00.000Z",
+      "source": {
+        "name": "العربية",
+        "url": "https://www.alarabiya.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "alarabiya.net"
+    },
+    {
+      "title": "العراق يعلن خطته لرفع إنتاج النفط إلى 10 ملايين برميل يومياً - الكويت بوست",
+      "description": "العراق يعلن خطته لرفع إنتاج النفط إلى 10 ملايين برميل يومياً الكويت بوست",
+      "content": "العراق يعلن خطته لرفع إنتاج النفط إلى 10 ملايين برميل يومياً الكويت بوست",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95WWU1Sk5xMnY0aU5GV2VjbUY3ZENVNG1hWi1vQV9NLXJoM1dzMWszVVdub0NWTU1WLWljcmdhVFlQQW5sTWNlMFloOGpTZm1wUzlOVWR3a1RreTh4Unc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T00:37:13.000Z",
+      "source": {
+        "name": "الكويت بوست",
+        "url": "https://kuwaitpost.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
+      "title": "مفارقة الطاقة في إيران: وفرة في الغاز الطبيعي، ومع ذلك نقص في الكهرباء وغاز التدفئة. - Vietnam.vn",
+      "description": "مفارقة الطاقة في إيران: وفرة في الغاز الطبيعي، ومع ذلك نقص في الكهرباء وغاز التدفئة. Vietnam.vn",
+      "content": "مفارقة الطاقة في إيران: وفرة في الغاز الطبيعي، ومع ذلك نقص في الكهرباء وغاز التدفئة. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelFOVkExYnZSOHVsRThJMXBlWFlQeTU4d18xdGtKbGZqZEZEa0ZvSTlzWWdxQ0RKN3RPRThzcUlYcEV4cHdHTDc5Y01yMEJkWnl5X05lNm1FRWlWWGRxOGFybXFBdmFiWWIwUW9BZzFBdUR6VEpRZFkwTnRTY2xBeFNOM0NndDJVWE00ZjNoREc0ODd5SUd4aVNkN1o?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T00:01:49.000Z",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "وكالة الطاقة الدولية تضع المغرب ضمن أربعة بلدان تقود التوسع العالمي في الطاقات المتجددة - تليكسبريس - تليكسبريس",
+      "description": "وكالة الطاقة الدولية تضع المغرب ضمن أربعة بلدان تقود التوسع العالمي في الطاقات المتجددة - تليكسبريس تليكسبريس",
+      "content": "وكالة الطاقة الدولية تضع المغرب ضمن أربعة بلدان تقود التوسع العالمي في الطاقات المتجددة - تليكسبريس تليكسبريس",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wYi02NDV4SzJoZE9Vdmw2ZTlNUWdMU0gwQmRHV29kLWhqMDRWclh0QXcwQmxXYlZoU0M0TFNFbmt6dTQ5VmNmS1RKc9IBU0FVX3lxTFBGSUIwMG9qVG9vYjNXajBEUDBoVDNlN2RHTjVnTlQxcUg5WmJLQ081Ny15UTE5T1ZITjRObnp3R2ZYaXRnaEZGSFRlZ1QydlotMW9n?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T00:01:00.000Z",
+      "source": {
+        "name": "تليكسبريس",
+        "url": "https://telexpresse.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "morocco"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "الطاقة المتجددة في الدول العربية خلال 2026.. طفرة تقودها السعودية ومصر - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "description": "الطاقة المتجددة في الدول العربية خلال 2026.. طفرة تقودها السعودية ومصر الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "content": "الطاقة المتجددة في الدول العربية خلال 2026.. طفرة تقودها السعودية ومصر الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPSUVQYm5XRExRekVIXzY4blc4ZHdSRWk1bmtSWEJxQWhXc3RYZmY1ZUVVU2VOUU9ENXFWY0RZTFFmczYtSXFyU3FZU2sxSmw2eG1kcVBtZ2tYal95dUJiamo0cTVvTk93WmdjdUQxY3daQkRibS1mZVdueFAwZl9XbHFSVzAxUEstbE14Q0N2VVgtLTE4ckRwcnpjRVhNdjZFbTJMTlZfajJCVTVEdHpvc0NkQ0tVdVh4UFl3R0RNajF0VTFUZjZOQlhpNW9ZWUU3ZEhrLWxXMjU5TzZoQjhieUNiRzdrZkVJdGpQRGJjSVZDZEx3VG9xcmluUmI2T1ZPcTM5U2cyX1huTHpvS3EwTjZtMlRobEJCb1VFWFJBYndvNkt6OWNqbm81Y2c0THRsVGN3ZUdmRng3V1pOTmZ0cnV5WEhZcWFJYW1rdEd5VGQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-21T00:00:35.000Z",
+      "source": {
+        "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+        "url": "https://attaqa.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt",
+        "saudi arabia"
+      ],
+      "topic": "power",
+      "preferredSite": "attaqa.net"
+    },
+    {
+      "title": "The energy paradox in Iran: Abundant in natural gas, yet lacking electricity and heating gas. - Vietnam.vn",
+      "description": "The energy paradox in Iran: Abundant in natural gas, yet lacking electricity and heating gas. Vietnam.vn",
+      "content": "The energy paradox in Iran: Abundant in natural gas, yet lacking electricity and heating gas. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzE1bTRPMFpfR3h4WmNaLW9UMUZIZm83Z1NiX1k3U3Q1aHZwZnlQcy05TWt5b1pLREJRRzRId2ozY28zY21XSGlJSjRfMk1DTFdnWU96WEJ5SDJnWE5jUFFOOGVKNlZmbjZJa2VYcTRGTGFmM21scy1SVlF0QjRSSFU5UHVTT2x6UG9fVUxTUU9QcVFrMFVIN25Xdk4?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:48:50.000Z",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "وداعًا للسعر الموحد.. طريقة تحويل العداد الكودي إلى قانوني 2026 والأوراق المطلوبة (تفاصيل) - المصري اليوم",
+      "description": "وداعًا للسعر الموحد.. طريقة تحويل العداد الكودي إلى قانوني 2026 والأوراق المطلوبة (تفاصيل) المصري اليوم",
+      "content": "وداعًا للسعر الموحد.. طريقة تحويل العداد الكودي إلى قانوني 2026 والأوراق المطلوبة (تفاصيل) المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWUVlTGpxV3RDajRVcFpUbThpbmhaQWdCaENqd2pSeFlVMDdvX0p1aU5ueWVQUDh6QXRzQjRXN2o1Q1ZmN0dyRjRaMVEyQXRVc0VGLVVCc21vZlZuM2tZ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:45:00.000Z",
+      "source": {
+        "name": "المصري اليوم",
+        "url": "https://www.almasryalyoum.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almasryalyoum.com"
+    },
+    {
+      "title": "توفير معمل متخصص لاختبار السخانات الكهربائية بميناء السخنة - جريدة المال",
+      "description": "توفير معمل متخصص لاختبار السخانات الكهربائية بميناء السخنة جريدة المال",
+      "content": "توفير معمل متخصص لاختبار السخانات الكهربائية بميناء السخنة جريدة المال",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPVkJTNGc1R2t6U0tseGU3cWV6YnlxOUl3QWE2aGJJOEVVcGFPNTZlaXVXMVVNM2dxMUhxVE8wZWJZTXFxbHFva2U1dVRNczlROXUydW5UbWYtaERtTjAtQms0N2JEV2hBOW1BUjc1VHlBZWNCMWRUd0xkQV9LaWltYUVEY2xRTkZ2ZTRYMEhKcmtwZXBZSVMyQjlBRHRockVVY24zc04wa1hJLTRMRW5MaEo4a2tUeWJIWnZpZ0hmZm9hMTVpR2xIVXd5NktRUXl5aFA5bFN1Vjdaa2o1dkRVYUdYbDRUTFpkbTNFdU9SYWZtOFdtMmVXQzdab0xDcnR0dC1OU01HTjhaYWVBbFQ4eG5jTUJ2TkM0SGl1Yi1mNVp1U3hZeXByamFhWUNYbzQzR0Fkb1lhWjAxdmRvRUgxWmlSZ3dCWEpZbE5EdDVnUjMyalBDUng0dExCdUFsSE9HMVd4X1NZYlNfZUlFNzJPZmdNZmdGdHNnM1lIczVkc3VtN2o1Q3ZuOWdtdjJsbUhmRV83YmZnOE5sNzA5cWw5ZkFGXzJyUnFXTmNTSGZXYUZ0V0Zka3c?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:40:06.000Z",
+      "source": {
+        "name": "جريدة المال",
+        "url": "https://almalnews.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almalnews.com"
+    },
+    {
+      "title": "ADES Holding stock targets higher Syrian gas output in 2027 - AD HOC NEWS",
+      "description": "ADES Holding stock targets higher Syrian gas output in 2027 AD HOC NEWS",
+      "content": "ADES Holding stock targets higher Syrian gas output in 2027 AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDRtRFU5eklUV0t1TXk2N1lBV3NkVnp1RWJvZnp6X1BlRkF3aXdFR2trajRreERyU01UQUpfTFc3blFqa2dDSUh3T051aU9Ia1laYTFtbkp2b2phRVcxME1EM3ZIRHdlZlJQVEtVSEhqVDNfWldmcmpldmFVS2dKTjRmRmQ3T1JfdkROZ0tCa25YcUpQM3JfdU9ZbnpFMzMxWk1BcmRMc3Zrc3FFNDEtOVZqc3NHdmQxbWc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:38:17.000Z",
+      "source": {
+        "name": "AD HOC NEWS",
+        "url": "https://www.ad-hoc-news.de"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "syria"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
+      "title": "انقطاعات الكهرباء في تركيا تصل إلى بورصة.. أحياء عدة تواجه فترات فصل متفاوتة - تركيا عاجل",
+      "description": "انقطاعات الكهرباء في تركيا تصل إلى بورصة.. أحياء عدة تواجه فترات فصل متفاوتة تركيا عاجل",
+      "content": "انقطاعات الكهرباء في تركيا تصل إلى بورصة.. أحياء عدة تواجه فترات فصل متفاوتة تركيا عاجل",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQRkt3Tld6SkgzblZrMGhwWlg2UGpsdmJJYTFSbHJoSmJNWTlZdlZFalE0R0RBZ1dmc2JJVURydHhIOFJ6amU5ZkJ4YklzU3NFVW00czlMLXZBT3FjZUlYeVdQcUZSa0VMdzdCUXJTck9kMTdNYnk4NFhtZWFQYjFvbnRtam9BNXd5UzVMT29qQkpxNDcxSnctb2pfZUxZUzdtdVlHeDgxS0dJbFpCM25Gajc1bTl1cnBFXzJVbGJMR3RIS2hDUlhUTlVERGZsczlCNXBtemhpaF9qY3RtSENwVFlvT1NTN0lHZ2R1UlJaYm5yTzd3Yy1zR05LazdkeklsUGJpNE9xR0FCSjdXaUREX3NQTUpzUlBRZmN1T2l5R1ZmT1pE?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:23:04.000Z",
+      "source": {
+        "name": "تركيا عاجل",
+        "url": "https://turkey-breaking.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "turkey"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "‏ وزير الكهرباء: تخفيض التعرفة الكهربائية للقطاعات الاقتصادية خطوة لدعم الإنتاج الوطني - وكالة الانباء العراقية (واع)",
+      "description": "‏ وزير الكهرباء: تخفيض التعرفة الكهربائية للقطاعات الاقتصادية خطوة لدعم الإنتاج الوطني وكالة الانباء العراقية (واع)",
+      "content": "‏ وزير الكهرباء: تخفيض التعرفة الكهربائية للقطاعات الاقتصادية خطوة لدعم الإنتاج الوطني وكالة الانباء العراقية (واع)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TdFJfX2JjRm5JaFY2TjUxNkxmQ1ptY0FIY2xWMkZZby1mZXJncGJSQktGLVhiNFdTQVZuaUZQM2QxdUJhNHd6a2dnank?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:16:34.000Z",
+      "source": {
+        "name": "وكالة الانباء العراقية (واع)",
+        "url": "https://ina.iq"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "power",
+      "preferredSite": "ina.iq"
+    },
+    {
+      "title": "أمين عام منظمة أوبك يؤكد مشاركته في منتدى بغداد الدولي للاستثمار في الطاقة » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "description": "أمين عام منظمة أوبك يؤكد مشاركته في منتدى بغداد الدولي للاستثمار في الطاقة » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "content": "أمين عام منظمة أوبك يؤكد مشاركته في منتدى بغداد الدولي للاستثمار في الطاقة » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WdS1ySHNFSGlsQW5XSDZoTFJEWVItX2NBV1pHdzJHczFOdTRmQnllZnZOZjhqTU81cDc3Q082U1pZa3RsYV9oZFBqb01yTGVI?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:14:16.000Z",
+      "source": {
+        "name": "وكالة الانباء العراقية (واع)",
+        "url": "https://ina.iq"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "ina.iq"
+    },
+    {
+      "title": "خبير طاقة: مخاطر مضيق هرمز تبقي أسعار النفط عند مستويات مرتفعة - اليوم السابع",
+      "description": "خبير طاقة: مخاطر مضيق هرمز تبقي أسعار النفط عند مستويات مرتفعة اليوم السابع",
+      "content": "خبير طاقة: مخاطر مضيق هرمز تبقي أسعار النفط عند مستويات مرتفعة اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQd3VjVFJvZlk2aWcxcVNrVFJ2NmlfMmowcDA3cVNZNGYwTDdPQUtRZW92MWhhWjROWF9DOHN4QmkwT01hdmxOSlp2dEtwazlPV29US2x6bUstTld2ZVRJeFFnaVFnYWNheFUzYmVHMnBMZTY2RzJMR09oeGRndFhuNTV0Q1NLZkJ4d3NJbEpiVzZ0VXB3NVl1LWNxNkxmb2h0ZEI1SGpta2dPSTliNDBEalItMkl0eHNfb3FrQThQb0VsVV9xb1B0TGRGMGxocUc1anJPZUx6b3U5UlE2Tjk4OHowb1FMQWZyOGxoY3JHOTlVdmY3XzRndDVtT3FvMnRjWDR3b0ozaHFyQk5Zc0oxT3pJSkpreFk1MFNsY0lJb3ZYYnA0Ym1VeEdjdXlPaFNPczVQVW9EeWNtVFBiOWc1Z3F3bFItbGZURDZ5MFV0cmZwSEFJWE5UMGZ6M2hfTTEzMVJmdnp0WHowekxFSy1xZndRM08wMWNqSEJrcFRRRElzTEZLOVVvb2Ntb29hM2J4a2lsMXhBM04zN0FpVkFabms2SktCOFdSamNzdm9lZEQtRGpnUXRzOEJER3d1YmJLSlJOTjZDd2M4MnZiNk9z0gHKA0FVX3lxTE1SX25lRnZLTENfek5rWlJmOGswVnBFaDVyb1gzV25pVWtXQWFwYmp3Z1pWeVdNeHJKcUlUMjg0S3hDalo1aUxfZi1xNU9faU45M3hiby1aa3hrN3FlXzBlWlpseVRZTG5ndE93YlpYSmRQZmtOTEczZzRUaUNxNUU4cDhoS2JDWGhqV2h5MFg5SndRaFIxTXhHQ1FsOS00Y2Nfb3FjNFFRb0dpLXJQcWRnNGZseDJjM2JmR01Yel9IVF84enVPTEpDMjBKci1Cd1drR19KNDE2Y1k4TlNLVXBkWElyZjRlUWQ4eVRQajRfZDE4RVVLaEJkclB3VXE1aHE1ZTNvdXdRWjh3UkdTUE5jS3Q5b1VIVmIweVltRGF1U1ZxZG9jVmxyYlBVblNHWkJFbF9NM3FJUzY1LTlQZGlvZUlfQ0tZZVl0M1JQOGstdkh6WlZOZHI1aFJVaXNCa0MyMjZDWmRodVMyOWRSaHRmaHJqTEVLTU1NbWJvZkJPWmVSN1pVYWRQMDhpRGVCTHRuUnNnLVZ5OU4tSURsOV9QZmFTZ2xHRTZPcVNNQ05pQlByaVlwRm0yZ0hMNHRwTUUwS3pmemhMTG5B?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T23:00:00.000Z",
+      "source": {
+        "name": "اليوم السابع",
+        "url": "https://www.youm7.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "youm7.com"
+    },
+    {
+      "title": "انقطاع مفاجئ للكهرباء خلال كلمة نائب قائد الحرس الثوري الإيراني داخل متحف الثورة الإسلامية - https://www.youlyou.com/",
+      "description": "انقطاع مفاجئ للكهرباء خلال كلمة نائب قائد الحرس الثوري الإيراني داخل متحف الثورة الإسلامية https://www.youlyou.com/",
+      "content": "انقطاع مفاجئ للكهرباء خلال كلمة نائب قائد الحرس الثوري الإيراني داخل متحف الثورة الإسلامية https://www.youlyou.com/",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wZWtfb2Q3MkpzYmtYbFF6WV8xRF9nZk9wQ0JmSmdiMDJFX0VmY0VuZWQ3SHBEeUhobW9ZQTRSRkp0cXJM?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T22:52:12.000Z",
+      "source": {
+        "name": "https://www.youlyou.com/",
+        "url": "https://www.youlyou.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "تسريع تنمية وإنتاج الغاز في مصر - اليوم السابع",
+      "description": "تسريع تنمية وإنتاج الغاز في مصر اليوم السابع",
+      "content": "تسريع تنمية وإنتاج الغاز في مصر اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNanN3bTZnMnVvM0NXYTdLd0hsWW1sd1Y3Ym03OHE0R0QwZG1kTUhNZnJFSlU0Qk1VbGpfRHI5a2ZlTkZFRVpFNjdWWTdKLXMwOEk1NVd2TzViaW1Xbk1JVnFVS1RqOTdQYkFJV2x4VlBtczN1R05Pb21QLThLTnpUaTY0VXJmRThYcXJvY1AwYzN1UU93Q1BFT3VCb0ttVUlDUDZ3Z2NldFZUa2w1c2hEbzQyUU5Vbk56Y3hfbjlja2YzQkRxQVBYMWJLNnE1d2pqQUFrOTA0YldYSlNBaTRvT1RTRlVQSERubXI0LVg5VFdVX0lMNkV0eUwyNGlqZ2pOOXRfZWFVUThQNTdTNmNhYm5CM01jTy11NHFUTDBlRWNiNDREek41MElhZ2NZYk9pMy1z?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T22:38:29.000Z",
+      "source": {
+        "name": "اليوم السابع",
+        "url": "https://www.youm7.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "youm7.com"
+    },
+    {
+      "title": "بـ763 مليون درهم.. المغرب يضع اللمسات الكهربائية لمشروع رياح بئر أنزران - https://inews.ma/",
+      "description": "بـ763 مليون درهم.. المغرب يضع اللمسات الكهربائية لمشروع رياح بئر أنزران https://inews.ma/",
+      "content": "بـ763 مليون درهم.. المغرب يضع اللمسات الكهربائية لمشروع رياح بئر أنزران https://inews.ma/",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9QcURZeW5nNE96LUlrdjRNcVZaRFNna0R0TlI5NEdaYmJYRDNldURoc1lTalpqeF9fRmtBU0VDeXNjZ3c?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T22:05:36.000Z",
+      "source": {
+        "name": "https://inews.ma/",
+        "url": "https://inews.ma"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "morocco"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "«فيتش»: 30 جيجاوات قدرات متوقعة للطاقة الشمسية بمصر - بوابة الأهرام",
+      "description": "«فيتش»: 30 جيجاوات قدرات متوقعة للطاقة الشمسية بمصر بوابة الأهرام",
+      "content": "«فيتش»: 30 جيجاوات قدرات متوقعة للطاقة الشمسية بمصر بوابة الأهرام",
+      "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPZzJBNXNvV3VFS0RYOW00UEhwTWFmbnJJYjhVVEtCMmp6VktHMVF0aWJmUDhBWFZiYzFlZ1dNTWl3cElZay1oMGdFMVQxcG9HSm5XUmI0R2dOQlBWalk2c3ZtdHpSNHA2YnBmaTZGRlZodG55U25lbGE2QzhncnYyN0RlLXdTWnkxbVFVOF81TXEzaThWVHl6RHdHckduN2FNMm12ZF9tT2t1a3JkTHduVFZNZ1lja2twTFBKVjdNSWU4RVBBRDJLNUdTNEE0NkRtRWdVTVRjRHBqOUZWeV81SHdrb0JFSjBDTUhhaS1QQjh0MGdQUmpHd29qWXk0R18xb1F1dmpSeVRNc25QQXFRMjA2SllEa0NUemVDTGNmNXl2QW5uU3lnQncwZDhnNEY2YWIyNGtkdC1fQ0hvbXJ0cmJwQXdiZWxkZkRlblZIZ1Y4WnpCcnlGT3VJTmRCdlNkZHVrWGZTMkVKSm1CaGRqa2tHSU9xd0N5OU1ZN1IzZXZfRENTVjQzVWJXSzZrZExzNXlPYV9tSU9IX2RPdFZLc3lvRlZQZEZuMFlOdUVzQlNCU2h1VGFPQU40V0d5Z3BQWmc3WGYzMWpVei11YVR1c2RxaUpBakE?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T21:45:36.000Z",
+      "source": {
+        "name": "بوابة الأهرام",
+        "url": "https://gate.ahram.org.eg"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "gate.ahram.org.eg"
+    },
     {
       "title": "25.8 % حصة الطاقة النظيفة من قدرة «كهرباء دبي» الإنتاجية - صحيفة الخليج",
       "description": "25.8 % حصة الطاقة النظيفة من قدرة «كهرباء دبي» الإنتاجية صحيفة الخليج",
@@ -102,6 +770,24 @@
       "preferredSite": ""
     },
     {
+      "title": "عبد الكريم يتفقد معملي ميدور والإسكندرية للبترول لمتابعة خطط التطوير والصيانة ورفع كفاءة التشغيل وتعظيم القدرات التكريرية",
+      "description": "باور نيوز: خاصفي إطار توجيهات المهندس كريم بدوي، وزير البترول والثروة المعدنية، بتطوير معامل التكرير وتعزيز كفاءتها التشغيلية وزيادة قدراتها الإنتاجية، أجرى المهندس صلاح عبد الكريم، الرئيس التنفيذي للهيئة المصرية العامة للبترول، جولة تفقدية بمعملي شركتي الشرق الأوسط لتكرير البترول «ميدور» والإسكندرية للبترول، لمتابعة سير العمل وموقف تنفيذ برامج الصيانة والتطوير، والوقوف على معدلات الإنجاز […] The post عبد الكريم يتفقد معملي ميدور والإسكندرية للبترول لمتابعة خطط التطوير والصيانة ورفع كفاءة التشغيل وتعظيم القدرات التكريرية appeared first on جريدة باور نيوز الاخبارية .",
+      "content": "باور نيوز: خاصفي إطار توجيهات المهندس كريم بدوي، وزير البترول والثروة المعدنية، بتطوير معامل التكرير وتعزيز كفاءتها التشغيلية وزيادة قدراتها الإنتاجية، أجرى المهندس صلاح عبد الكريم، الرئيس التنفيذي للهيئة المصرية العامة للبترول، جولة تفقدية بمعملي شركتي الشرق الأوسط لتكرير البترول «ميدور» والإسكندرية للبترول، لمتابعة سير العمل وموقف تنفيذ برامج الصيانة والتطوير، والوقوف على معدلات الإنجاز […] The post عبد الكريم يتفقد معملي ميدور والإسكندرية للبترول لمتابعة خطط التطوير والصيانة ورفع كفاءة التشغيل وتعظيم القدرات التكريرية appeared first on جريدة باور نيوز الاخبارية .",
+      "url": "https://powernews.cc/?p=297061",
+      "image": "",
+      "publishedAt": "2026-12-20T20:18:34.000Z",
+      "source": {
+        "name": "جريدة باور نيوز الاخبارية",
+        "url": "https://powernews.cc/"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "powernews.cc"
+    },
+    {
       "title": "تعرفة الكهرباء في إدلب أعلى بنحو 63% من دمشق.. مطالبات بمراجعة الأسعار وتحقيق المساواة بين المحافظات - المرصد السوري لحقوق الإنسان",
       "description": "تعرفة الكهرباء في إدلب أعلى بنحو 63% من دمشق.. مطالبات بمراجعة الأسعار وتحقيق المساواة بين المحافظات المرصد السوري لحقوق الإنسان",
       "content": "تعرفة الكهرباء في إدلب أعلى بنحو 63% من دمشق.. مطالبات بمراجعة الأسعار وتحقيق المساواة بين المحافظات المرصد السوري لحقوق الإنسان",
@@ -136,6 +822,24 @@
       ],
       "topic": "power",
       "preferredSite": "powernews.cc"
+    },
+    {
+      "title": "10 ملايين برميل يومياً.. العراق يواصل خطة رفع إنتاجه النفطي - تركيا عاجل",
+      "description": "10 ملايين برميل يومياً.. العراق يواصل خطة رفع إنتاجه النفطي تركيا عاجل",
+      "content": "10 ملايين برميل يومياً.. العراق يواصل خطة رفع إنتاجه النفطي تركيا عاجل",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSzQ3cy1rQ1h2NnlnbDlPMVFVRVJMS1MyejBETW9Ld2oyUGZ2ajBLYmRxenhVS3ZQcHpMVjBnMkxxQWRUaHJTQ0ZUU29GVWtDd1B2U0ZPZWI1SkxTazNxVFV6WUFwY25KejNuYWl4eUc2VjJzX29vQktfRlVZVXJDb29RSWxKc2R1dU1aZnpoXzFiQ0k0TmtyQ0d2TjBoMmI0RkdkR0lMZFhqMklBdXdqbGNDSmVEUGFlcWNycEREbnRUaThSSWJyZkVOQ2FVdzBOZk4yS2xqZEtzOEFOejZRVE1hX0h0Y1Mwamt0d3Y2NFVMdE9WLUZGbjhBWWxaWjRPcmtMX0tqbF9oaVotRHM1WA?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T20:03:41.000Z",
+      "source": {
+        "name": "تركيا عاجل",
+        "url": "https://turkey-breaking.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
     },
     {
       "title": "Qatar speeds up environmental permits for electricity and water projects - ILoveQatar.net",
@@ -174,6 +878,42 @@
       "preferredSite": "youm7.com"
     },
     {
+      "title": "رئيس هيئة «البترول» يتفقد معملي ميدور والإسكندرية لمتابعة خطط التطوير والصيانة - جريدة المال",
+      "description": "رئيس هيئة «البترول» يتفقد معملي ميدور والإسكندرية لمتابعة خطط التطوير والصيانة جريدة المال",
+      "content": "رئيس هيئة «البترول» يتفقد معملي ميدور والإسكندرية لمتابعة خطط التطوير والصيانة جريدة المال",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxONHY5NVFBd1E3SWZIUk5mbkQ1OW1mSHc5M0d5U19WUTBqcmU4bkxta0dJSmJ4dTloRkNFREV6MnY3dGUwbEs5Z2M5UEFYZ1pxNllRU3ZtUFhlVG1VbWxaVzVaTFhHakVZQXVDcTVxdFFGaFFuQXpOcGl0X2JLN2t4dnIyUDN1T0E0Q05zazhXN3ZuQU1qTUxKZEZNYjRidE41RmswSTRyY3NTbGFYcmpiSDF2SzA0SVBqQ1QzLWttaGZPQ3FWWElTRW9jeTFLQVBMYWlkamNNeWRYcXJnSjBsZFZXWW9oeG04cklsSjZvYWkxaGQ1ejFWblpuSHpCNVdmUi1LeVZCbV9vNjhURG9fSnVOZERmZ1h6RUtfNDhXMElFaFBWZktHWDZCdnB2YWpPSzJ0Ymh5aC1pMGxOMFZGZHU2QTVCSm5TOXRoaW9tQ2dta3dXaE5IU2VMVEVvN2xXR1Q3V1RLNzJjNFRVSUtZRHJHc08wVWtsdWo1d1VNT1hOc0pUN29sY0FDSE5uaTNwNEtMUVJZSV8wSjlyd1A5bDBQOFkxQQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T19:52:38.000Z",
+      "source": {
+        "name": "جريدة المال",
+        "url": "https://almalnews.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "almalnews.com"
+    },
+    {
+      "title": "سعر برميل النفط الكويتي يرتفع 91 سنتا ليبلغ 11ر41 دولار - كونا",
+      "description": "سعر برميل النفط الكويتي يرتفع 91 سنتا ليبلغ 11ر41 دولار كونا",
+      "content": "سعر برميل النفط الكويتي يرتفع 91 سنتا ليبلغ 11ر41 دولار كونا",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55OVBxT2psZFM3VEhOR2t6RGFUcE9CNE55NUVkS3ZORlRfRUdZRDNSWTF6azFqbVFEZlZlMDBUUEtZYkMtSVp2bGhwcEJsWTNtem1XTEpxVVlDdw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T19:50:47.000Z",
+      "source": {
+        "name": "كونا",
+        "url": "https://www.kuna.net.kw"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "kuwait"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "kuna.net.kw"
+    },
+    {
       "title": "النزاهة تضبط مليون دولار داخل منزل وكيل بوزارة النفط \"الجميلي\" في كركوك - شفق نيوز",
       "description": "النزاهة تضبط مليون دولار داخل منزل وكيل بوزارة النفط \"الجميلي\" في كركوك شفق نيوز",
       "content": "النزاهة تضبط مليون دولار داخل منزل وكيل بوزارة النفط \"الجميلي\" في كركوك شفق نيوز",
@@ -190,24 +930,6 @@
       ],
       "topic": "oil-gas",
       "preferredSite": "shafaq.com"
-    },
-    {
-      "title": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية - جريدة الأنباء الكويتية",
-      "description": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية جريدة الأنباء الكويتية",
-      "content": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية جريدة الأنباء الكويتية",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZallxSUVqYko2XzIyd1AydXZycUkwdXA3bS1iQ3dtdXgycHIzbE5CRnFTTmI4dkxhMVlLLVlhMWtHbzExX21zVw?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-20T19:42:33.000Z",
-      "source": {
-        "name": "جريدة الأنباء الكويتية",
-        "url": "https://www.alanba.com.kw"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "kuwait"
-      ],
-      "topic": "power",
-      "preferredSite": "alanba.com.kw"
     },
     {
       "title": "وزارة المالية السودانية تكشف شرطا دوليا جديدا لإعفاء الديون يتعلق برفع دعم الكهرباء - جريدة القدس",
@@ -298,6 +1020,24 @@
       ],
       "topic": "oil-gas",
       "preferredSite": ""
+    },
+    {
+      "title": "«مصفاة الذهب» السعودية تحصل على ترخيص للاستكشاف في تنزانيا - الشرق الأوسط",
+      "description": "«مصفاة الذهب» السعودية تحصل على ترخيص للاستكشاف في تنزانيا الشرق الأوسط",
+      "content": "«مصفاة الذهب» السعودية تحصل على ترخيص للاستكشاف في تنزانيا الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOU245UTR3UEkzTEQ2THpxa214VkstMEk1dUkwRDk0SU9Cc1liRUJxcWpOSzVMV01MQVB3elhDREZ2bVRNWVdwN0czY2oxS0NCN19uT1VsaWJSRlowdWtxWk5KTnE5ZEtVc250R2h3N1pETDZKSVZ6c3R0WEVKODdoWkRVTzFHZnFwbDA4a3BKMlVUNkd0U204LTJqeUp4WVhKSVBmZlBEb0EyNjhDUnVKc0I3SGdBaHVkS2RudE1sYzNMVWFINFFQMS1WTUJ2UGpvaU1yajVIUzJOLXE5U1c4NE40Tzc1Nml6N1B2NzVwZms0UzdMVjdjVjJTaDNSeFZSc3M3aTRwTXFIb0ZPQWEwU3ZEcHM1VGMwOVhLblgzOWYzQldqUktKV3NScW1LUUQ3TFE5dGhOUDRQaF9uaWt3OXRwc0l3U3Q0cUVJZUtIRVZKUGxYMTlWNU1VMzRmSjNjLUdURnpWYlFxbnJYZDRIZm5IZVlVWUVoX0MxRVZDS0ZLRm9SVnZZR3dVTUhMQkZLT09leWppYURWR0lPRnVUZ2swVm93ZzFMcnN2RlVCTFdudG9XSVFPUm5USXJfRWlScnAtZ2R1ejE5ZFMwOGdjTmhXWFFyS19IY0JUdDZBQ2hHYldacmllRHVseGtLYnlkVm5tVnotQUhqWkFmOXh3a0taVGE3OE5KV1pMNGFDaFdGQTZieGFUNTJySDBRMjBLM0phbDln?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T18:53:39.000Z",
+      "source": {
+        "name": "الشرق الأوسط",
+        "url": "https://aawsat.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "aawsat.com"
     },
     {
       "title": "«الكهرباء»: على المكاتب الهندسية مسؤولية تصميم نظام تسخين المياه المناسب في المباني - جريدة الأنباء الكويتية",
@@ -480,6 +1220,24 @@
       "preferredSite": ""
     },
     {
+      "title": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية - جريدة الأنباء الكويتية",
+      "description": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية جريدة الأنباء الكويتية",
+      "content": "«التجارة» تستحدث 3 أنشطة اقتصادية للتحقق الرقمي وتنسيق الأزياء والطاقة الشمسية جريدة الأنباء الكويتية",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Tb21BRzhnVnlXQVBoZF9OeV81d0s2TG85eUV4SWlWSXNRSU1wQkVCS0M5VnRFeGRacWVLa1dHV295Wko3NG1qbw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T17:42:54.000Z",
+      "source": {
+        "name": "جريدة الأنباء الكويتية",
+        "url": "https://www.alanba.com.kw"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "kuwait"
+      ],
+      "topic": "power",
+      "preferredSite": "alanba.com.kw"
+    },
+    {
       "title": "Prime Minister: Government Implementing Strategic Plan to Boost Associated Gas and Crude Oil Production Capacity - وكالة الانباء العراقية (واع)",
       "description": "Prime Minister: Government Implementing Strategic Plan to Boost Associated Gas and Crude Oil Production Capacity وكالة الانباء العراقية (واع)",
       "content": "Prime Minister: Government Implementing Strategic Plan to Boost Associated Gas and Crude Oil Production Capacity وكالة الانباء العراقية (واع)",
@@ -589,24 +1347,6 @@
       "preferredSite": "ina.iq"
     },
     {
-      "title": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات - NadorCity.Com",
-      "description": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات NadorCity.Com",
-      "content": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات NadorCity.Com",
-      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNXzI1ODAteUszTThkdmpRT0FWNEJuajFmdm4xRktXeDZSVjBLbWVtUGthMzVSUkhHQ2tlRnZHdlZUM1ExVkx4QUYwNFlsd0k2TjNXOU1xNVF5T3dPU3JsVWp2emE5SFlMcmlmMVFlNFVuMWNxcWJaOE5ZUk9SNTJqdkZwZTZCUV93WFpXTWxjbkRpZEFjZjJVZ3NOUUI3M2ozV1VlcDhhNVV3akJYR0ZTR1JDRGJvRUdsbWxmdF9XUjFSeEQya2NCU0NBbnRhY0Y4TXlkcHpfWkxacTdWc3B2cjQ1aWh2d05Tc3BxZWNSaFdSSl82c0tSTTZxU1dZcmt3dVFVRjdUYjRHR1NVMThHT3pNcGZJOTMtVWVaaXFMUHdLQjlhRGRlV3RLVnpfaXlnMm1SLUVhUjJUdm5hT21KSFMySnhjVWYyaFRCMnhsMENDREpBOVVWaHJWZ0NOUVZDbGxNSnZiUm5jbVFpTDMxLXBxejZBajRaZDREOUxWbDBDdDJad19jQ1ZDYVloQ1N0cjVuaEhzeGlMSDFMbFc3djlaSldwUnNQOE9tU2FVaUtTbXp5cnV6Mk56c3RSUldlZG9OamZvdHYwVXJIdGJfOTc5OWpCcExneHlYd1RQcS1uMTVIb1prdUJqM2dLeXRaNV9aUEYtM2RnaUpCUDM4?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-20T16:52:27.000Z",
-      "source": {
-        "name": "NadorCity.Com",
-        "url": "https://www.nadorcity.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "morocco"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
       "title": "رئيس نيسان مصر: تأهيل كوادر الكهرباء والصيانة شرط أساسي لمستقبل التنقل الكهربائي في مصر - الأهرام اوتو",
       "description": "رئيس نيسان مصر: تأهيل كوادر الكهرباء والصيانة شرط أساسي لمستقبل التنقل الكهربائي في مصر الأهرام اوتو",
       "content": "رئيس نيسان مصر: تأهيل كوادر الكهرباء والصيانة شرط أساسي لمستقبل التنقل الكهربائي في مصر الأهرام اوتو",
@@ -623,6 +1363,24 @@
       ],
       "topic": "power",
       "preferredSite": ""
+    },
+    {
+      "title": "رئيس كارجاس يتفقد محطات الشركة بمدينة العريش لمتابعة كفاءة التشغيل وتعزيز خطط التوسع بشمال سيناء",
+      "description": "في إطار استراتيجية وزارة البترول والثروة المعدنية للتوسع في استخدام الغاز الطبيعي كوقود نظيف واقتصادي، وتعزيز تواجد شركات القطاع بمختلف محافظات الجمهورية، قام الدكتور المهندس محمد إسماعيل، رئيس مجلس الإدارة والعضو المنتدب لشركة الغاز الطبيعي للسيارات «كارجاس»، بجولة تفقدية لعدد من محطات الشركة بمدينة العريش بمحافظة شمال سيناء، لمتابعة سير العمل والوقوف على كفاءة التشغيل […] The post رئيس كارجاس يتفقد محطات الشركة بمدينة العريش لمتابعة كفاءة التشغيل وتعزيز خطط التوسع بشمال سيناء appeared first on جريدة باور نيوز الاخبارية .",
+      "content": "في إطار استراتيجية وزارة البترول والثروة المعدنية للتوسع في استخدام الغاز الطبيعي كوقود نظيف واقتصادي، وتعزيز تواجد شركات القطاع بمختلف محافظات الجمهورية، قام الدكتور المهندس محمد إسماعيل، رئيس مجلس الإدارة والعضو المنتدب لشركة الغاز الطبيعي للسيارات «كارجاس»، بجولة تفقدية لعدد من محطات الشركة بمدينة العريش بمحافظة شمال سيناء، لمتابعة سير العمل والوقوف على كفاءة التشغيل […] The post رئيس كارجاس يتفقد محطات الشركة بمدينة العريش لمتابعة كفاءة التشغيل وتعزيز خطط التوسع بشمال سيناء appeared first on جريدة باور نيوز الاخبارية .",
+      "url": "https://powernews.cc/?p=297031",
+      "image": "",
+      "publishedAt": "2026-12-20T16:38:52.000Z",
+      "source": {
+        "name": "جريدة باور نيوز الاخبارية",
+        "url": "https://powernews.cc/"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "powernews.cc"
     },
     {
       "title": "Hydrogène vert: Une étude allemande évalue le potentiel de l’Algérie à plus de 150 millions de tonnes par an - L'Echo d'Algérie",
@@ -662,6 +1420,24 @@
       "preferredSite": ""
     },
     {
+      "title": "دبي تتجاوز مستهدف الطاقة النظيفة لعام 2030 قبل أربع سنوات من الموعد - emirates24.net",
+      "description": "دبي تتجاوز مستهدف الطاقة النظيفة لعام 2030 قبل أربع سنوات من الموعد emirates24.net",
+      "content": "دبي تتجاوز مستهدف الطاقة النظيفة لعام 2030 قبل أربع سنوات من الموعد emirates24.net",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYVWtueHVJMHNCLVRGVFE0bVZMRXNfRi1DMVVveTF2VEFBQXhuajl0YTdCUU92MHdlNFdzNE1UN0dSODd6WjB2T2FWQkdoY0hYTUdF?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T16:05:12.000Z",
+      "source": {
+        "name": "emirates24.net",
+        "url": "https://emirates24.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "UAE"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
       "title": "Énergie verte : l’ONEE raccorde le parc éolien de Bir Anzarane au réseau national - H24info",
       "description": "Énergie verte : l’ONEE raccorde le parc éolien de Bir Anzarane au réseau national H24info",
       "content": "Énergie verte : l’ONEE raccorde le parc éolien de Bir Anzarane au réseau national H24info",
@@ -675,6 +1451,24 @@
       "provider": "Scheduled Google News index",
       "regions": [
         "morocco"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "نيسان مصر تستعرض مستقبل التنقل الكهربائي وتقنية e-POWER في منتدى EV Electrify Egypt - Pioneers Misr",
+      "description": "نيسان مصر تستعرض مستقبل التنقل الكهربائي وتقنية e-POWER في منتدى EV Electrify Egypt Pioneers Misr",
+      "content": "نيسان مصر تستعرض مستقبل التنقل الكهربائي وتقنية e-POWER في منتدى EV Electrify Egypt Pioneers Misr",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YWG1aTkI2Wk9TQjhRVDE0OVlQOHF6ZDk4RUlWV3RwRWJ6aEEwUlh3QzE5TE1nLW1RZnZsN2lhZzMxOC1aNERZ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T15:59:10.000Z",
+      "source": {
+        "name": "Pioneers Misr",
+        "url": "https://pioneersmisr.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
       ],
       "topic": "power",
       "preferredSite": ""
@@ -950,6 +1744,24 @@
       "preferredSite": "rudaw.net"
     },
     {
+      "title": "بالتعاون مع منطقة مصر الوسطى.. «إنيرجيا للطاقة» تنجح في إطلاق التيار بمحطة محولات قشيشة جهد 66/11 ك.ف",
+      "description": "نجحت شركة إنيرجيا للطاقة، بالتعاون مع منطقة مصر الوسطى التابعة للشركة المصرية لنقل الكهرباء، في وضع الجهد على محطة محولات قشيشة جهد 66/11 ك.ف، وذلك في إنجاز جديد يعكس كفاءة الشركة وقدرتها على تنفيذ المشروعات القومية وفق أعلى معايير الجودة وفي توقيتات قياسية. جاء ذلك تنفيذاً لتوجيهات المهندسة منى رزق، رئيس مجلس إدارة الشركة المصرية […] The post بالتعاون مع منطقة مصر الوسطى.. «إنيرجيا للطاقة» تنجح في إطلاق التيار بمحطة محولات قشيشة جهد 66/11 ك.ف appeared first on جريدة باور نيوز الاخبارية .",
+      "content": "نجحت شركة إنيرجيا للطاقة، بالتعاون مع منطقة مصر الوسطى التابعة للشركة المصرية لنقل الكهرباء، في وضع الجهد على محطة محولات قشيشة جهد 66/11 ك.ف، وذلك في إنجاز جديد يعكس كفاءة الشركة وقدرتها على تنفيذ المشروعات القومية وفق أعلى معايير الجودة وفي توقيتات قياسية. جاء ذلك تنفيذاً لتوجيهات المهندسة منى رزق، رئيس مجلس إدارة الشركة المصرية […] The post بالتعاون مع منطقة مصر الوسطى.. «إنيرجيا للطاقة» تنجح في إطلاق التيار بمحطة محولات قشيشة جهد 66/11 ك.ف appeared first on جريدة باور نيوز الاخبارية .",
+      "url": "https://powernews.cc/?p=297011",
+      "image": "",
+      "publishedAt": "2026-12-20T14:27:01.000Z",
+      "source": {
+        "name": "جريدة باور نيوز الاخبارية",
+        "url": "https://powernews.cc/"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "powernews.cc"
+    },
+    {
       "title": "هيئة كهرباء ومياه دبي تتجاوز مستهدف الطاقة النظيفة قبل موعده.. ما خطة مجمع محمد بن راشد؟ - www.mltzm.com",
       "description": "هيئة كهرباء ومياه دبي تتجاوز مستهدف الطاقة النظيفة قبل موعده.. ما خطة مجمع محمد بن راشد؟ www.mltzm.com",
       "content": "هيئة كهرباء ومياه دبي تتجاوز مستهدف الطاقة النظيفة قبل موعده.. ما خطة مجمع محمد بن راشد؟ www.mltzm.com",
@@ -1038,6 +1850,24 @@
       ],
       "topic": "power",
       "preferredSite": "zawya.com"
+    },
+    {
+      "title": "«كهرباء لبنان» تعتزم قطع التيار عن مؤسسات الدولة المتخلّفة عن السداد - الشرق الأوسط",
+      "description": "«كهرباء لبنان» تعتزم قطع التيار عن مؤسسات الدولة المتخلّفة عن السداد الشرق الأوسط",
+      "content": "«كهرباء لبنان» تعتزم قطع التيار عن مؤسسات الدولة المتخلّفة عن السداد الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPRTJ5c3Vpd2I0NTY1TnltbG05Z0NVZURvSU1IZTNScGRwb0RRSE5xbTlvNFZNT1NDMmlhbV9VaGhEVE5fend3QUpMbTlZc1lxMTRoSm52a2hSNWczYnBsWU82VnlsYzc3WUQ1cWY0eS1CSkpOTDd3UDAyMmZQVnM5TjFiQjNxeHdYOEc0RzNwZE5tWU1BMm16YTU1aFF2RHhMNVQyUXZtdmlqSGVmakt6NDMzOUtnVUI1aEcwd3oxWTBZWVROQlZCNXVfWlQzcDRMNjNZdWVRMXJMZG9UZkZLWTJvQnpibmx3MHlwcEpZZ1d2SWpHTFFUakFPdmh1UFBZOWp4Z0ZhbjBuQmg4ZVZxazlMUVdNUHNUcWQxalVIblVUUnpBSi1qeENwcGFzMXkySW04QkZqanBzUEdXMmN0RjR6bmNQNlZtOEhCbnMxOV9oRC1jc29LNU1wVFd1OF9rNUlwTm1Ud25KSmc2dzZxeE1HSWdrQlBzbWY5S2NEYUpFLVRhb0JMYlJCM290Wi1qbVBpTUY5MFAyRENsa19QRVhOWHJfY2cxRy1fcGF2cGdTQXRWUVdFRHFCMFRGTWpEMjF4MWdfOUxLTGFvb3FiRXVxLVJEZjZFTjRrdFdrLVlKZzJOMUdrdHlwMzJOT2J6dFp3b09mdXRmdzNDT0NlZlZEajRDN1BjN3ZMZmxVd3phWEh6c2o5a18zYUYyTE11UVB0MlViNjJrcDhxdTB5NHRXTkpKNlFOVExUYm9tbjFkSUlvb25rQUp1SWNxVGV3cEhYTGcxV2RpbEJDSHYydGkxUlpZM1g2cFNsdllOb3RvdG5wcE8yNVA3cU1laExzblNkV09mdVo1TG1OSThZUkNYSDEzOHNTVElkOVd1ZnkyZw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T13:51:49.000Z",
+      "source": {
+        "name": "الشرق الأوسط",
+        "url": "https://aawsat.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "lebanon"
+      ],
+      "topic": "power",
+      "preferredSite": "aawsat.com"
     },
     {
       "title": "صفائي يتفقد محطة محولات كهرباء جرجا لرفع جهدها بتنفيذ الخرافي ناشيونال - جريدة المال",
@@ -1346,6 +2176,24 @@
       "preferredSite": "powernews.cc"
     },
     {
+      "title": "President Outlines Plans to Boost Solar Power Generation in Iran - Tasnim",
+      "description": "President Outlines Plans to Boost Solar Power Generation in Iran Tasnim",
+      "content": "President Outlines Plans to Boost Solar Power Generation in Iran Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlN5VVk3d1kwWjB1LW5zMTdsQW5la3MzeXN4bXZTZzJxUW0wUkd5U1ZkTGg2cnNLdlBOQUd0TkoxdFFPbUU5SXlIRmh5WmJ5S3l1aTZySnM1b25IeE42bDhyTUJVMk14dnY2cEJYb2FjaTAzZXg4TjQ3N0YwZk9JOXIwaDN2QWVtLXdoLXlmTk53NWhTeTMzaXZVYk5RbGwweHM4ekotdnd1RWZKcFE4TmxpZDhWNGZu0gG-AUFVX3lxTE84dVNoZDFSTUtmZ2NuNTNNeWFyUlhadkpfLTVHS3JmMVE2a1phdTdkNkFqVXg5ZHFzREV2YlU1Q1BLTzhZYWw2SFJlY0hBTTBDWG1mZXd6Yk9JYkhSQUNLMXpDZ09HVERwd0R3MERFZ3JQUHNzSjZvLTFFR2RnbkZOeEFjVDdUb21QVkdFb05UblFmZmRUUFZXT2dFTElnMjVkQTYtZFpmUWJvcjgyT3VzNzZjcDB0SzZDQ0VMVHc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T12:17:50.000Z",
+      "source": {
+        "name": "Tasnim",
+        "url": "https://www.tasnimnews.ir"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
       "title": "«حسبي الله ونعم الوكيل».. مؤمن زكريا يشكو ارتفاع سعر الكهرباء - المصري اليوم",
       "description": "«حسبي الله ونعم الوكيل».. مؤمن زكريا يشكو ارتفاع سعر الكهرباء المصري اليوم",
       "content": "«حسبي الله ونعم الوكيل».. مؤمن زكريا يشكو ارتفاع سعر الكهرباء المصري اليوم",
@@ -1395,6 +2243,24 @@
       "provider": "Scheduled Google News index",
       "regions": [
         "algeria"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "المكتب الوطني للكهرباء يشغل منشآت ربط محطة بئر أنزران الريحية بالشبكة الوطنية باستثمار 763 مليون درهم - MCG24",
+      "description": "المكتب الوطني للكهرباء يشغل منشآت ربط محطة بئر أنزران الريحية بالشبكة الوطنية باستثمار 763 مليون درهم MCG24",
+      "content": "المكتب الوطني للكهرباء يشغل منشآت ربط محطة بئر أنزران الريحية بالشبكة الوطنية باستثمار 763 مليون درهم MCG24",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rSEN3WXJQa1lZS1hVMkVlczVOd3NmRndRVnFtM3hobFpVNzVoTWYzY05IMFBVVFJOdEJ1MkxMUDN1QdIBSkFVX3lxTE56V0paR3pfdmJMN2ZNdWdEWHVsaEhhaDJ1VkcyeVFFRmFrUDFjaUotQWNGbW0tbm56Zm1RQ0NkTUM4NVUxczByNWRB?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T12:00:34.000Z",
+      "source": {
+        "name": "MCG24",
+        "url": "https://www.mcg24.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "morocco"
       ],
       "topic": "power",
       "preferredSite": ""
@@ -1688,24 +2554,6 @@
       "preferredSite": ""
     },
     {
-      "title": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah - Gulf Daily News (Bahrain)",
-      "description": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah Gulf Daily News (Bahrain)",
-      "content": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM05odmZJRTk3bFljN2hzWmNrLWx0WENKdlB6WG0xNDFscGdYSW44RlZ6aXQxcFhlamRLcnVvQWMzVW1JcGNSWGxreTYtSF9JQmc0eUtQdWlMWUMzQ2kwdS1LODdHZi1GVHVqUVctdXlydDJUMjB1eHF6VU93SXJQeGpjOFBwdHlBcUZhOGxpazlMUGwzQTlRZ0VnLTJOS0N1UUFlRGRPam43bHdy?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-20T10:48:52.000Z",
-      "source": {
-        "name": "Gulf Daily News (Bahrain)",
-        "url": "https://www.gdnonline.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "gdnonline.com"
-    },
-    {
       "title": "تفاصيل صفقة كهرباء ملعب \"تيسيما\" - Hespress",
       "description": "تفاصيل صفقة كهرباء ملعب \"تيسيما\" Hespress",
       "content": "تفاصيل صفقة كهرباء ملعب \"تيسيما\" Hespress",
@@ -1740,6 +2588,24 @@
       ],
       "topic": "oil-gas",
       "preferredSite": ""
+    },
+    {
+      "title": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah - Gulf Daily News (Bahrain)",
+      "description": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah Gulf Daily News (Bahrain)",
+      "content": "KSA: Saudi-led coalition says Houthi drone struck gas company in Jeddah Gulf Daily News (Bahrain)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90NTk2cFlKcEZxODR3MWRLeXJReTBCVjZDT0s2czlLaXdxM1gyZy00TmdKSTlSMDFOdnpWc2t0Y0x4eGJrSlBVWTJqZTFWY05SWWIw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T10:44:25.000Z",
+      "source": {
+        "name": "Gulf Daily News (Bahrain)",
+        "url": "https://www.gdnonline.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "gdnonline.com"
     },
     {
       "title": "50 مليار جنيه تثير الجدل.. طلب إحاطة بشأن تحميل شركة نقل الكهرباء مديونيات قطاع البترول - المصري اليوم",
@@ -2428,6 +3294,24 @@
       "preferredSite": "kuna.net.kw"
     },
     {
+      "title": "دبي تسبق الزمن.. إنجاز قياسي في مسيرة الطاقة النظيفة - قناة ومنصة المشهد - أخبار العالم اليوم",
+      "description": "دبي تسبق الزمن.. إنجاز قياسي في مسيرة الطاقة النظيفة قناة ومنصة المشهد - أخبار العالم اليوم",
+      "content": "دبي تسبق الزمن.. إنجاز قياسي في مسيرة الطاقة النظيفة قناة ومنصة المشهد - أخبار العالم اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOSnlieTNpZHJBQ3QwSjBvYzdhQl9RbVhXa0k1SkJrLU1fSFFCX3hvMmVzZmRkVWxMaVE4azh5QWk1RlJGZUwzZWVCWDlmbFR0aFFEV2I1SHQ3dHBJZVNVR3BhMTF0QVpBcW0yZkdFZFNDMS1mbS10eVBQcUxvZGxsdUh6dHJIZXo1a2FmQzdBYTFFa0VGblBYRWh6aWhnWnhoS3Z0ZWc5WHZFQUJDOUxOanhsU3hEZndUMzhHcVdWOHRYRXI1U0Y1ZENRZW03bDZRV0JUa3pWdnFQZ1NyVkRCN2ctUTlnX21PUzZuZTJnYWpkeFk0N3V1bmVkLTROYk1aYmo5Z3FhS3lmcXUzVHVWeTFyazQzb0tXWEpPU0JDQ25MZmJQaHhzRERNcUF5V3QyUTNCZ2s3RGoyakNTVFhFNjJadS1iX0x2NjZZNHFHTE1rcUFXS0lxXzJsdlNKcXl1SmhlVHE1V1lXeU5BdFI2Sy1sdGY5TmFialExV1ltaFNpZW45OHlrUlk0Uk9LTlVkUjY3UVFsVFlUSDlxMWptMWhCWTZfWGxHRkRnWjZzYkFqZ0FaTGxPSktUdDVDVWR0Sk1wby15X0FTMl94TUZTRHBjT1NfVXN2LTRWVkdsRHVST2VxeHhfeWk2QmNUMS1YRFY2T0hDQ2ozYWJnSThCaDBOZ2Q5aGwtU0ZtTUFZeG9LRmN3REdZcE1GR0RVaHhVekp0VnZ1OErSAa4EQVVfeXFMTnU4M0dLZS1WOGVtUC1lNnFfaXk4aGpzN2JUMlU3aVdvcVZ6Sk5jYTJ2SVVpVGdQR2g1WlMwaUZNUVAwbkdhOFgwLWtuN2FEbWJCenh6Y2Z3UEJMSDNScEpMb2J2UU5wLUtDVUhIUjg5clk0QU1kVHZ2NEd2STBleWh4QkY3X3RJeU9NdUh0QUJOVEJMZFFiRGJTZmk2Nk13R3BjcTl4NG5VVTBPWDJxQXdzclNPN2xzdkpfZ1dPV2tXdEFuV2hLTVE4MjJWYjBmLTZIZ296NGMxcWctUUtDNW5qN0YzWXM5V19TUFhMNmVmZ3JBNF9RYWlMQ1pYOGpGN0FzT01ZMmVYdk1IdUZuQkZZQVVwWmtKUi0xMUlkUHFPVHdCMVYtbHJJSWdBTUJ6TlFIVGpSODltclM1elRhNUppVFJrTUFpTjJQNmFXNFFYSlBubGZUeEk2TURiMHl6TDRlVVp6WklzR3RUaDYxWHg2c2NUcHJZNlc5MEluNG95THZQV0E5YkJWblIzaFVwVUVtZ3RtZGYzR0tPNkJ0NDRjRmw0eU1ZaEIzemNMSTQzVUItVDQ3WW5yZnp2SGVxVVJfQVlsME1ITDBtcGxON2syU1g4RmdZcHBLQUo0RVBxclhxOXB2cllGbEdPLW1US2J1YUV6NENGRVY4MFp6UUVYYjB3SElfaUNzZkhnVEQ4MlkzX2RyeUFDSTZxMzF1Q0R3Qk5zdVRxS2xlSW1B?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T08:24:52.000Z",
+      "source": {
+        "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
+        "url": "https://www.almashhad.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "UAE"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
       "title": "\"أديس\" السعودية تستهدف زيادة إنتاج الغاز من حقول في سوريا 20% - الشرق بلومبرغ",
       "description": "\"أديس\" السعودية تستهدف زيادة إنتاج الغاز من حقول في سوريا 20% الشرق بلومبرغ",
       "content": "\"أديس\" السعودية تستهدف زيادة إنتاج الغاز من حقول في سوريا 20% الشرق بلومبرغ",
@@ -2862,6 +3746,24 @@
       "preferredSite": "shafaq.com"
     },
     {
+      "title": "النفط والغاز في ليبيا خلال نوفمبر.. أرقام إيرادات الإنتاج والتصدير والاستهلاك - اخبار ليبيا",
+      "description": "النفط والغاز في ليبيا خلال نوفمبر.. أرقام إيرادات الإنتاج والتصدير والاستهلاك اخبار ليبيا",
+      "content": "النفط والغاز في ليبيا خلال نوفمبر.. أرقام إيرادات الإنتاج والتصدير والاستهلاك اخبار ليبيا",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoTTRncG40MmpfOEwwWENfaFZWcjcxbHVXYldqYU52Um5Rdm15a0pJUFFXWEM1R2w0MnYtWlpIZF9kWU82UFBBTmdMQUxTS2MzSlBoOC1BTEJ0X25HcWhpLVNDSEc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T05:18:28.000Z",
+      "source": {
+        "name": "اخبار ليبيا",
+        "url": "https://www.libyaakhbar.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "libya"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
       "title": "العالم يواجه أزمة طاقة.. مصطفى جمال يكشف تداعيات اضطراب إمدادات النفط - اليوم السابع",
       "description": "العالم يواجه أزمة طاقة.. مصطفى جمال يكشف تداعيات اضطراب إمدادات النفط اليوم السابع",
       "content": "العالم يواجه أزمة طاقة.. مصطفى جمال يكشف تداعيات اضطراب إمدادات النفط اليوم السابع",
@@ -2969,6 +3871,24 @@
       ],
       "topic": "power",
       "preferredSite": "gdnonline.com"
+    },
+    {
+      "title": "متحدث النفط العراقية لـ\"الطاقة\": طالبنا أوبك بحقنا الطبيعي.. وهدفنا 7 ملايين برميل يوميًا - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "description": "متحدث النفط العراقية لـ\"الطاقة\": طالبنا أوبك بحقنا الطبيعي.. وهدفنا 7 ملايين برميل يوميًا الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "content": "متحدث النفط العراقية لـ\"الطاقة\": طالبنا أوبك بحقنا الطبيعي.. وهدفنا 7 ملايين برميل يوميًا الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSEl0VGQ3Qm5sU3pwRkxVdzdETHBGLVNFTnFzNl9IOGUyVkJna29wTHgyb1VuQVpZZWxZUWhzVnBENlBUUHhFWno0ODIwNmhBUnRUN2xMUHlYMmduZTBRTjBXdTc1SWh6ZFhFT2hnV0FxcG5FZVVyM0VxNGhZbWNQTnA2a3dQZlVVLW9OQmZIeFR1b1oyaFZjMGhnSWpuTTA5SU9KQW5IcnZTd0Q4dWdNRVlHNmVzcWVBejBVcXhuRzk1MlBZbE9HSDhHTnFFNjlzV2NGdlYzYkFkQmdhUmRUVTM2dWxxMW1Uek9GVEtpTWo4LTBHX2ptc0l6eE9KNVZ0eXowSm9SM0V6eV9yNWJzWmdXaFlGaS0zdnNfMGxmcHF2QllFSG84c3RGTHotX2FobVEtOXRjbGY1THQ2amtEZVFrZw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-20T00:00:16.000Z",
+      "source": {
+        "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+        "url": "https://attaqa.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "attaqa.net"
     },
     {
       "title": "خطأ شائع عند تشغيل السخان الكهربائي يزيد فاتورة الكهرباء.. كيف تتجنبه؟ (6 نصائح مهمة) - المصري اليوم",
@@ -3915,25 +4835,6 @@
       "preferredSite": ""
     },
     {
-      "title": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية - https://www.sabanew.net/",
-      "description": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية https://www.sabanew.net/",
-      "content": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية https://www.sabanew.net/",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kMmY2TzdjTnVhcmRaaktIVjBYYnFjazdJVkVibGI1QzA4V0l0cTFIQS1DN045Yk51Uk1NYmU1QVZVS1N2Tkc0TzV1NEltRWJq?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-19T16:19:38.000Z",
-      "source": {
-        "name": "https://www.sabanew.net/",
-        "url": "https://www.sabanew.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia",
-        "yemen"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
       "title": "المخاطر الجيوسياسية ترفع أسعار النفط - البيان",
       "description": "المخاطر الجيوسياسية ترفع أسعار النفط البيان",
       "content": "المخاطر الجيوسياسية ترفع أسعار النفط البيان",
@@ -3965,6 +4866,24 @@
       "provider": "Scheduled Google News index",
       "regions": [
         "mena"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "ميليشيا الحوثي تعلن استهداف 3 محطات كهرباء في جازان بالسعودية - البوابة نيوز",
+      "description": "ميليشيا الحوثي تعلن استهداف 3 محطات كهرباء في جازان بالسعودية البوابة نيوز",
+      "content": "ميليشيا الحوثي تعلن استهداف 3 محطات كهرباء في جازان بالسعودية البوابة نيوز",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Bc1gxRldiM0V5XzNZYW5QMjBUbmxIUjVkZUpVUmRWNkFqMk5QYjM0c3BKdzRjOGR5VEJsMEJHVUlxXzYwdHV2VUhQZnk?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T16:11:00.000Z",
+      "source": {
+        "name": "البوابة نيوز",
+        "url": "https://www.albawabhnews.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
       ],
       "topic": "power",
       "preferredSite": ""
@@ -4294,24 +5213,6 @@
       ],
       "topic": "power",
       "preferredSite": "almalnews.com"
-    },
-    {
-      "title": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين - وكالة الانباء العراقية (واع)",
-      "description": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين وكالة الانباء العراقية (واع)",
-      "content": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين وكالة الانباء العراقية (واع)",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16cXl3TlFvTzRiZkYzM2ZxMUQ5TjVuUU43LTBGYmVQMHM2Qkg2cE5CekdkN1ZFU1dTNTFwMkFLS2ZmZl9LblpkTW1ZVmc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-19T15:20:34.000Z",
-      "source": {
-        "name": "وكالة الانباء العراقية (واع)",
-        "url": "https://ina.iq"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "power",
-      "preferredSite": "ina.iq"
     },
     {
       "title": "الحوثيون يعلنون استهداف 3 محطات كهرباء في منطقة جازان السعودية - Masrawy",
@@ -5637,6 +6538,24 @@
       "preferredSite": ""
     },
     {
+      "title": "تونس والكوت ديفوار تتطلعان إلى توسيع التعاون في مجال الطاقات المتجددة وتبادل الخبرات - Radio Nationale Tunisienne - الإذاعة الوطنية التونسية",
+      "description": "تونس والكوت ديفوار تتطلعان إلى توسيع التعاون في مجال الطاقات المتجددة وتبادل الخبرات Radio Nationale Tunisienne - الإذاعة الوطنية التونسية",
+      "content": "تونس والكوت ديفوار تتطلعان إلى توسيع التعاون في مجال الطاقات المتجددة وتبادل الخبرات Radio Nationale Tunisienne - الإذاعة الوطنية التونسية",
+      "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOMlV3bFZkRXhfQk1Kdnk5UlhWejdqaHVJLS1yU1Z1MVhRNmc4LTlqbHRqNC1KaU44YlpuWXYzRF9OTk9RRzdmajRmcUQtMjR6emxUWXlSZ3czTDZBb1Y1dVJKOHJXQjNMV2VaWjhQeUtNZlFCM1Q1RVQyd1g5TVhjcGVRUnJoRzFJVVJQODY5TjA0U1lJTXBHbi1vWmxULXhmWGNnbFZxcHZGanhfMldFSVBfbnFDQU42TXR3NUZab25YNWY1UWZuZ1h5OXEzQ1hJTlh4TDBZUVlQMVIzU1dxcTlsWnZ1QmF1RV85Q0FLQjVHUlFhN2VkYU85LTBKbzllTjJCUGlNY19iVkhTUFJiZkMtRlFMc19IcTlOQlZXODJpQnI0OTE5MU1MMEpXbEpINHh6WTZqclRlcXJ6Sk80TktSN09uMWFWZHplaTFjbEJDQkNoMHJIOHpMWU5SUVAtRUMtaklncTk5TnVGSUhsT2wtaldhdzA0SnlJa3IyNGZhcmV3YmVSWkxJM2tPeFU0ZlQ5QXJnNE96blJnRTJLRk1TMFBRRHdSVUptUlNTaTBFY3pXS3BkN1diSk9pNTJxNzRJNUhoNnEtWGxfSWhDbzBvLVYxZmx3cFI1TkttTGFDRGpNTW94Y0M2Rnh4M2FscFVZMURlZTZ6b1hCOUE5QUdFMGZYVExZSWRNRUxHUjk1YjhETVhVUFpkbDEtMXJkajhxdXBobGtpcVZjTEFYX0hWVHlzN1FGUFpITEpMZlJWZk56a3hQMmEzYWIwVkFFUGo1Rmh1WXE5UElYVHljT2dObEd4ZEZyV1BOR2prRHpCV3g0dUVTRGlFMGhJcm9NZ1o3b0I1bzBOMy1lTHNacVlCYk9qdXRlN1d6YmE2ZjEwVWxoZ0FCWXlzNFBVejBsY3dTZjFLMXd0NFVLWnBPVQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T11:41:00.000Z",
+      "source": {
+        "name": "Radio Nationale Tunisienne - الإذاعة الوطنية التونسية",
+        "url": "https://www.radionationale.tn"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "tunisia"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
       "title": "وزير النفط نهج الأمير يشكل منطلقا أساسيا لمواصلة مسيرة الإصلاح والتنمية - جريدة الأنباء الكويتية",
       "description": "وزير النفط نهج الأمير يشكل منطلقا أساسيا لمواصلة مسيرة الإصلاح والتنمية جريدة الأنباء الكويتية",
       "content": "وزير النفط نهج الأمير يشكل منطلقا أساسيا لمواصلة مسيرة الإصلاح والتنمية جريدة الأنباء الكويتية",
@@ -6036,6 +6955,25 @@
       "preferredSite": ""
     },
     {
+      "title": "الجزائر- تونس: إنجاز محطة كهرباء بقدرة 1400 ميغاواط - El Khabar",
+      "description": "الجزائر- تونس: إنجاز محطة كهرباء بقدرة 1400 ميغاواط El Khabar",
+      "content": "الجزائر- تونس: إنجاز محطة كهرباء بقدرة 1400 ميغاواط El Khabar",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPaGV0WHZjbjdRb0pQZUFFZjN4eGlRTVV4aUQ5R2diNlpNYjZOVmdPTjFRNUJlYXhNaC1jY1U1T0dMcVZVeEcwUU45SWpzWjZfYnFOZUMzMldfa1JCZDRNYmgxZ09IQW1adW91QUpsZTlHLS11TzJJcDBGc3NhUGtDVVVmRzZmR1JCSi1jQ2s3NmdRQzZfaVppekpNQUVKN3RrelRNMTh0QUNkTXpiY0ZQQ1ZmbG9SRmJSY0d2ZUR0SDdySzJSVFpvUmRBVS1vOG5LT2NPR3licGsweHlITTljVmRiTkNBcWJfcFFZYXVDX3pPeTNrYXBWekdGYjhwOVZRTzdQQ0RyTXNCQ0FNcTFvU0tFNmRSa0dGelRzOVZIMWtCMGRyWmQxQThheVhURDFUdmRadXVieTdwVUdEdTAyb0NicFRNbmNFU2NfRnAwQlBQV19faVl6dWprblFBX0Z3dVN2eVVhQmUtU1NwemUzMnlnTEdNNU5xVFctdVNTUk5VSVlDanROT3hTNW1MT0x3cmc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T09:39:34.000Z",
+      "source": {
+        "name": "El Khabar",
+        "url": "https://www.elkhabar.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "algeria",
+        "tunisia"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
       "title": "الكهرباء العراقية تحسم جدل الغاز الإيراني: تدفق محدود - المسلة الحدث كما حدث",
       "description": "الكهرباء العراقية تحسم جدل الغاز الإيراني: تدفق محدود المسلة الحدث كما حدث",
       "content": "الكهرباء العراقية تحسم جدل الغاز الإيراني: تدفق محدود المسلة الحدث كما حدث",
@@ -6383,6 +7321,24 @@
       "preferredSite": ""
     },
     {
+      "title": "وزير الطاقة الجزائري: نخطط لتنفيذ استثمارات كبيرة لتعزيز الإنتاج وتحويل المحروقات - كونا",
+      "description": "وزير الطاقة الجزائري: نخطط لتنفيذ استثمارات كبيرة لتعزيز الإنتاج وتحويل المحروقات كونا",
+      "content": "وزير الطاقة الجزائري: نخطط لتنفيذ استثمارات كبيرة لتعزيز الإنتاج وتحويل المحروقات كونا",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUXp1UTJjYU1wSWhqWlg3Q3hrcHdYRFRDQ1M2TzFhWUVCWG1xdEFRa3YzNVdSanhHQkd1V1daTEUtamcxMmlCX2tvcHdKQWJjcFBzZTIzR3FHQQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T08:30:44.000Z",
+      "source": {
+        "name": "كونا",
+        "url": "https://www.kuna.net.kw"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "algeria"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "kuna.net.kw"
+    },
+    {
       "title": "شركات الكهرباء الأمريكية - اليوم السابع",
       "description": "شركات الكهرباء الأمريكية اليوم السابع",
       "content": "شركات الكهرباء الأمريكية اليوم السابع",
@@ -6418,6 +7374,24 @@
       ],
       "topic": "oil-gas",
       "preferredSite": ""
+    },
+    {
+      "title": "Le ministre de l'Electricité visite le site de l’incident à la centrale de dessalement d'eau et de production d’électricité - كونا",
+      "description": "Le ministre de l'Electricité visite le site de l’incident à la centrale de dessalement d'eau et de production d’électricité كونا",
+      "content": "Le ministre de l'Electricité visite le site de l’incident à la centrale de dessalement d'eau et de production d’électricité كونا",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqU3dkY3dhYWNjTkswWVFodkVhSEdzcldxbmZnRXRIWWNpSDM1aFFKYmo4T0ZablFZR1cwR0psODRabUN0T2cwaEFiT1NPVjdpUGN3Z3hSQjRndw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T08:24:09.000Z",
+      "source": {
+        "name": "كونا",
+        "url": "https://www.kuna.net.kw"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "kuwait"
+      ],
+      "topic": "power",
+      "preferredSite": "kuna.net.kw"
     },
     {
       "title": "النفط الكويتي يرتفع إلى 74.99 دولار للبرميل - جريدة البورصة",
@@ -6472,6 +7446,24 @@
       ],
       "topic": "power",
       "preferredSite": "youm7.com"
+    },
+    {
+      "title": "وزير (الكهرباء والماء): التكامل الخليجي في الكهرباء والمياه يعزز أمن الموارد والجاهزية المستقبلية - كونا",
+      "description": "وزير (الكهرباء والماء): التكامل الخليجي في الكهرباء والمياه يعزز أمن الموارد والجاهزية المستقبلية كونا",
+      "content": "وزير (الكهرباء والماء): التكامل الخليجي في الكهرباء والمياه يعزز أمن الموارد والجاهزية المستقبلية كونا",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NbjVXRFVKb3NwOWhHUVdqaHZsajRDOUJqZDZvblIxM0FrTzU4NDFJVEs1S0ZiRXVaX1ZLUjk3RkotX3pjZVQ4anJBQkNHS0VjaWJyWkY5U3BCdw?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T08:05:33.000Z",
+      "source": {
+        "name": "كونا",
+        "url": "https://www.kuna.net.kw"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "mena"
+      ],
+      "topic": "power",
+      "preferredSite": "kuna.net.kw"
     },
     {
       "title": "سعر برميل النفط الكويتي ينخفض 04ر1 دولار ليبلغ 13ر103 دولار - كونا",
@@ -7217,6 +8209,43 @@
       "preferredSite": ""
     },
     {
+      "title": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية - https://www.sabanew.net/",
+      "description": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية https://www.sabanew.net/",
+      "content": "اليمن يدين بأشدّ العبارات الاعتداء الحوثي الإرهابي على محطة توزيع الكهرباء في منطقة جازان السعودية https://www.sabanew.net/",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kMmY2TzdjTnVhcmRaaktIVjBYYnFjazdJVkVibGI1QzA4V0l0cTFIQS1DN045Yk51Uk1NYmU1QVZVS1N2Tkc0TzV1NEltRWJq?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-19T00:18:00.000Z",
+      "source": {
+        "name": "https://www.sabanew.net/",
+        "url": "https://www.sabanew.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia",
+        "yemen"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "بيرل إنيرجي التابعة لآبار تفوز بعقد للاستثمار البترولي في خليج تايلند - Argaam",
+      "description": "بيرل إنيرجي التابعة لآبار تفوز بعقد للاستثمار البترولي في خليج تايلند Argaam",
+      "content": "بيرل إنيرجي التابعة لآبار تفوز بعقد للاستثمار البترولي في خليج تايلند Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVERDRWl3OFJuWHhiYWF6RDRPWWtxZXRrSm1aYUJFSzN0YW1lTC1iNzhwOWxfblZwSFo3Q1VNbVlHN3lnSWVkZ28tS3ZfV1AyNnJua1NoZHN0OWhqLTFocFNQS0ZYSS1N?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T23:53:01.000Z",
+      "source": {
+        "name": "Argaam",
+        "url": "https://www.argaam.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "argaam.com"
+    },
+    {
       "title": "Archives des prix du petrole - Algerie Eco",
       "description": "Archives des prix du petrole Algerie Eco",
       "content": "Archives des prix du petrole Algerie Eco",
@@ -7288,6 +8317,24 @@
         "tunisia"
       ],
       "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says - EnergyNow.com",
+      "description": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says EnergyNow.com",
+      "content": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDFNcFFKRVRpV0Zza251X0FJaVRGOUxsM3pmbk5manNwSWFQRnJvUU04Q19Uc3RWS2pNNkpUaDgtV3dMOFF6OEZMak9nUm9jWXRtOHQzcTZHQ1c1OUJsbC1sSGl6U3JwSWg5dUtvZFBKQTg4b0pMV1JhTVJjVFk0SzVsVnBiLV81ZFZ0SGtPMGZ3Wi1fV2dDYzZEX2xwUURIVGp6N2pFUThVS0g4T3c?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T23:03:39.000Z",
+      "source": {
+        "name": "EnergyNow.com",
+        "url": "https://energynow.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
       "preferredSite": ""
     },
     {
@@ -7471,6 +8518,24 @@
       "preferredSite": ""
     },
     {
+      "title": "«السعودية للطاقة» تخطط لاستثمارات بـ126 مليار دولار لتطوير الشبكة الكهربائية - الشرق الأوسط",
+      "description": "«السعودية للطاقة» تخطط لاستثمارات بـ126 مليار دولار لتطوير الشبكة الكهربائية الشرق الأوسط",
+      "content": "«السعودية للطاقة» تخطط لاستثمارات بـ126 مليار دولار لتطوير الشبكة الكهربائية الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPMlpELXNKSENQbE5zUm1zeWFTU3dlOGtJSVN1dFhydllCSXRMNzVjVzRjWjJ4MUVKZjFKZ3F1T2NzT3Z4TXlucXlxVTJqNkhvVXFCZU1WS1dYeEZ4QXhONm5QZzV3TzE0clhPUkVVc05TRVhsa3lpVFE1c3JEVjB4VnJ3TS1pSkxBbWxfSGdMNXVuZFVJZk1wa0ZXWlF4Sk1jVTFNV2E3Y1pZMEVsdEhiVVd2eFRGdHZEY1d5MmExQ3M5Y0FhaTF4bFMtYVpuaFZJR2d3eTFCVWs2VHZ3VG1mWEZPNHNZNjJ1M1daN08wUjh6UTVwalhaczNSSTFRelhXV3dLSDVkZnVqbDJGSGtORjJkbUw4ekRmMWRpdHNBVmczampUOUJocmtwUUNUM2trbmEwVUZRdlF0TnlDMkZXMmI1Qzd0cDdhalVrYW9oWi1Rd0ZCcnAzbEtiQ1hGdHA2b0Z4dVFzWEljQmN3c1NUNmp1YVNoSU9sanJRU1AtMFoxOUtfMHl6ZDYzR09UVmhabTNncWd5WFQ0Wko5dS1pLVJVcHI4ZzhBVGRiYjdocTFmNS1xQU5lc21lcHlZUV84VlpQTTEtTjZtQ1oyT3lzMW1ZaFhqYlZ1Qjc1dDZiZEZ3U05SR2l5Zk43T3dFQmVwRFJlaGpCQVdHQlM3OVkweFNOVmRxRnFvMnhNemlzc0hicWJ2TGNYMGFuWTM1eElWQ2ZzUTRKRTRsRVF0RHBrZVIxQXZBb2wtQXNGSE0ySG05aTJoTXpOUHpBbl84UzVoZ2FBNnpZLTBFb2cySjA5QWRsLTB4TEwxZ1FadUQ3Z3NPc2JqQlJmQy1EM0I0cVFoOGc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T21:45:35.000Z",
+      "source": {
+        "name": "الشرق الأوسط",
+        "url": "https://aawsat.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "power",
+      "preferredSite": "aawsat.com"
+    },
+    {
       "title": "أزمة الغاز تضغط على إيران.. تحذيرات من تهديد إمدادات الكهرباء والمنشآت الصناعية - مصادر نت",
       "description": "أزمة الغاز تضغط على إيران.. تحذيرات من تهديد إمدادات الكهرباء والمنشآت الصناعية مصادر نت",
       "content": "أزمة الغاز تضغط على إيران.. تحذيرات من تهديد إمدادات الكهرباء والمنشآت الصناعية مصادر نت",
@@ -7541,6 +8606,24 @@
       ],
       "topic": "power",
       "preferredSite": ""
+    },
+    {
+      "title": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين - وكالة الانباء العراقية (واع)",
+      "description": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين وكالة الانباء العراقية (واع)",
+      "content": "كهرباء صلاح الدين تعلن خطة من مرحلتين لإعادة تأهيل الشبكة في مناطق عودة النازحين وكالة الانباء العراقية (واع)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16cXl3TlFvTzRiZkYzM2ZxMUQ5TjVuUU43LTBGYmVQMHM2Qkg2cE5CekdkN1ZFU1dTNTFwMkFLS2ZmZl9LblpkTW1ZVmc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T21:20:55.000Z",
+      "source": {
+        "name": "وكالة الانباء العراقية (واع)",
+        "url": "https://ina.iq"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iraq"
+      ],
+      "topic": "power",
+      "preferredSite": "ina.iq"
     },
     {
       "title": "حريق في محطة كهرباء بجازان السعودية جراء هجوم حوثي - العربي الجديد",
@@ -7739,24 +8822,6 @@
       ],
       "topic": "power",
       "preferredSite": ""
-    },
-    {
-      "title": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف - الشرق بلومبرغ",
-      "description": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف الشرق بلومبرغ",
-      "content": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف الشرق بلومبرغ",
-      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNY255d0NMZVh0QjQ3LUFMaEUtdzQxS1RWVVJMS0pIQTFZX3NNNkR5WVJXeFh6RXhHOTNTVVotR09HLVEwMjBOaXJqdWM3MmdzbV9LSU1JcV9pd0hCWkFrbG5mRmloMTZaQ01uWloyRFVib0xKZ25lRk91blVSWXZxTzVSLVVOeTlMS2VGS3VLU1Nuc1NnSE5zY2JyYlk5XzM5Vm9OQ2tzUURLRUN4TkZ4OHZTYnRXNGNvemZVLUh3eTVBdHU3dTRVMGtvT2pJRWNQTnlSY3ZaOWp1ZC1wNWZBQzd1aGJfUXhiS0RjNXlhei0wVlVya0ZlQWhFaDMtTmNrNDJtRFk1VkJXMWJxN0tKNXFOLUxsekFkaXRQVXRuQ2N4YWh3bWw1SVVmc1llUVhPaG1YT0VKZ3N1ci1kSHo1a2IzbXVmbndYOFhYVmhmTjB6MllCTzAyY1JEaE1DOWZaWWhyeGRnTEcwU2ZGbnJycUFWUWxuQ2FObTFTbFVrLWt4WVdST2txdmZ6amxSTkozeUx6WVlRNE9mNlQyd2NMYWdkSmU4N1JySzNSUDlLNWNHMkVKSzdqMmlLMHlkMXZmWkpnQ0k2WXZCY2xVOEF2R3JsbkYzcHB4WkRWdnB0M1pBQQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-18T20:56:01.000Z",
-      "source": {
-        "name": "الشرق بلومبرغ",
-        "url": "https://asharqbusiness.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia"
-      ],
-      "topic": "power",
-      "preferredSite": "asharqbusiness.com"
     },
     {
       "title": "وزارة الطاقة السعودية: حريق بمحطة لتوزيع الكهرباء في جازان دون إصابات - بوابة الأهرام",
@@ -8011,6 +9076,24 @@
       ],
       "topic": "power",
       "preferredSite": "youm7.com"
+    },
+    {
+      "title": "عام / التحالف: محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان تعرضت لاعتداء من قبل الميليشيا الحوثية الإرهابية - وكالة الأنباء السعودية",
+      "description": "عام / التحالف: محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان تعرضت لاعتداء من قبل الميليشيا الحوثية الإرهابية وكالة الأنباء السعودية",
+      "content": "عام / التحالف: محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان تعرضت لاعتداء من قبل الميليشيا الحوثية الإرهابية وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsOHExMk9fVDdwVURGb0I1U0xSYmlibnB3ZnB4MGNaenFDMlRwMERkWHVCVVY1djk0aG9SN1VRcVJmMVY1bnc?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T19:50:45.000Z",
+      "source": {
+        "name": "وكالة الأنباء السعودية",
+        "url": "https://www.spa.gov.sa"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "power",
+      "preferredSite": "spa.gov.sa"
     },
     {
       "title": "بعد ارتفاع أسعار النفط عالميًا.. موعد اجتماع لجنة التسعير التلقائي لتحديد مصير سعر البنزين والسولار - المصري اليوم",
@@ -8536,6 +9619,24 @@
       ],
       "topic": "power",
       "preferredSite": "aawsat.com"
+    },
+    {
+      "title": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات - NadorCity.Com",
+      "description": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات NadorCity.Com",
+      "content": "صادرات الكهرباء الإسبانية نحو المغرب تقفز بـ35%.. تفاصيل مثيرة رغم أزمة العلاقات NadorCity.Com",
+      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNXzI1ODAteUszTThkdmpRT0FWNEJuajFmdm4xRktXeDZSVjBLbWVtUGthMzVSUkhHQ2tlRnZHdlZUM1ExVkx4QUYwNFlsd0k2TjNXOU1xNVF5T3dPU3JsVWp2emE5SFlMcmlmMVFlNFVuMWNxcWJaOE5ZUk9SNTJqdkZwZTZCUV93WFpXTWxjbkRpZEFjZjJVZ3NOUUI3M2ozV1VlcDhhNVV3akJYR0ZTR1JDRGJvRUdsbWxmdF9XUjFSeEQya2NCU0NBbnRhY0Y4TXlkcHpfWkxacTdWc3B2cjQ1aWh2d05Tc3BxZWNSaFdSSl82c0tSTTZxU1dZcmt3dVFVRjdUYjRHR1NVMThHT3pNcGZJOTMtVWVaaXFMUHdLQjlhRGRlV3RLVnpfaXlnMm1SLUVhUjJUdm5hT21KSFMySnhjVWYyaFRCMnhsMENDREpBOVVWaHJWZ0NOUVZDbGxNSnZiUm5jbVFpTDMxLXBxejZBajRaZDREOUxWbDBDdDJad19jQ1ZDYVloQ1N0cjVuaEhzeGlMSDFMbFc3djlaSldwUnNQOE9tU2FVaUtTbXp5cnV6Mk56c3RSUldlZG9OamZvdHYwVXJIdGJfOTc5OWpCcExneHlYd1RQcS1uMTVIb1prdUJqM2dLeXRaNV9aUEYtM2RnaUpCUDM4?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T17:16:27.000Z",
+      "source": {
+        "name": "NadorCity.Com",
+        "url": "https://www.nadorcity.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "morocco"
+      ],
+      "topic": "power",
+      "preferredSite": ""
     },
     {
       "title": "تراجع أسعار النفط 1%.. وبرنت يتداول دون 89 دولارًا - جريدة البورصة",
@@ -10515,6 +11616,24 @@
       "preferredSite": "kuna.net.kw"
     },
     {
+      "title": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف - الشرق بلومبرغ",
+      "description": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف الشرق بلومبرغ",
+      "content": "السعودية: إعادة الخدمة الكهربائية بعد تعرض محطة في جازان لمقذوف الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNY255d0NMZVh0QjQ3LUFMaEUtdzQxS1RWVVJMS0pIQTFZX3NNNkR5WVJXeFh6RXhHOTNTVVotR09HLVEwMjBOaXJqdWM3MmdzbV9LSU1JcV9pd0hCWkFrbG5mRmloMTZaQ01uWloyRFVib0xKZ25lRk91blVSWXZxTzVSLVVOeTlMS2VGS3VLU1Nuc1NnSE5zY2JyYlk5XzM5Vm9OQ2tzUURLRUN4TkZ4OHZTYnRXNGNvemZVLUh3eTVBdHU3dTRVMGtvT2pJRWNQTnlSY3ZaOWp1ZC1wNWZBQzd1aGJfUXhiS0RjNXlhei0wVlVya0ZlQWhFaDMtTmNrNDJtRFk1VkJXMWJxN0tKNXFOLUxsekFkaXRQVXRuQ2N4YWh3bWw1SVVmc1llUVhPaG1YT0VKZ3N1ci1kSHo1a2IzbXVmbndYOFhYVmhmTjB6MllCTzAyY1JEaE1DOWZaWWhyeGRnTEcwU2ZGbnJycUFWUWxuQ2FObTFTbFVrLWt4WVdST2txdmZ6amxSTkozeUx6WVlRNE9mNlQyd2NMYWdkSmU4N1JySzNSUDlLNWNHMkVKSzdqMmlLMHlkMXZmWkpnQ0k2WXZCY2xVOEF2R3JsbkYzcHB4WkRWdnB0M1pBQQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-18T08:53:00.000Z",
+      "source": {
+        "name": "الشرق بلومبرغ",
+        "url": "https://asharqbusiness.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "power",
+      "preferredSite": "asharqbusiness.com"
+    },
+    {
       "title": "(الكويتية لنفط الخليج): عمليات الوفرة المشتركة حققت إنجازا بتحويل تردد الطاقة الكهربائية إلى 60 هرتز - كونا",
       "description": "(الكويتية لنفط الخليج): عمليات الوفرة المشتركة حققت إنجازا بتحويل تردد الطاقة الكهربائية إلى 60 هرتز كونا",
       "content": "(الكويتية لنفط الخليج): عمليات الوفرة المشتركة حققت إنجازا بتحويل تردد الطاقة الكهربائية إلى 60 هرتز كونا",
@@ -10800,25 +11919,6 @@
       "provider": "Scheduled Google News index",
       "regions": [
         "UAE"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "المشروع القطري للكهرباء… هل يُخرج لبنان من نفق العتمة؟ - aljadeed",
-      "description": "المشروع القطري للكهرباء… هل يُخرج لبنان من نفق العتمة؟ aljadeed",
-      "content": "المشروع القطري للكهرباء… هل يُخرج لبنان من نفق العتمة؟ aljadeed",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQMFl3U2ktMlI0ZEx3VE9sWW9MUnI0bFlRM09nVUhTb1NpaG5DYjN3Qm9VbGxHM2lnZ2o2OFJZOXJQN1o1aFh5UldqR0hDSlVWOTVFMWpkVFNLZjA1WE9abXQ0YnNVUTNyQlZFOVNyQ05YTWRhRHVZRXpXdkZPYkhlZDlFMUVJaTF0NGN3TDNjUXVXcjNjQXZBMjJOdWFzOVdKUmNRMGU2RXZ3QUNlT25ab2p1Z1VldnVFQVFEbXhKRkZmZ3JTbmhwZzlMLUlPTGNBUEF5RzhyWU5Lb0lwd1B4QkdwQkxveFF4ck9zVGxkb2JNemFSQ0JPSXRya1pVbU9pZWhNYTV3SDhCUmlDVzY3QWlRSkFiRWFhXzR4R0JXM09KR2Qzd0YwdGNkWnBWR2FHWkFNME5RYTBSeW5KNzVELW11TVp1MlNleW1hTHhXeUZ6TDZ5bEZQRDNzSTBQWUZpQnBYaHpsZzQwQ1F4eU1yWTlJYlBMajVoOS02bFVUdXZ6Mm85RDFHNUJCbE5FLUVjdGlvM0dpaXVybUN0a1lsamlrTmhKV0d1anh4WC1qSTBEZGRsNlltX1ptTU5iMm1BZEVqUlZYTmlEU0l1U3JiN1I1QlgtV2lsWkxJQk5UNHhRNU9VUFVCODlBS0sweG00cm5KMA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "source": {
-        "name": "aljadeed",
-        "url": "https://www.aljadeed.tv"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "qatar",
-        "lebanon"
       ],
       "topic": "power",
       "preferredSite": ""
@@ -11659,6 +12759,24 @@
       ],
       "topic": "oil-gas",
       "preferredSite": ""
+    },
+    {
+      "title": "كارت شحن الكهرباء والدفع - المصري اليوم",
+      "description": "كارت شحن الكهرباء والدفع المصري اليوم",
+      "content": "كارت شحن الكهرباء والدفع المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oZXVUUUN5WXg3ZW1IVVZvbDZ4X2hJWm1JZzkzWkNjZTA4V3J2cTRuNU0tVVMzblZUeWhyRzE3aGV3WWJVWW02a01OcF8tQlNxdXdZ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-17T23:04:59.000Z",
+      "source": {
+        "name": "المصري اليوم",
+        "url": "https://www.almasryalyoum.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "egypt"
+      ],
+      "topic": "power",
+      "preferredSite": "almasryalyoum.com"
     },
     {
       "title": "مصر تنقل 531 ألف ميجاوات ساعة كهرباء إلى الأردن خلال 2026 بقيمة 56.3 مليون دولار - صدى البلد",
@@ -21585,24 +22703,6 @@
       "preferredSite": "almalnews.com"
     },
     {
-      "title": "المندلاوي: إبرام الاتفاقيات مع شركات الطاقة العالمية يستهدف رفع القدرات الإنتاجية وتعظيم استثمار المشتقات النفطية والغاز - وكالة الانباء العراقية (واع)",
-      "description": "المندلاوي: إبرام الاتفاقيات مع شركات الطاقة العالمية يستهدف رفع القدرات الإنتاجية وتعظيم استثمار المشتقات النفطية والغاز وكالة الانباء العراقية (واع)",
-      "content": "المندلاوي: إبرام الاتفاقيات مع شركات الطاقة العالمية يستهدف رفع القدرات الإنتاجية وتعظيم استثمار المشتقات النفطية والغاز وكالة الانباء العراقية (واع)",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FYk5WdllsMlN0bk5RYmlaaWpSWG5MYzhQZm9sdHE3b0NCaExQSl9ybjBNNnZXXzNaQ1kyd1B3ZlB2STB6M3JhNFlzYzBCWkMw?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-16T14:20:13.000Z",
-      "source": {
-        "name": "وكالة الانباء العراقية (واع)",
-        "url": "https://ina.iq"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "ina.iq"
-    },
-    {
       "title": "UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco - Morocco World News",
       "description": "UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco Morocco World News",
       "content": "UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco Morocco World News",
@@ -22537,6 +23637,24 @@
       "provider": "Scheduled Google News index",
       "regions": [
         "jordan"
+      ],
+      "topic": "power",
+      "preferredSite": ""
+    },
+    {
+      "title": "الكهرباء: الربط الخليجي سيدعم المنظومة بـ500 ميغاواط وزيارة الزيدي للكويت ستسرّع استكمال المشروع - وكالة موازين نيوز",
+      "description": "الكهرباء: الربط الخليجي سيدعم المنظومة بـ500 ميغاواط وزيارة الزيدي للكويت ستسرّع استكمال المشروع وكالة موازين نيوز",
+      "content": "الكهرباء: الربط الخليجي سيدعم المنظومة بـ500 ميغاواط وزيارة الزيدي للكويت ستسرّع استكمال المشروع وكالة موازين نيوز",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaYW5jS0hwNjBQaG1VYVNkd3FGUlQ2R1h5N0VZY25Pcy1sOWF2VUtleU9UaW1Mek9BV1FnaV9Ec1FNWjFpMlNoOTNfam9yZ290VzdRZEp5NndsbWxBVGl3?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-16T11:53:59.000Z",
+      "source": {
+        "name": "وكالة موازين نيوز",
+        "url": "https://www.mawazin.net"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "kuwait"
       ],
       "topic": "power",
       "preferredSite": ""
@@ -24048,6 +25166,24 @@
       "preferredSite": ""
     },
     {
+      "title": "بالأرقام.. إنتاج النفط اليومي لدول الخليج وإيران عام 2026 - Anadolu Ajansı",
+      "description": "بالأرقام.. إنتاج النفط اليومي لدول الخليج وإيران عام 2026 Anadolu Ajansı",
+      "content": "بالأرقام.. إنتاج النفط اليومي لدول الخليج وإيران عام 2026 Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUg5ZEdSSzdzcjdCNU5EQm9vclM0NElXV1l5QVllbjRzMGQ2NkNSd29vWG0xelBUZDQ0UGlGQjVDVUo1a1EzbGpZVnQ4Zk5mclpLYjVjZ3Y2Z3pSUVBIMkFlenM3Zm5kY2Z4bmE0c0plcjBlbk51SC1xemNDcVlPQTAtOExIajBmSmpGQzVuZDJPZ3dSakE4?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "source": {
+        "name": "Anadolu Ajansı",
+        "url": "https://aa.com.tr"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "iran"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": ""
+    },
+    {
       "title": "جولدمان ساكس: اضطرابات مضيق هرمز تعزز استثمارات الطاقة عالميًا - Argaam",
       "description": "جولدمان ساكس: اضطرابات مضيق هرمز تعزز استثمارات الطاقة عالميًا Argaam",
       "content": "جولدمان ساكس: اضطرابات مضيق هرمز تعزز استثمارات الطاقة عالميًا Argaam",
@@ -24642,6 +25778,24 @@
       ],
       "topic": "power",
       "preferredSite": "gate.ahram.org.eg"
+    },
+    {
+      "title": "AMPO POYAM to supply 260 valves for Aramco’s $8.8bln gas expansion - Zawya",
+      "description": "AMPO POYAM to supply 260 valves for Aramco’s $8.8bln gas expansion Zawya",
+      "content": "AMPO POYAM to supply 260 valves for Aramco’s $8.8bln gas expansion Zawya",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlFDMFFZMHh0ZFo3bWxiVHVMMnI5cXlTd0dHZDRsMlA5bjBKazZoODg1WlJ3MGd3ZXhsZVB2OUpGT2p5VExrb2loYm1nYmhUZEFXc3lnei1XUFBhOUItUF9zR3JlTDhneFZNOFhTQWF5Rm9yZGx4eEI1MDU0MThVZkZLb1B4S2pjTTQ5VUpPSllHb1dVcFFYYWlZaXdSRXNHRVZNMkFqSTY1UQ?oc=5",
+      "image": "",
+      "publishedAt": "2026-12-16T05:34:58.000Z",
+      "source": {
+        "name": "Zawya",
+        "url": "https://www.zawya.com"
+      },
+      "provider": "Scheduled Google News index",
+      "regions": [
+        "saudi arabia"
+      ],
+      "topic": "oil-gas",
+      "preferredSite": "zawya.com"
     },
     {
       "title": "Genel Energy completes Capricorn takeover, adding Egypt’s Western Desert to Kurdistan output - Oil & Gas Middle East",
@@ -26078,1173 +27232,6 @@
       ],
       "topic": "power",
       "preferredSite": "masrawy.com"
-    },
-    {
-      "title": "أسطح المصانع تتحول إلى محطات كهرباء.. مصر تطلق رهان الـ1000 ميغاواط - العين الإخبارية",
-      "description": "أسطح المصانع تتحول إلى محطات كهرباء.. مصر تطلق رهان الـ1000 ميغاواط العين الإخبارية",
-      "content": "أسطح المصانع تتحول إلى محطات كهرباء.. مصر تطلق رهان الـ1000 ميغاواط العين الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHd0QmtPdHFzYVFKaDRvd2lNOE01aXhrcHFYNHJvcU1POXlaY3VGWFhOLTVoQlNySEpGQmk0VEY1UWY2aVpBcVNVeE5vNnd0eXR6NUIxalp5SEVDcWFKSWJRc2xXWHR2Nm9oS0hMTHk2WXBVUkhOWHVmbF9fQXdNb2lEVQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T20:06:52.000Z",
-      "source": {
-        "name": "العين الإخبارية",
-        "url": "https://al-ain.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "مصر تدخل سباق بطاريات الليثيوم.. 50 مليون دولار لاقتناص سوق تخزين الطاقة - العين الإخبارية",
-      "description": "مصر تدخل سباق بطاريات الليثيوم.. 50 مليون دولار لاقتناص سوق تخزين الطاقة العين الإخبارية",
-      "content": "مصر تدخل سباق بطاريات الليثيوم.. 50 مليون دولار لاقتناص سوق تخزين الطاقة العين الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xSWhIOUhneUJRSmQ5Y0tCWHRyY0hDLWZWbjBGeTlGSDREYlJIVkxQWGgwTTZfSm1kY2sxcUVZUjl0T3VxbDBNZmlQcl92ajFQY3JETzBXWXZvV1JrRG42cWVscUlhaTdWZ3BQU1hIWER3UDVzalAwdA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T20:03:24.000Z",
-      "source": {
-        "name": "العين الإخبارية",
-        "url": "https://al-ain.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "أسامة النقاطي: نسبة الطاقات المتجددة في تونس لم تتجاوز 9% مقابل هدف بـ35% في أفق 2030 - اكسبراس أف أم",
-      "description": "أسامة النقاطي: نسبة الطاقات المتجددة في تونس لم تتجاوز 9% مقابل هدف بـ35% في أفق 2030 اكسبراس أف أم",
-      "content": "أسامة النقاطي: نسبة الطاقات المتجددة في تونس لم تتجاوز 9% مقابل هدف بـ35% في أفق 2030 اكسبراس أف أم",
-      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPbUFXOWlLUFFKX2FUTzZRY04yejJuTDZlb1I3VFdUOFJnRGVOMm94N0ZpQ3VzNU81QkVsRnpaT3dXaFcwXzQ4UDZaSU9MLWJiOVhUX3d2UUV1clV5bmdkRjdhbExoU0dJOXhLTG9FdWlia0l4eUpjaGJLLXRJT2xnU1QzcFBQX0ZLbEpNSkhzNEhlNlByUi1wN1hocVA2ZVdYSTFmZXo1OWRjUlppSVotVEhqX2JvQnBFVkkzaHhOZVFRRjBIM3o3bWxuazZwZzBUV2Ftc0JBblFTU3BkUW1mZXhWQmRMSnYtYnpnSTdERjRwRWJDWGhCVXVfSjJtdXo5VTdSd2FLc3d0b1Q0Sl9fVURWdXc5VW5RUWlyeGR3UWROWHVfSVJDeXcyZ25XdjQ3UjZhdmpaYXpkMjZlTG41UzB1S0JXUzU3amlfMzVWRHJVN094NzZObHg1aV9adnFrS1VWMExDdVN6REU3VVNpcXZQRmFLcE1UZjc2a1FPWGJYdF9ONHc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T20:00:32.000Z",
-      "source": {
-        "name": "اكسبراس أف أم",
-        "url": "https://radioexpressfm.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "\"الكهرباء الأردنية\" تدين العمل الإرهابي الذي أدى إلى استشهاد أحد مرتبات جهاز الأمن العام - وكالة الانباء الاردنية",
-      "description": "\"الكهرباء الأردنية\" تدين العمل الإرهابي الذي أدى إلى استشهاد أحد مرتبات جهاز الأمن العام وكالة الانباء الاردنية",
-      "content": "\"الكهرباء الأردنية\" تدين العمل الإرهابي الذي أدى إلى استشهاد أحد مرتبات جهاز الأمن العام وكالة الانباء الاردنية",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YQmh5Q3docTN1SDFJR1hnNWY3TENGc0o1c0RMRUlZQWtXdmxuLWFZbnoxTmd5dkx0Y2ZoOHlVU3V3UmI1U190UUMwYzZNcVdXY0t2MjRYRDY5aGQ5b1hGT3NIMnZMVG1SLTZ5ZThSMG0?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T20:00:15.000Z",
-      "source": {
-        "name": "وكالة الانباء الاردنية",
-        "url": "https://petra.gov.jo"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "jordan"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "أزمة الطاقة تضرب الصناعة الإيرانية.. انقطاع الكهرباء 3 أيام أسبوعيا - قناة ومنصة المشهد - أخبار العالم اليوم",
-      "description": "أزمة الطاقة تضرب الصناعة الإيرانية.. انقطاع الكهرباء 3 أيام أسبوعيا قناة ومنصة المشهد - أخبار العالم اليوم",
-      "content": "أزمة الطاقة تضرب الصناعة الإيرانية.. انقطاع الكهرباء 3 أيام أسبوعيا قناة ومنصة المشهد - أخبار العالم اليوم",
-      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxPTnhndEVrUlJCbmVmMEsyU3ZJNjVOSWwxTmQwTWRSUFNBS0dRN2J3VFJnVDNJdGpfQy1hYjJ4UEVNZGEyTlZ0SnhsbFNJNWFXNlo0cEg2U1FtX1d6WTRzSnY4QjVGbFJ6elZFZC1ITEcta2RRYlBWZGphTzBMb09zaHpiOE1USHNOQTZxeThCcloyd2QwekZIT00teWNaLUNzTE1OZXk1enJScGNUVUFQWENWTWdteExKWElNYmlZUW1GWmZLY1cyMnc2R0NlMWZMSjhraVVyai03QlN3M3RnUEctbWJwZEpqZThoeF9RWGJ4QTlRWWYyUHUxMWhPMFZzRGV3MWlnbHctLUNiek5KUGtjMnNpUnJWQmprdGpCOGlJS1VobjFuVXRZUWRkQTlyTnVlMHdxV1p5RWI4czJIWVZYOHpLUFIxWjJ5ZkRwSkJYTlc3RDNzeUJNUVVrNzNKQ2FneXVwUks4MFVnZU9JMTRxb295Uk4yY09qbG9KbmF5bnc3d1AxQ3lOZGZZU25GWlF6dl9wdW5fM0VuTjBsYlVSM0NHNnY0dHlFXy1yWTRIem5FVXBxZk9vSldmcWlCOExRaG13blp2OVNacWJVRWV2WmVGSXpDNTlLNGNraU1tME9wUDRRaW90a2s0NkZaRVllNzZzeVZ3RC1VaUtMUmVVMktrdUQ2aHpyb1VMRXBUY1pGMVdEM0hSaG5lZm9UNFlQbEtMakk3VkNjS1drb0xqNUZyVk95dXhmcUtPY2VKbmRIQlV6MVJvNUpvMjMzLUlway1mV18zQTRmQ1FWRXNHWkdpTG5kcVFGVklwQ29VVWFv0gH6BEFVX3lxTE9ROVp2clRVMUFwSURpWnU1a0hFQUhHTEUwOFkwMVFVQlBGdDcxeEFNNGdUSHJNb0lrSVhUY1FXel9PNmZpc0hFQWlvLWpubzNWdjlDcVN2WU5HVVIzNFRZdzk3UnJjNWZvQll0a0IwNkowS2Y4WV9LMFh4aUxtRktxR2VkamhyVmJ3U0lNMENqQnd1SGJVMlVlZWsyUEZ5NFdENW40bDZrcTZ5b1JqaEhLS2JUaVVoVngwSENxb3lFTUpoaF9GUWxVVlVGM3ZYbDctTHRVM0lBQkVXb3hQRDRhS0FRZW1nU1BRVm1JZl8yODFINTgxZE1PSk8zRS1iMnBrZVFMZnh2a0FycDJLc21pdTNtRkU5dkFtZFgzQl9xZGstTUVFd0lPU0VFQVVORy1scElGN2oydl9oMmJUN2Uya0tHUnlyMHlmNG52M0NfbTU5RkxwUzMtYWt5YkJnU2JUMmVOZTlmMFdWd1F6SG95YkFGRVMzaF85amQ5dVgxNzdzWFNKd3h6Ti1BWEpMelphem1lS1I5SWZ6WjZDcEo5cEkyLVA3RjQ4REZoZXRsYWpCX1A4aERaeDcwYngyQzN5VEdROHNjYkJKZ083UmVPVURMbkoyeHVOSm1PN05vdmVGdFBSNGtHcW9pa2o1NHlRNFlhaVBFNUtQWkdVNU83ZFhQVDJNZEJYenVBTTJLVWI1aGp6SjZKSDc0dXBzSkhrNl9vb1JiUUtxaEJVdVIyZHYyX2FPejZkTUpyRF9SbkJvd2lFbndfbGNtZDN6V0NfUHVkU2RDbXduWDZfejkxTW1qOThFN09zQ21USWlvVjJfUllQMURWTlE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T20:00:00.000Z",
-      "source": {
-        "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
-        "url": "https://www.almashhad.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "الجزائر وتونس تبحثان مشروع محطة كهرباء - أفريكا نيوز",
-      "description": "الجزائر وتونس تبحثان مشروع محطة كهرباء أفريكا نيوز",
-      "content": "الجزائر وتونس تبحثان مشروع محطة كهرباء أفريكا نيوز",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYlhDR2hkZlVoS2t3ZUdjUzNMbmtZUWVsWWdnWTZMZnBYVHp0N2xHRmJYLWl3VGdlNUdvWE5BWnRyYXpUOHptS0diZHBYWnhNenE4NGtGb0t1SFBNbmwwTGZnamhBVUdPUnpGWWNwYkNtS2RYSnpLTVMyUUdHV0ctdFo2aWRkUVRaVFNYZUs4Ukw3VVBZS3FRb0hyX2xaQ2tZLUhpeG1vYXJHS1kyY3BUdEFGTTBoektUNkZlbUZsU0dzakV5N21RaEMyanh0eG9pVkczUWc5NVBpckZPcEVvRXJSNFpXdElEQjBnZUM5cE01cTJrelAzSmxtU1Y1NzRYcUZ3TkVtNElHU3d0UHFIMUFQLXJ4UHRDMEJGV3FrenYyOUp0Sk9kQXBXM25DbnVLTmV6RUxaeVlRcHBIdUlPLTFR?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:49:49.000Z",
-      "source": {
-        "name": "أفريكا نيوز",
-        "url": "https://africanews.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "الجزائر – تونس: نحو ربط كهربائي ثلاثي يشمل ليبيا - سبق برس",
-      "description": "الجزائر – تونس: نحو ربط كهربائي ثلاثي يشمل ليبيا سبق برس",
-      "content": "الجزائر – تونس: نحو ربط كهربائي ثلاثي يشمل ليبيا سبق برس",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbzA4c0VHVnVDek9uNDhqcnJ3NEppRjRObGl1WTh2RkhkWm03VDlvQlhTaFFTaVRiTlFFVzVBTWJrUEYzOWkxS0VoRG5USEJjUkcyWHB5dHBPbGFrVVFPaW4zcmNkTkVWbFRDT2ZWMERKckM1azExVHRNS2ZIbURZalQyWWtrbndUODk5M1paVmVlTGpHcXZIVUlCRTV5Y1RPYmVsNHM2VTlWZEV1VUJaM0JWeFVzbzN3OTlXU2ZiVzRReUpEZ2tTUmdzWlFseHdnS0ZEc2ZQc1lrU3Rnbk9aTVM4cUdMUDh4bGl5SjNIWlNvWFJOV1R5Q0VWQXJaOE9wazdsMW9PelBRVkxYNm9NcVFoSmZ4YlFDeHVJWnRqWUZVLW9jYUk3ZXA4VE5SV0dmM2tGRjNqR2RneGpTYlhN?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:47:31.000Z",
-      "source": {
-        "name": "سبق برس",
-        "url": "https://www.sabqpress.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "libya",
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "nGrid raises $14M to scale AI virtual power plant in Israel - Dealroom",
-      "description": "nGrid raises $14M to scale AI virtual power plant in Israel Dealroom",
-      "content": "nGrid raises $14M to scale AI virtual power plant in Israel Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZm5fVjVieS16a0lXTGU4b1ZnY2Q5WUlrdzZGdXI2ZVZyYUR1Yjc4RkFXcUpiczA4czhRNEh5TVd3UzNnV01rd3NhTGhtWlhNbTV3MkE0RUR5MXBWR3BORTN5cFZrRjZua3hidl9iS3pzN3VZcWF1dUF6bjYwWnRUQy1KOWpTdmlKMjlPSjluY1hxSmdxNmZV?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:47:22.000Z",
-      "source": {
-        "name": "Dealroom",
-        "url": "https://app.dealroom.co"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "israel"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "وزير البترول يبحث مع «بي بي» البريطانية تسريع وتنمية اكتشافات الغاز الجديدة في البحر المتوسط - المصري اليوم",
-      "description": "وزير البترول يبحث مع «بي بي» البريطانية تسريع وتنمية اكتشافات الغاز الجديدة في البحر المتوسط المصري اليوم",
-      "content": "وزير البترول يبحث مع «بي بي» البريطانية تسريع وتنمية اكتشافات الغاز الجديدة في البحر المتوسط المصري اليوم",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNFJFUjlsbk9fWWFoMWV0NVcxSWRLUWxIVERjaF8yX2xKenc1aVI1NDVFR3JqVDk0OXhwTGlRZ0wwQ2FfaHFEMlN2MWtNeVdGaEtFSmFTN0l1U1hsOTU0?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:47:00.000Z",
-      "source": {
-        "name": "المصري اليوم",
-        "url": "https://www.almasryalyoum.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "almasryalyoum.com"
-    },
-    {
-      "title": "واردات سوريا من المشتقات النفطية - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "description": "واردات سوريا من المشتقات النفطية الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "content": "واردات سوريا من المشتقات النفطية الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVzdKYUVYUzlWQzM2RFI3ak9kdDk4Tmg4aE5RYXltWDBOaDhCZEU4aWRlY3QwbkpDMFhGNzNZM1RyWEljZ1Z5TzlOTTJwS1dzVkJ6dDRSU1AyNXZGdlE2TnhRUEhzeXBtUzdqZVN6QmJLSm85cnFSRi1rNk5ZcHZMOGIxNXBNVVV1MlphbkVjTzgyQS1ZdTU3MEdMSXlvbnVJSTFUV0ZuV3Z0Q1R6elpuU3ZOQk9aNlpJckFLRF9Bb1dWZHpqNzhDYXdtVlB2UVg5cGpWak9ESHQyZkpJUHAwdzBuSVB5YUJiYlFTS2dMWFViSXlDNVJiREdUZnZUTFZ5XzJGXzRQdGIzNGI2V19HcXVSbWlwczU1N1Y4NE9yejdBUQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:33:01.000Z",
-      "source": {
-        "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-        "url": "https://attaqa.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "syria"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "attaqa.net"
-    },
-    {
-      "title": "بفعل المخاوف بشأن الطلب.. أسعار النفط تهبط الثلاثاء إلى أدنى مستوياتها في أربعة أشهر - جريدة المال",
-      "description": "بفعل المخاوف بشأن الطلب.. أسعار النفط تهبط الثلاثاء إلى أدنى مستوياتها في أربعة أشهر جريدة المال",
-      "content": "بفعل المخاوف بشأن الطلب.. أسعار النفط تهبط الثلاثاء إلى أدنى مستوياتها في أربعة أشهر جريدة المال",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNeVZtSmYxS3dmQWFsendGbmg4dzBONnQtbU1KOEdhUC1sdTRyVk1aa3VDUWRtUlRuTlFwbk5rYmJTc3RRWEJaNFV4ejY2WXhGVkdmVzFtMzF6LXNpWHVJYTRVY3gwVUd6NUx3cWZJTlFwc3VsX29vYmlaQ1IxZWVvZER1MEd4a2d0cGpYLUNTRHRXakVDWU5KaGtkd3ZHTTRBcnRsdWozUnBhTzBUcVo0aXpCenJkV19CV1BwVXVTaFVYQXEwQl9qUWhzWXM5bzAyTG1TUXFUMktkUEoxeGd0UEgydmE0SEZqaUoxaDltTHIySEl1MzJjWG1rNHJrUy1YV3pROGcwNWVJY2pOZlZiZWszM281T3dYTzItM3Nobk51ckNvVTY3N2F5NklkdTlRN05DMUtvSEFBcW1yT1Fqd0RYNXRuTzFRVHh4SFBOUUlsT3RXN05fanVoeUVzUQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:32:16.000Z",
-      "source": {
-        "name": "جريدة المال",
-        "url": "https://almalnews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "almalnews.com"
-    },
-    {
-      "title": "مباحثات جزائرية-تونسية لتسريع الربط الكهربائي الثلاثي مع ليبيا - الإذاعة الجزائرية |",
-      "description": "مباحثات جزائرية-تونسية لتسريع الربط الكهربائي الثلاثي مع ليبيا الإذاعة الجزائرية |",
-      "content": "مباحثات جزائرية-تونسية لتسريع الربط الكهربائي الثلاثي مع ليبيا الإذاعة الجزائرية |",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyOEFmOU8xQ1hPRjBMc21zakhrWnVaTU5SNDNfQlFVNElXNFhCYVJfYzA0aklCUnV0a2g1dk9JR2RvT2tWaVNTUHBnc0dOSWJmTEFEMFh3?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:23:00.000Z",
-      "source": {
-        "name": "الإذاعة الجزائرية |",
-        "url": "https://news.radioalgerie.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "libya",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "تضرر الصناعة في إيران بسبب نقص الغاز مع ارتفاع الطلب على تدفئة المنازل - الشرق الأوسط",
-      "description": "تضرر الصناعة في إيران بسبب نقص الغاز مع ارتفاع الطلب على تدفئة المنازل الشرق الأوسط",
-      "content": "تضرر الصناعة في إيران بسبب نقص الغاز مع ارتفاع الطلب على تدفئة المنازل الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOSmJTYnNaSEZLcU8yaHNpa2pBYWFWdVkzRlIzaTdZdVlpVy1iMVNwRE1kQlB0Tzc0SGMtWTlhRHktdjVlYlZacEp1TUFOU0UxdVpKWF9VX0NSME1Pa1BrMVFPTUx0MlpjTkJxTXktMENvdHViNHZKemZCMEtrSFIxR1VtSWpIY3ZEN1d5MFdwb3hYdnZRX2pWeWFEajh1OFJidVVGZTN1ZUpham1aQXJDa1gtVW1oUzJQc0d4VG5PQTAzWW00aVRuUmR3U3c2cmNtVzQ1Rm1BbkNaOWtteHF6d3NKRnE4UVBqajA2eG9EZWktcTVwZWxEenBUd2JFaDBtTkhsUWxkVzZmX2RiR0tWWHZDQWR4djJ5TENyZHRFS1I3c0RESVJBUWYzdFFyeHh0RTdZUnl4bVM0djQyNk1BdkZobGhWMzNsNXhscGpMeGZMT2huZXhzWjlBdnFtYk84cERTUnNKei1ENnAtV3FGdkMxbEhFZ0xIVEtxT3VYM2R1eWxwTDZTYXFKcjBZZ3lRcVFrSG1nOVc1b293cGlKb1UyU0wxTTBJbVc4MnFRNTVKaHcxZTM3QmxCYWl5QkZBbjRRd1MzSFowOGhoLUYzaFF0Q2pOZUdsTXJnVGJXMDN2MjlWV2x5TDlab05BanRYMWtVTG85Z2N1aGdUcWVRVHpHQWZQNkRSZ2V2djFFSnhhRkl4RkFxaWZKemhPR0taZnVxUG4xMWZ2OFRIckFtcXRFYkxENTJqWXIwSmU1SjBwaDFmSkgzRlNGa1dIRXFPRTM4UlhLWW5HM21FcGF2ZF83dXNaeVM3T2dJbGs0V0FEQ2xybS12WHNRQQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:22:00.000Z",
-      "source": {
-        "name": "الشرق الأوسط",
-        "url": "https://aawsat.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "aawsat.com"
-    },
-    {
-      "title": "تداعيات الضربات اليمنية تُلاحق قطاع الكهرباء في السعودية والرياض تبحث عن بدائل - قناة نبأ الفضائية",
-      "description": "تداعيات الضربات اليمنية تُلاحق قطاع الكهرباء في السعودية والرياض تبحث عن بدائل قناة نبأ الفضائية",
-      "content": "تداعيات الضربات اليمنية تُلاحق قطاع الكهرباء في السعودية والرياض تبحث عن بدائل قناة نبأ الفضائية",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbEhjQnhiWjBralgyZzFRdEQxTzlGbHNBUUFrekRkWnVvUTJYdTRJMkM4b1ZtbWdTRTlQSVdZWGxtUWV2ZU1YdU1EMA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:20:53.000Z",
-      "source": {
-        "name": "قناة نبأ الفضائية",
-        "url": "https://nabaatv.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia",
-        "yemen"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "تسريع وتيرة المشاورات بخصوص مشروع الربط الكهربائي الثلاثي الجزائر-تونس-ليبيا - وكالة الأنباء الجزائرية",
-      "description": "تسريع وتيرة المشاورات بخصوص مشروع الربط الكهربائي الثلاثي الجزائر-تونس-ليبيا وكالة الأنباء الجزائرية",
-      "content": "تسريع وتيرة المشاورات بخصوص مشروع الربط الكهربائي الثلاثي الجزائر-تونس-ليبيا وكالة الأنباء الجزائرية",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QOUVrZkp6ZFJYODU4emFldmcxc205MnhHeHZybmVyNW9jbDd3bktqeVBGOGU4dUVHWlRaX0xOaDQ1LW1TQkY2UVR4dlZlcXYxRHgzeWtCTVNiY2hvcE1uM3BPZ09TMlNjUFpBa3NCRUc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:12:00.000Z",
-      "source": {
-        "name": "وكالة الأنباء الجزائرية",
-        "url": "https://www.aps.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "libya",
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": "aps.dz"
-    },
-    {
-      "title": "تراجع الطلب العالمي على النفط 2.7 مليون برميل يوميا... - جريدة الغد",
-      "description": "تراجع الطلب العالمي على النفط 2.7 مليون برميل يوميا... جريدة الغد",
-      "content": "تراجع الطلب العالمي على النفط 2.7 مليون برميل يوميا... جريدة الغد",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQMmZGMlIydTFVU1hUSTZQR1MzYUxYWW9WWDZBZ1NrRnV5YTF5OFA3SmpJM2xlZDJlSExmX0pGMnhJRHhJOFVra0xrNVlyWTNxZGRFS0c4eFZ0Q0FNWWs3bzFrc0VjRnhud0JMbVBZUTVuVEh3a19SVXFkREN6Z25PM05tYkFHTlRrbjJJYzNCTERRSnp4cjVob1BJakFkQll6eER5bzNGY2ZQSEhLOGVfWDRxbTg0WEdfam1idnZCazRPLVBwV2stUWp4UnBXOGFmLWlVNlUtQmdiSzB4U1Q0Z0ZTWGhMZUNhbUZoZjg3MzN4MEtHZDBRTzR0S2VOTTE2OEVnTEx0MVFTR2I2alEzU0syWER6TWZnTTI3YUZrb1pDMDZ5RGNXUVgyUWpiVDl5UmlwTTlJbjcxeTd4OXJTWXZJdlhfS3NlWWVfWVY5VTE3cTVIWEdyTkJERlhaUER2alBOY0dMdkFwRzhzNnpsanJld3A5VkxxMDFQZmVTMUpkb0FQb2ZTcFlpU0Vld0pIa3RUTEx6Y0x3VTRzbm8ycDdRckVZdVFIcVhGa3FvU0E0OEJ4V1ViM2pQcGxIcll6R0RXZWdWUWVVUEsxNjExeA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:11:05.000Z",
-      "source": {
-        "name": "جريدة الغد",
-        "url": "https://alghad.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "jordan"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "alghad.com"
-    },
-    {
-      "title": "الحوثيون يعلنون 6 هجمات داخل السعودية تشمل مصفاة نفط ومحطة كهرباء بالرياض.. والتحالف يعترض صاروخًا ومسيّرات - nedaelwatan.com",
-      "description": "الحوثيون يعلنون 6 هجمات داخل السعودية تشمل مصفاة نفط ومحطة كهرباء بالرياض.. والتحالف يعترض صاروخًا ومسيّرات nedaelwatan.com",
-      "content": "الحوثيون يعلنون 6 هجمات داخل السعودية تشمل مصفاة نفط ومحطة كهرباء بالرياض.. والتحالف يعترض صاروخًا ومسيّرات nedaelwatan.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOajloQjNNWlRDSlItZ3VlU0ZKdkl4aGdTUGthdnNZVy0tWE1TenNSQVZ3Uy0tc1ZXNzUzRWlBMzJoMExQelQ4bW9RSVd5cHBJU2hTbzVTNUZ2RFJGWVFfZzJpWkVLSWNLZlNmZnNHeTdsMmtaN0pXSFRFNVlObk5ONG1Sc20tQ3M0WWd5LUZmd1ItcU50NkZPeWdUR3VtQ2h6endTVWs2dU1HaVdkMzNJbl9CSnVyajg?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:07:35.000Z",
-      "source": {
-        "name": "nedaelwatan.com",
-        "url": "https://nedaelwatan.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "Petroleum minister highlights Egypt’s flare gas utilisation, methane reduction efforts at Windsor Dialogue - Daily News Egypt",
-      "description": "Petroleum minister highlights Egypt’s flare gas utilisation, methane reduction efforts at Windsor Dialogue Daily News Egypt",
-      "content": "Petroleum minister highlights Egypt’s flare gas utilisation, methane reduction efforts at Windsor Dialogue Daily News Egypt",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEdaOVU4ZXo0WVJzMm5NczFaTkVqSGNLSmFGaGFzMHRJX2d6b1gwZ3RZa3NpNmphU3FLVmtqS2pIZjlXT3pwTjE4NmRPUmxlQ2xhVDZnQk9KbTVTaWZ4Qkl5azQxQmQ3dktnZ0NDeUEzeTY3UU56blF2S3VpVHpFenJ0dkRnM1NvbTM1OHRyWEdNemo3M1VPZFEwUWE3eTVkcF9EUWVhZ3VLTEVSMWNDQjFFZFo5eC1fX2dyLV9ZeEZDdG0zM1E3dm1ibExyOExqMTBlVTNaano2MDQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:03:28.000Z",
-      "source": {
-        "name": "Daily News Egypt",
-        "url": "https://dailynewsegypt.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "dailynewsegypt.com"
-    },
-    {
-      "title": "الرئيس السيسي في قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 - بوابة الشروق",
-      "description": "الرئيس السيسي في قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 بوابة الشروق",
-      "content": "الرئيس السيسي في قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 بوابة الشروق",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUVJcG5Ra0JIRHJLNkpHX2tIS3EyM3drakI2UG94Y0F2M3pRbkZKTkFUVmYyeUhtMXd3QVVyS3dfTDRrSFBsOFJ2LW9xRGxVSTVYQng3amRqTmFhSldHSFNQc3U1QW9yenJ4V1FJeGk4NE5aSGo0Z29ZVTZReUpQYWwxMDVOLTdlWndMRmdPQVRtWDdJZVhxRWdXcDJaLUpMNjhNZV9uTQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T19:02:30.000Z",
-      "source": {
-        "name": "بوابة الشروق",
-        "url": "https://www.shorouknews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "مقترح لتطوير قطاع الطاقة المتجددة في السعودية - صحيفة مال",
-      "description": "مقترح لتطوير قطاع الطاقة المتجددة في السعودية صحيفة مال",
-      "content": "مقترح لتطوير قطاع الطاقة المتجددة في السعودية صحيفة مال",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUbGdZWlh6ME1EMWZHVFZOUkdGMHZvaWhkVTRQb1NaNGhDYUdKTV90ank3bGYycnc2RHdkcHJXRFhQSXEtdlZONGRIZjNoenpLdHc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:49:33.000Z",
-      "source": {
-        "name": "صحيفة مال",
-        "url": "https://maaal.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "الياسري: قرار الدولة بإخضاع المنافذ وحقول النفط في إقليم كردستان لسلطة الدولة مدعوم قانونياً ودستوريا - وكالة الانباء العراقية (واع)",
-      "description": "الياسري: قرار الدولة بإخضاع المنافذ وحقول النفط في إقليم كردستان لسلطة الدولة مدعوم قانونياً ودستوريا وكالة الانباء العراقية (واع)",
-      "content": "الياسري: قرار الدولة بإخضاع المنافذ وحقول النفط في إقليم كردستان لسلطة الدولة مدعوم قانونياً ودستوريا وكالة الانباء العراقية (واع)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZDY0MHlPY0o1R2ZKLVVuQ2w4QkpicGZJZ3VMRWJBdzAzZl9WbE03U1Y0cjQyekE5cG0tNDFEbkpzZXVJVXF6alBTc3B5WXozcXc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:44:22.000Z",
-      "source": {
-        "name": "وكالة الانباء العراقية (واع)",
-        "url": "https://ina.iq"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "ina.iq"
-    },
-    {
-      "title": "وزارة الكهرباء والماء.. رجال يعملون بصمت - جريدة الأنباء الكويتية",
-      "description": "وزارة الكهرباء والماء.. رجال يعملون بصمت جريدة الأنباء الكويتية",
-      "content": "وزارة الكهرباء والماء.. رجال يعملون بصمت جريدة الأنباء الكويتية",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIa0k2TjFxNlpab2JiTGZUaDZlRVZBUk1ENHp1V2hTSTJWaWY5bXo3UUs4VDRrZE5fdjUtLUNQTXRpbWtYVEQyMA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:22:27.000Z",
-      "source": {
-        "name": "جريدة الأنباء الكويتية",
-        "url": "https://www.alanba.com.kw"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "kuwait"
-      ],
-      "topic": "power",
-      "preferredSite": "alanba.com.kw"
-    },
-    {
-      "title": "«أوپيك» أمام اختبار الصمود: من يستطيع النجاة من انهيار أسعار النفط؟.. بقلم: طارق جعفر الوزان باحث في الشؤون النفطية والاقتصادية - جريدة الأنباء الكويتية",
-      "description": "«أوپيك» أمام اختبار الصمود: من يستطيع النجاة من انهيار أسعار النفط؟.. بقلم: طارق جعفر الوزان باحث في الشؤون النفطية والاقتصادية جريدة الأنباء الكويتية",
-      "content": "«أوپيك» أمام اختبار الصمود: من يستطيع النجاة من انهيار أسعار النفط؟.. بقلم: طارق جعفر الوزان باحث في الشؤون النفطية والاقتصادية جريدة الأنباء الكويتية",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sbTFHZTlJTUVqVnFUOE9zdU5xNHpWRlJPelpUcmdVZm05ell5b01SclhGTXhZdk5HNGJwOWhnVk1JYm4xS2prOQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:20:15.000Z",
-      "source": {
-        "name": "جريدة الأنباء الكويتية",
-        "url": "https://www.alanba.com.kw"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "kuwait"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "alanba.com.kw"
-    },
-    {
-      "title": "وزير البترول يبحث مع رئيس شل تسريع إنتاج الغاز الطبيعي بمصر - طاقة نيوز",
-      "description": "وزير البترول يبحث مع رئيس شل تسريع إنتاج الغاز الطبيعي بمصر طاقة نيوز",
-      "content": "وزير البترول يبحث مع رئيس شل تسريع إنتاج الغاز الطبيعي بمصر طاقة نيوز",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1vZmNaNEl1cU5Vd3pGYnpBLTY4Q1V1dWtYblM5S0xtR2NyTGsyUXBEUVhBS0cwbEsyS2w3ZmRUT2dyREE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:20:11.000Z",
-      "source": {
-        "name": "طاقة نيوز",
-        "url": "https://taqanews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "taqanews.com"
-    },
-    {
-      "title": "فخامة الرئيس السيسى بجلسة «وفرة الطاقة» بقمة مجموعة العشرين: مصر تسعى لترسيخ مكانتها كمركز إقليمى متكامل لإنتاج وتجارة وتداول الطاقة.. ويجب معالجة الفجوات التمويلية والتكنولوجية التي تواجه الدول النامية.. فيديو - اليوم السابع",
-      "description": "فخامة الرئيس السيسى بجلسة «وفرة الطاقة» بقمة مجموعة العشرين: مصر تسعى لترسيخ مكانتها كمركز إقليمى متكامل لإنتاج وتجارة وتداول الطاقة.. ويجب معالجة الفجوات التمويلية والتكنولوجية التي تواجه الدول النامية.. فيديو اليوم السابع",
-      "content": "فخامة الرئيس السيسى بجلسة «وفرة الطاقة» بقمة مجموعة العشرين: مصر تسعى لترسيخ مكانتها كمركز إقليمى متكامل لإنتاج وتجارة وتداول الطاقة.. ويجب معالجة الفجوات التمويلية والتكنولوجية التي تواجه الدول النامية.. فيديو اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOU1ExSktKTFhiOUEtWTFxZjZXOWI0aFVycUFxdHRDZ0RlMF95ZEVqTGlyUjJfblpEUWpPZTQzTU1qdWRZZkNYUTgtakd3MDNhcW9ncTktdEhfWDZwV3V2Ny1nYm05TkxYbmtMZGJsUGc0WG1rQ1RmS0tZOE1jTFV5Ui1oZVVRYzJoTGVkUkEtVkd0NHdVLXFnYVBFOWFxaUhaMGFQdWkzUEVHWENodmZGWG5XeW9DY2dBYmc0YUFhMm9HbnZ1OS03aUZGOXVkS2xNUlBnSFl5Wk1mQjM5aFRpMG1keVZrZ0c3X0o3aUFVY3Vjc2luYm56MTVfZUhMSmNNOENXZ1pFenBuREJzWDgwZUNGRkJPUVpDODkzZDZGdlZJN3dreHd6MFhVdU9JUExZS2w3V2h2WUNVM3ZMUE54aHpoeUk2OElXX3JaN2dHcmJPSlBEYXZuMkdiQ0xnTHRMTG11QU5GcWFXNmZjLTBBcExlZEZNamU3Nmd5QmVwVzE1X2RqUVBNS2VCaVR3YW1NSEMwbzB5UGtyUjlPLTNaUGxPMmt3N0RBUm5DRWlOSUhiRkFNR0NuVkdwc1QyU3FXSXAzX2Itd01Ja19XWm9BdFA0LWoySkg4YVBRTFM4bXdTalUtaU4tLWZDVEpUdnNqRmNucWpPc3laVXlMYVdEOFY5aTVmS2Y1YjZqZEI2MGE4NnZOWEt30gGSBEFVX3lxTE9HZW91c1YtcS1ZYmUwblp3emM5ZE5mV19ZVm9jeXRoOEU0N0xPdTNIWjE2dnhxdTZLZkl0M2xrN1NYLVVUaS0zWG9UMnhxVVlya191SGtPS0xfRjFRcW90N1N5UkJHbFVSdkRMR09TX1k1RjlwamlITllBMWhsLVZ6MVBLVmMxNWpRQXVsbm1aXy1OeWl6STY2Y3ZfNThGSDFQT3lsZVdIY25ZREpxMDdWUURNMDZJb1JjSVFxNUNRbHhlT09uTXkyVXZHMVU5RmRHRk9pTDBlaDNMVTFhMlhkNG1IY3BjWkFQYWlHNnZyTGpabzNPQjhseGg0R1J5YWFEQjh6Z3BmUXdlaEgyWXV5d1lFN1NXWWlmT1pDWi1zRTlzYXhuS2lJU3dHT0F2RXI0ZzM0NWFlN1hIeVBJVTVaOGc3ZEc3YTkwbmRhYWhPMUI4RnVlbEdKYUJFajRBY1RULXZaaE5HVnZrcklFTzF0LTNtWmtrdk95TjJuMkNuOEJOZ0pwNXAtMVFtOEJob2hnMkdWTWxzZ3BHYWVYQ1lpcmZHM19yTWQ5X1VreTQ3RnZscENHd0FWNHFTbGh6c1JtZ3ZnOXBvYXNMQkxqZWFRZDNrV0VuOXhGUVBYNEJIMmIzTXZER0ZRTVVLbUYzdGlWSExLSzVkUENPd2dsTGZQVTNvY1FBTFpEZ1RiQTViRmZ3?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:19:00.000Z",
-      "source": {
-        "name": "اليوم السابع",
-        "url": "https://www.youm7.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "youm7.com"
-    },
-    {
-      "title": "نتائج البحث عن : بالطاقة المتجددة - بوابة الأهرام",
-      "description": "نتائج البحث عن : بالطاقة المتجددة بوابة الأهرام",
-      "content": "نتائج البحث عن : بالطاقة المتجددة بوابة الأهرام",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY3RIbXB3dXc1amFwQldRaGxEaWlyQjRrM05YZkczNDFSVkJzbmViZ2VHTV8tVjN1WXJ4dVVfRG9JRVcyX3hJSGVSWFhQVUdWd3RPWV9mcVVXQ0xpNkRJVU1FeXFOQWVJZGY5ZW00V25Xelo2MDV6TnBfMlJ6Qkp4bmFTQnpVaFBoY1dPVWtHUEtRdm5lV29fM2Q4Q3ZhcDR1LTlDeU5FVndobkE5ZFA1NG44Q0JGU2M4WnUtRGVHQlFxcjFtZUNaRC1kQXMwUHZQWEVEVzhwaVNHY2RsUTE0OTd3?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:13:12.000Z",
-      "source": {
-        "name": "بوابة الأهرام",
-        "url": "https://gate.ahram.org.eg"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "gate.ahram.org.eg"
-    },
-    {
-      "title": "رئيس وزراء النرويج: لدينا استثمارات في قطاع الطاقة بـمصر - جريدة البورصة",
-      "description": "رئيس وزراء النرويج: لدينا استثمارات في قطاع الطاقة بـمصر جريدة البورصة",
-      "content": "رئيس وزراء النرويج: لدينا استثمارات في قطاع الطاقة بـمصر جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9feXJPeFF4ZnREOVU1bkRYdlRRZnJyZDFLUkxPVTdvZzRKNllHX3JDWGtQem93OWNjeHdnVjZfWGRMWnBBNXh3Mld3S0NOMjlFcXpJd1ln?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:12:05.000Z",
-      "source": {
-        "name": "جريدة البورصة",
-        "url": "https://alborsaanews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "alborsaanews.com"
-    },
-    {
-      "title": "أبرز تصريحات الرئيس المصري عبد الفتاح السيسي خلال فعاليات اليوم الثاني لقمة العشرين * \"لا بد من تأمين وحماية إمدادات الطاقة العالمية\" * \"مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة\" * \"من الضروري توفير الطاقة وإتاحتها للشعوب\" * \"يجب معالجة الفجوات التمويلية التي تواجه الدول النامية وتوفير التمويل اللازم لمشروعات الطاقة بها\" * \"أشكر الرئيس الأمريكي دونالد ترامب على دعوته مصر لحضور قمة مجموعة العشرين\" #خمسينة_اقتصاد #مصر - Facebook",
-      "description": "أبرز تصريحات الرئيس المصري عبد الفتاح السيسي خلال فعاليات اليوم الثاني لقمة العشرين * \"لا بد من تأمين وحماية إمدادات الطاقة العالمية\" * \"مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة\" * \"من الضروري توفير الطاقة وإتاحتها للشعوب\" * \"يجب معالجة الفجوات التمويلية التي تواجه الدول النامية وتوفير التمويل اللازم لمشروعات الطاقة بها\" * \"أشكر الرئيس الأمريكي دونالد ترامب على دعوته مصر لحضور قمة مجموعة العشرين\" #خمسينة_اقتصاد #مصر Facebook",
-      "content": "أبرز تصريحات الرئيس المصري عبد الفتاح السيسي خلال فعاليات اليوم الثاني لقمة العشرين * \"لا بد من تأمين وحماية إمدادات الطاقة العالمية\" * \"مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة\" * \"من الضروري توفير الطاقة وإتاحتها للشعوب\" * \"يجب معالجة الفجوات التمويلية التي تواجه الدول النامية وتوفير التمويل اللازم لمشروعات الطاقة بها\" * \"أشكر الرئيس الأمريكي دونالد ترامب على دعوته مصر لحضور قمة مجموعة العشرين\" #خمسينة_اقتصاد #مصر Facebook",
-      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPamQwNmVIWWtIMXo0TUlzd2hwbExLeDZyYTF0dU4tWC1RMEpENV9qanc1bXlIQ1F6MTRUMzNXUHVLSWpGckJuSGJTbGg4NGJaV1liYjNBdm5FT3dURnRjMUtNQ2ZVcUlvOHk3Q19ETHlJM2ktUFRSREwtcXRsMFZ4d0hNckVJOURyeFhyQUlGM0hkSnkzcGRGVkE1aGVPSDdqeXA2TWtXY2NhR0RoMUUxTFBhRU9PWnVnNS1naW9HZlRxaFQ1dEdXcVJDaVBkRXdHZm03cm5vaVlSemgtWVVZY0JnN2JERW9wRmxENnFTejFBdnBFNzB6ZDEyRC1peThMNjUwZGZ5UDdQNlN4eTNGZFBBQkhxYWRaTEtrS2RteHNSenhkZzJsY0dBQ3ZNMzA1eGtlN0FrT01IQzQybTFOV3ZIZlM3M3dSQkNsblIyYUdxZmFxLU9jQXBGbnRrUk56WFJaUTY1RURGSjBXZm5wSW91OWNEQkEzd0ZvT2FORFQ3Mk1FVGxERFVsQkptZG5ObWgzWFU3M1A3NzZfaGZIVC1ZTFVsQWNnU1cyaFN0RG8yc3FGYVVJNVJaWGxnWHp3ZGlfcDFYeFloWGZmSFNVWDgzNUdoaUw4cXdycmVrZ211UzhROFl2OE1TWTdnNTFHSzUyMUlyTVd2VHgxLVpSV0V1YVNVLTd4REN2ZFRPWGhwSzZkTkZUN014bjN6WmJaMEhKNktPSTFrYW01NUdGczRxQWlocDFsWXgxcnVTdDJadHlmaVZqYkdrUDlMZS1YOUhqT1h6Q1QyMW9Lcm5JS3RfWHIySHpyYktubV9ZRzcwak5qQ1E4R2xVS1JVaWVzR3VkNHJYb2IxbWRoTktxdGdKQ0k1VlRSb3NhYUJCMW5FaFNT?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:11:32.000Z",
-      "source": {
-        "name": "Facebook",
-        "url": "https://www.facebook.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "فخامة الرئيس السيسي من قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030| صور - بوابة دار الهلال",
-      "description": "فخامة الرئيس السيسي من قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030| صور بوابة دار الهلال",
-      "content": "فخامة الرئيس السيسي من قمة العشرين: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030| صور بوابة دار الهلال",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UMkIzU3NWNEE3c093QW1nOEl4cGswMy1mZnhDY0ZyRkp4VU5WOS1qLWZyVTV1NEJCZUF5Q1NyRUZWLWZRMkktRUlkS2xmNG90Z3c?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:09:18.000Z",
-      "source": {
-        "name": "بوابة دار الهلال",
-        "url": "https://darelhilal.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "وزير النفط: عقود شيفرون وإكسون موبيل ستدعم تطوير قطاعي النفط والغاز وتعظيم مواردهما - وكالة الانباء العراقية (واع)",
-      "description": "وزير النفط: عقود شيفرون وإكسون موبيل ستدعم تطوير قطاعي النفط والغاز وتعظيم مواردهما وكالة الانباء العراقية (واع)",
-      "content": "وزير النفط: عقود شيفرون وإكسون موبيل ستدعم تطوير قطاعي النفط والغاز وتعظيم مواردهما وكالة الانباء العراقية (واع)",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hU05rLWVHZ1F3REJfUEJGT29Hel82SmNlQVV5Q0tQSHpwSEhRM3ZlYmh4VjZmTlJ3Z09Fa0RqMVVQbklsS21LeXRHWjRBZUhy?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:07:44.000Z",
-      "source": {
-        "name": "وكالة الانباء العراقية (واع)",
-        "url": "https://ina.iq"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "ina.iq"
-    },
-    {
-      "title": "ليبيا.. صاعقة تضرب محطة كهرباء شمال بنغازي - خبر صح",
-      "description": "ليبيا.. صاعقة تضرب محطة كهرباء شمال بنغازي خبر صح",
-      "content": "ليبيا.. صاعقة تضرب محطة كهرباء شمال بنغازي خبر صح",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQLU12d0xhanNBaWZtVkZhQ1lOV2xxTUFCeHhPZWNneTJFclF4dk5UUWJ0Q3cxMDFwZDNUeHduZGtWM0pZeVp4NjlyVUlRV0RkbUVnX1liRkwwd2hPeVdyd2tUeVVkTU1JaWU5dmxmUzB4X1FFajVtUXFLQUozU1JZQXByLXZuTUpMSjFOUXJYNk5MR0VIcEh0YlNXMDdMaHVGS3N0VEpwcmJsYkR4RGNXS2NmWlNTa0FPNll0ZVJPbGhYQjhfVU1SYjYtVEM0dUpQbFkzaDJtQmpDeHg1S0F3UnN6MGY0LWVRbzc5WC1KazQtMDR3SnVlTm9iMU5sc3ZvdkRUcnQtSkRscmlNU2FrdGlBX2c2NmxLelFacXFpcFh2SWU1WVRmd3BIRm8xaHF4RGVQbExCUUlBaEU5LWR6VEhrQkh4REx1VmJXVEN0aEJMQ2pfNWFKa2FzbmlubUhDbGc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:04:25.000Z",
-      "source": {
-        "name": "خبر صح",
-        "url": "https://watan.khabars7.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "libya"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "السيسي: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 - Masrawy",
-      "description": "السيسي: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 Masrawy",
-      "content": "السيسي: مصر تستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 Masrawy",
-      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOcG9YQ3dQQ2dsc1A2c1BfXzNEaFhiUGNwN1FyMl8xcEltWF93NzZHbHpMN0xyNU1GS2p6Y3pJZVJRVzVoU3FMTnlRWURPTGVPdVVnT1cxMnctYlAtVkhRLWVodEVURF9nd21yMzlxcUxkQVZlZ1JXNmoxb0FHWUo5MmZZRzBKRVgydGRYMnJKa3cyd21jWWljTm02YUZvMWdJSWdFVnFaQ0NZTjRJekVBQ2Z2Y1A0NmhJV0Zqa3ktTVJkZGozN0U4M1F5R2M5eGVrOTVOaTM0amZMNG9lTmtoNEh5Q05sNk5HaDNPc05tVnl6TnJnZ014QnA2NVcxVDcwMjBXTHVKZFMtZ1FkNEFUMENrVlRYRXFtaHFzRklNWGI2c19tc01fVG1waUtpMTBlcmtEdUhyVDhpOWdIVmNwT1FhaGRpUmItSW1fSHRkTHhpd0pRTm5iZmJub2stYlJiMzlTTUlvZnlJN0xUcE1QbEVLektOUXVlczRxUklqMzV6RV9sM0JBd3gxcWN2TGFxNzB4MG5aQ2U2N2xNcUpudjNkUUlMYTUxaHlJd3Vycl9YN3VqdmdlRzNDZm82UU5SemNLbWhzR2JlZ2J4c3kxaF9rZEVkQzU5R2NfaVpqeGwzUlFBSS1FSDdHYkVqRG9fZkZrdFVLN2lBTmfSAYAEQVVfeXFMT3U4cFEzOXhWYlBFQWZYMU9zS0lvd0pjQTF4SHBUUmkwSEpWVkVqRU50cHdDVHI5MU1nSWRzWU5EZnV1Y0dhMTc5aFJlZ293MmRQano1YmdUVzhFYXFrSXdrd1NTbUk0N3FpRGJqX3lSeEtyOXBHY1FrRW10MktIX2RPa1dfck5kOWpuV3pjYV8waGk3R0h6WkpJcWY1S1l3M2Z5QUNOd2xtMUZzQjl6RlBNTEkzQXlqZ2FYMGdRbVQ3SmlKWS1oN0lqT0tLTVhKaWNSS1lRMEJnRnZJQjloSmFMOG1GUXV5UEFldXhTRlNRbzZBQV81THFRMjNWekREZ0ZEMXhUcVlIVHhVMkZma1dDQmNoSXlNMDZmM2hPZ0R5RklCeVhPYmRqVVA3ckRtQjJLX0VBTl9ReF9WRFdJM0oyUFNSNC1UU3VwV1hHdTY0OUdLMW51a01Obm1oblVRMEJNbUMwM1hUZHVNRGxCZzFKNkl5NmFRNjRpbGcyVzh5VVk4eGp2YkFMem4xbkhXbFZaYXBTdXItOVJBLVpRaFItY0tjd0ZtUUhnbU01NjlRWlZGNHJ6SHFjMG9SWGRiUWt1VVZjeXJZV293cEY3bFBBOWhLUFZGRVZGc0MtRmRtTmVvU1duYlVqc1ZBSmdfdndCLURJNVlfRURydTAzekk?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T18:02:18.000Z",
-      "source": {
-        "name": "Masrawy",
-        "url": "https://www.masrawy.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "masrawy.com"
-    },
-    {
-      "title": "“السورية للكهرباء” تباشر إنشاء محطة جسر الحج الجديدة بحلب لتغذية 3 أحياء - صحيفة الوطن السورية",
-      "description": "“السورية للكهرباء” تباشر إنشاء محطة جسر الحج الجديدة بحلب لتغذية 3 أحياء صحيفة الوطن السورية",
-      "content": "“السورية للكهرباء” تباشر إنشاء محطة جسر الحج الجديدة بحلب لتغذية 3 أحياء صحيفة الوطن السورية",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOSkdFdVFJaTh5Q0t0TTdnb0JmUDZaZ1R0WGRZMGdfM3dqT0NUU29hQ3pZUjVKTlpHT3BSbEVZaDJfemo2eGhzQ1RCbWdvQjJmZlRqSTlOVF81QS01a19RbGxEdnpCaHBLbHYxc1ZGblNTSXJfNHFJYmpYUGNVdnNObnZDSEVnb0RaRFhLOVpud01qVzcxcVNyY0dZM3VmQzhSSmNGZ3diNjg2dFJOWTBISWliajh6VzFzbmVhblBFYTFoVXJiQlBZNUJ4MXhrUVlFd2c0cEt2MWlIR3dUM0FzaWhNN3g2bHctUGpRYk1la1Q0UGlFek5NRGoyS0lKYUZvMmtvdUkzcGRIaWFwamNtWWkwYWFITUptSjZycjZGUU1iNXVyZDVyT25LUUs5VmdCLWxiNW1B?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:49:16.000Z",
-      "source": {
-        "name": "صحيفة الوطن السورية",
-        "url": "https://alwatan.sy"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "syria"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "البنك المركزي يرصد 12.5 مليار جنيه لمبادرة دعم إنشاء محطات الطاقة الشمسية بالمصانع بفائدة 14% - أموال الغد",
-      "description": "البنك المركزي يرصد 12.5 مليار جنيه لمبادرة دعم إنشاء محطات الطاقة الشمسية بالمصانع بفائدة 14% أموال الغد",
-      "content": "البنك المركزي يرصد 12.5 مليار جنيه لمبادرة دعم إنشاء محطات الطاقة الشمسية بالمصانع بفائدة 14% أموال الغد",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQM0l0TEVRVnlhTVpvTzlpdm5fRV9oX0I4cVl5OGRNOUVfWkVEUmdFNTZqMXYtS1NjUmVnejBHdU9tSG5ZY011THA2ZWpMU0ZFbkU0U0puaTRQOFdlOGhuelFfQXR0MTNrbE5Sbi1JWlJCd2ctenB2MWE5VDR0Sk51cXIyUzVXSU8xX01KNlhEM1JqR0lfNmZPZ3dpTFl6b0syNThhV08yeVBsejBkY0VrZURkZElMXy0yLWttVWY0empvc0FvcjRNNW81OU1QMS13c3Jmek9NcHJXNkVuUUZHQWI2bUl3OVlCTC1hdkJJMl96WUdVeGhBblNILXZzcFNBVE9oVlFHeUtqTVpKclRkemI3WDBSdjV0UXlrXzJFR1hoQ0lnVGZvQ2FvZHNIT3g2SmZackdRY0V6WGs3VmZIb2ZkWjhTQ1lnc3pPQ1FCdWFOQQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:44:15.000Z",
-      "source": {
-        "name": "أموال الغد",
-        "url": "https://amwalalghad.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "amwalalghad.com"
-    },
-    {
-      "title": "تضرر الصناعة في إيران جراء نقص الغاز مع ارتفاع الطلب على تدفئة المنازل - العربية",
-      "description": "تضرر الصناعة في إيران جراء نقص الغاز مع ارتفاع الطلب على تدفئة المنازل العربية",
-      "content": "تضرر الصناعة في إيران جراء نقص الغاز مع ارتفاع الطلب على تدفئة المنازل العربية",
-      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOUVROYUpyWGFoNGh1QzI0T1B5LW9zeWRPOTA0ejNqUHdmSmE3TGlTVjNpcnQxeWRBRV9rZ1FkbC1vZHNYaFExeUtnZkx0dDhTbzlZMGs5QUJOV2ZoTVA3Q05GY0hITFJnMEx4VHgyZlZsQlZvcG4tLVVDYUliZ2gzdGFSSElqbG5ld0xIVHZRTlVEeWk3LWdNRUQ0bC1RbFl2QkdWaUQ0ZnU1ZjlUdG12SUpMM21iTUZlR254RTYxaFdJZmRfWHFMMHpXazJQSUt5UWJTcW5teVp2OTU3UEYxcGtIcUM5ZWtTV0JMOFFEX3JhYXhicTN3Q1NLa3FTX1RZYi1SbTBqcFY4ZGloSlZwQnF5V1pTa1BMOUk1d1lzc3JLOHRkRnQ0M1Y5N08wQnlWVkhjdlNvN2tfZUY2QzllcnRORERRMXRmSEZBTkpfQjUyZVBaQzNFZjZwQjNmSTliQ3Z3UGp4VVlSalNNVlgwX1J6cnZualdpTTlnSmRtMG83bkJnanZWRFNmSDFxcGJaWjN0QjFIZVdqVXJocUdSOVl5REszb0hyaHNrRGxHMFJtUGZXdEtuMXpCVVFWMlNvU3dRdW9qNWVkWUE1amt0R0VSTnM0TWJvVmViQTN0bENOSzhFeXZWdTVVb0hhYXBkTHlHN3hfN09XazRCcWdmMUVxNGFHaU9TRkpvN0JMQzhQTXZjNmdhYUdTUTFkVVdDSkxNQTFRQk5BMGZ5ZjdjVDd4b0tLRkthUUprMDNNcTHSAcYEQVVfeXFMTmxvYmUyYk9NQ2gwV0FMZ1BBMU5lT0RsV1R1M3BYendKd3ZVTzBiYVFZdEhJV0w2WHVLc2d6eV8tUk5MdndUQW9kYjVOSGlvcUVaYjZCNDN1MmFhRWFJamhJLVF5NWs2LXRBQTVZX2dOcnJBa1lRdW9WdHZrTklISk9MOVJCUHEwM2RHR210LVJLdzlUbHY4b2dCejVwTnlHbWtDR1ZhT3NQelRYNnVhVzNjTWNyWURxY0ZvOHVDLXZqVGN3VHlyMndnNTZDeTNsdE9tenY2TU5OdnVveDROTmdTRkdNbDdBY3R4UTMwaFFqSHFBbDQzVnpUU1BSTUJOWmI3Z2hFMGNDclhVTThRTWpYc1NyMW1fNmswaS13eUxfaVg1bzdpOTV1MGIyZTI4dXR5eThIbzdodlRUVGFHOG02UDJNV0VsQmxUQnJpVGRvZ3pFcXR2dUZFZzNnbjdvaE5ac1U4ZTVSWjNjdnM4VVZtSmtxN2oxMGJJaDhKNXJPMWJ0VVQ4bktaaWNManNzbkJycmlRZjk1SEVGMXBHSVlzSm96XzU1MHJVQlJYems2bmFIbkhWTzVlSjk3bEV5UU1pRU43d0h5YUMxMWhVVE5pbFFJSXphbFE2djhFeGFHWWxFQlhZTG45bVRHbjctZkNMT0dxNnQwdnVyN0Y2M2pwWE4tQ3RCd3gxbnloOVduUjFGYVU4LS1kMVM1Qm91RjNmcmJDT2k1RjdSMHcyVk9rd0FrWDFGZGY5YUd0RW9Mc0Uyc1d3?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:44:00.000Z",
-      "source": {
-        "name": "العربية",
-        "url": "https://www.alarabiya.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "alarabiya.net"
-    },
-    {
-      "title": "السيسي: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 - المصري اليوم",
-      "description": "السيسي: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 المصري اليوم",
-      "content": "السيسي: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 المصري اليوم",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCazNDRjhSdW53NHlUQ3JycFF1WkFKbkJ2MHZpdE9pRXBTeFAyOU9OdjhZdmtOblVyRWppOXZzdUdVc0VPdmhRT2V2aDRiUGtDakk1TzNndU1MUW5iZHY0?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:43:00.000Z",
-      "source": {
-        "name": "المصري اليوم",
-        "url": "https://www.almasryalyoum.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "almasryalyoum.com"
-    },
-    {
-      "title": "فخامة الرئيس السيسي: مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة - بوابة دار الهلال",
-      "description": "فخامة الرئيس السيسي: مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة بوابة دار الهلال",
-      "content": "فخامة الرئيس السيسي: مصر تعزز جهودها لتحقيق الربط الكهربائي مع دول المنطقة بوابة دار الهلال",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LUDlTUW5iYnYyQ3JIOWV0OFdkMmxQbXlvX2NfUjVzZ2g4YjZzOEpBUlVMYVdEMU8yb2lGWlRvUXBRd1pWcjlwaE5wVW05SGhTdVE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:38:45.000Z",
-      "source": {
-        "name": "بوابة دار الهلال",
-        "url": "https://darelhilal.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "الجزائر وتونس تستعدان لصائفة 2027 كهربائيا - الجزائر مباشر",
-      "description": "الجزائر وتونس تستعدان لصائفة 2027 كهربائيا الجزائر مباشر",
-      "content": "الجزائر وتونس تستعدان لصائفة 2027 كهربائيا الجزائر مباشر",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NPZmFJc0gtUFpzbWkyeDdrR0F6bS1zN0NKeFF2LVlGaVBQc25Ya0h4cEpYOHI1b0FJX21JM1pLYndCYlpUZ1NPcWItRFFQM0hlRS00S3ZtUDlLZGtsYmg1b0VwZ2h4a0ZvQ09kdVpxejFVLWFXaEtvLTgxQ3JvME9QQVl3YjRCSEdFODd3NHRLTXRFclJxMVpYZm9sV0xVemtuRzNXWjQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:37:17.000Z",
-      "source": {
-        "name": "الجزائر مباشر",
-        "url": "https://www.algeriedirect.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "فخامة الرئيس السيسى: مصر تعمل على تعزيز الربط الكهربائي مع دول المنطقة - اليوم السابع",
-      "description": "فخامة الرئيس السيسى: مصر تعمل على تعزيز الربط الكهربائي مع دول المنطقة اليوم السابع",
-      "content": "فخامة الرئيس السيسى: مصر تعمل على تعزيز الربط الكهربائي مع دول المنطقة اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNb21oWDVoQmQwQ21ORFNTbVFpOXo4Vk00SW85YjhUeXJaMk5xcUxPSjhTSkhCTnV5NGFDamlWSHA4RktoX201MzhmdHgtTXZ0RVdaQ0J5cGdraGZzVkpXaFdrNWNyLWZvNDNQRHpqZl9ZVkhmUEJEeklxc29iY2NEVk44M25CSm9qaHJraHFwaTVLR09NLXNvWkdMcEM4bzdCc3gwX21nQ0QzNDl5bVk4aEVEb2xSVC1EdmtVR0k0aldMYmhKcm80WElfYm51clZhVnVGNGhiamZqNUJ5NzhQYXlTblBpX0h1bk5iTWY2VVFBa00tcFNvcEt5UGMyZVUzOHRwX2x2T2dtay0wOGcwSU16TzhWTDlqTDVlcFVMYkM2WXVaTGdjaGFKVjdSZk9pYlVPTTZieTJLdEtXNTZtQzR3WFo3MHpJNG9iYW5aZEtTLTBYWG9uOVZYSzdnVWVtQXROMmZib2c5U25qUFRaSUtyX0VhXzRUWTk1cE5jMElxaWJPTDAxdXdZWjdRbjRQczViX1pRYzlKYmpqbVdWNmFNWGVBUXZqUEdzUjh6cGhJQkthQTBEeTlPWVVzRzZVSU9saS1NMWFKTzM4NWRnV05OUFhrcHh1U0xnSFFwd3hVYmh2VFM0?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:37:00.000Z",
-      "source": {
-        "name": "اليوم السابع",
-        "url": "https://www.youm7.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "youm7.com"
-    },
-    {
-      "title": "فخامة الرئيس السيسى: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 - اليوم السابع",
-      "description": "فخامة الرئيس السيسى: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 اليوم السابع",
-      "content": "فخامة الرئيس السيسى: نستهدف رفع مساهمة الطاقة المتجددة إلى 50% بحلول 2030 اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNWFVZeXNXUEtTOVZEdFNSbHJvM0lKVF83bFRYSTNQVE51elBac2Y0ZzNCUTBhTzY5UDFOeDRQTWlUSlV1Y1BLQ2w3aWZQeS1iekJmQ195amt4LVRtSmgybDdzT1pIVkgzeG5UNkFfdHpOY3JWamVNWGxWODhkSFo0SG0xazJzdlhURlZNOC03c1NqTU1FNWl2T2FBczVqUGdUOW9HNnFqTDVRYnlNcWVkSUxfb2NlV210eGM4OVVPejJGU3I4VjZid1hNeGNmSGFCYnpCczVfRUJOMUx6SlE5ckxzdWpCR0NjX3cwSXlaQjgtYjBhRGpwbTVhM0tpTnd0ckE0TEFUQzl1ZlBwRWdjU1RRNGFDd0JMYWFHRVdsY0p1bWVoQVpsWFNHWXdsRm1UTDZkdGRXYnM2blZaamdrTDhhTWEyUC1zcWYtVF82SzdiOW1obU14aWY5NUl3d2lRNGcyaG56RFltcXVuWjkzU2Z5MGFHa0h6YXc3R1k1dXE3VzBvZExnLWRQVld4dk5zQ0NwcVpWc3U2RU4yR0plSDdYTUo1YVFkcG5OaWVJTVVoZHJrMVB6cnhXeGVycWpLeHNSQm52VjlPV1pxVHRRQ000TnhzNEVtNVJRNHo2c01BaFprM2M1MUlKNnB3NDZJLXfSAewDQVVfeXFMTi1kUHc0Umk1QmJuSW9WcVcyNmxwYWZESTAtTUMwdm5icXJBVnIwZmxZWWtvSFk3d040OGVUdnhpdU9yU2ozejBCZjN1a3BxRktEQjV2LWFDZFZaajJoLW92YWkySXplT1JZN01EelNDckxvMzNHYmJXTnJGeXZNQmJtdmVsTDlFTV9zV1RrdDZQV2tKUlVLWUstbWtxRnYzalFCLXlsenpTMHd6cU9iVlBBbkgzSTYyX21ySTRWUGk2eU9xV0NFdHd6M2UwRTl2SnBkenZZMkRELTJFSDkzVm1jTV9sbFZjbEVJQjVpYVdGZE9xRVYzODVZS2VxNkI4MUJydU5kVk4xNzdQVTZxcGk3VFRXUGdtNHptR21YQTVzaWtnUnFQZFVqekVMRDRIamtMTmE3QTJ2Tkd4UlZoMHBRM3pfSF9NWEFzWGRGWFBObzk4M3diNTZnZW1tSkhYTnd2MWFuaG9yUktHSHlVQ0pDdEU1VU5JLUFZRVBxcWVhN0JWdWNIeHVtLTZrVjcxUGI1LTRuM3pCdGpVUG5OQ1dpX3lZeEVmRW8ybm9jTnpsR3BoeVNGZ2FMWVRIeXY2MlExdFdZWTVod3A5dlhrUmxQZjBNOHd0MmpObnB4bFdNWElLM2k3bVlQT2Nj?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:33:00.000Z",
-      "source": {
-        "name": "اليوم السابع",
-        "url": "https://www.youm7.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "youm7.com"
-    },
-    {
-      "title": "الرئيس السيسي: مصر تستهدف التحول إلى مركز إقليمي متكامل للطاقة وتعزيز الربط الكهربائي مع دول المنطقة - بوابة الأهرام",
-      "description": "الرئيس السيسي: مصر تستهدف التحول إلى مركز إقليمي متكامل للطاقة وتعزيز الربط الكهربائي مع دول المنطقة بوابة الأهرام",
-      "content": "الرئيس السيسي: مصر تستهدف التحول إلى مركز إقليمي متكامل للطاقة وتعزيز الربط الكهربائي مع دول المنطقة بوابة الأهرام",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJellyWGVjUHYtUEhXRmpTNU5GOUpQYjlQVWNMc24zN08zYmg5UFhKbDVDVTlvUkxncEFDV0dGWk5jdkZ4RXRfMmRBQUR1MWZOTm9SdGNn?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:32:00.000Z",
-      "source": {
-        "name": "بوابة الأهرام",
-        "url": "https://gate.ahram.org.eg"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "gate.ahram.org.eg"
-    },
-    {
-      "title": "الجزائر وتونس تؤكدان إرادتهما لتعزيز التعاون في مجال الطاقة والطاقات المتجددة - DZ54",
-      "description": "الجزائر وتونس تؤكدان إرادتهما لتعزيز التعاون في مجال الطاقة والطاقات المتجددة DZ54",
-      "content": "الجزائر وتونس تؤكدان إرادتهما لتعزيز التعاون في مجال الطاقة والطاقات المتجددة DZ54",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZkdZM0pLUTktWkVtcVZIdXZhQ2hyVEU0QnhTNEFsa3pQaEVpSGdzQ2lySWNKZ2lVQmdER3gtVzVMNzlaTS1yRnM4Sk5aQ3Z0cG1HNUszRXgwdWc1bkNJbngybC1FQ1VmR1U2SlNIbzFDYzdYeHJiSWxwM1V1TTRicC1MU1ZiYmk4UnpuR2xSRjdvTWJWUWtkZ2xmZ2hjVGNkZndndVl4clY4ZXBPcHJYZEs5QVhXWVJoZFpiWWczem0xSTdCLWxWZDFtTi0yV3dwTmI1N0FrbHh4ZGpiUEhkbXdzVDFxTVFiT3BmSkVldHJ1M3VnMG1CTmxOM1ptZHVCMzREZ1FQV21ENmMzZkpJZnhXVm9yVG5TTmx6a2RYcTVvZ1lMNk16ZFpIRllPNHNucWdQdW9tRTdaaGJ6dXc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:31:49.000Z",
-      "source": {
-        "name": "DZ54",
-        "url": "https://www.dz54.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "هيئة الثروة المعدنية والصناعات التعدينية تعلن نتائج الدفعة الثانية من الطرح بنظام القطاعات المفتوحة للبحث عن الذهب والخامات التعدينية - جريدة باور نيوز الاخبارية",
-      "description": "هيئة الثروة المعدنية والصناعات التعدينية تعلن نتائج الدفعة الثانية من الطرح بنظام القطاعات المفتوحة للبحث عن الذهب والخامات التعدينية جريدة باور نيوز الاخبارية",
-      "content": "هيئة الثروة المعدنية والصناعات التعدينية تعلن نتائج الدفعة الثانية من الطرح بنظام القطاعات المفتوحة للبحث عن الذهب والخامات التعدينية جريدة باور نيوز الاخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5zelBqbE5FaWVTMUUxVEpWam5UVW83c2JYMTFZN1JRc3VlYWx4eXhobnlHaWVZbDh6YWNoYmstb3NoMU9o?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:28:37.000Z",
-      "source": {
-        "name": "جريدة باور نيوز الاخبارية",
-        "url": "https://powernews.cc"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "powernews.cc"
-    },
-    {
-      "title": "تركيا وأمن الطاقة العالمي.. أردوغان يدعو لتأمين الممرات ويعرض خطط الاستثمار - تركيا عاجل",
-      "description": "تركيا وأمن الطاقة العالمي.. أردوغان يدعو لتأمين الممرات ويعرض خطط الاستثمار تركيا عاجل",
-      "content": "تركيا وأمن الطاقة العالمي.. أردوغان يدعو لتأمين الممرات ويعرض خطط الاستثمار تركيا عاجل",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQjR0dmRBMGxrWVhJTnVxbHNreERURFJBaHROdUZ2eXRjWkhsdEtyM0UxRGMyYTZNT1VpcFpPNXFPZVFNVnE0X2Q0NEdZRzJZZjVpZGExYjU0cThMeURneWp3RDdLeWdFSGhEMzVDQ2w4ZUZONUVCMWRqbFBLUGRjM1NQZmdYX3RFWFdOSW5ieTV3TDQ0R1FzdmxBdE1RcWZIMHMwVXhPWG0tT0lOWHJ1UjVUazFqeC0zYWVsbTRndkZvbmZLVmdUZ2ZRWkFmRjI1VTd2UjNTT0ZOeHJTTmVTa18wVUNQQ0x3NUVjOEZmX21LZTh3eWk0VkUxamhaSHlBUGd0alhkZFF1OFVlSWxOM2NUQlV6U3hjeFFfdXdLYnJqNk0tY3Q2TUtOQXRuUWdsSVB0UGc2aF9xWkpUU1E?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:26:48.000Z",
-      "source": {
-        "name": "تركيا عاجل",
-        "url": "https://turkey-breaking.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "turkey"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": ""
-    },
-    {
-      "title": "الزيدي يبحث مع \"شيفرون وإكسون موبيل\" تطوير الحقول وزيادة إنتاج النفط - شفق نيوز",
-      "description": "الزيدي يبحث مع \"شيفرون وإكسون موبيل\" تطوير الحقول وزيادة إنتاج النفط شفق نيوز",
-      "content": "الزيدي يبحث مع \"شيفرون وإكسون موبيل\" تطوير الحقول وزيادة إنتاج النفط شفق نيوز",
-      "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQSURZUEJzWnlMTllXX2c5clBKc0NtNkRwZ3hiS3I0Zmcwc1RWVk1Bdzg2eXFuMG1HZkhaMk5JLVA4RDRrX2xQT2ZqTnM5T2lTWXVGNWt1cFJXTEZOcWxPYzRQazdLZjgtbFpwRTlTUFp6cWVfc0prQmZqRFE1RmhSZWVtWHRQaS1ncXZ1azUwUlZad19UQzJYRlpTTnY4TnJhck9qLUUycmZZdWlubU8tTlA4dHAtaGE4b0dJZnh4V1U1Y1VhMFpkNkl0YmpjS0NtcWFlZFFQRkVLWjJzdnRjek5ZNFpoUG1MQkkxYXh5VHZsUS1KTG9oNFIyMmxkb1p5QmZBeWp1N1h5bWxZV2ljQkk0Z1pqTXBTcmx5XzludkhMN3FMWVZlOWlQMVQtdEp6NUwydTJEczl5WlBFTjlLOFg1T2RWcnZndVhmalFjM1RlYzNnVzZqSjNjbWZrMmpEMXl5VGxPQm5aSkJjTnMyc1Q1NC1kRl9uZXZnOGZ0YTFkTjhHNnA2V3RzcUM1WWViVlBzMktZTFdfblRNVlRxcmNUSkNjOEtwbXVzRmZ4UC05bDBFQVpyQ1JfZW1SejNuVG1jdUhQaURwUk82MEtjcV9md1Z6NG9tRHlGVGhUc2hFUTFBWHBMOXRVdGRnNFZTTy03SzNXSjZORXlWZUZBRHo0VjRUdU0wOGlON0QzVEc2Q0FST3RvSUFzUHoxQTJYQ3l3UUY0NUNURmVvalpoN09lUHVjYW5yM29WNkxZVVBuSGU3TThrbmtqZGp0aVRxT0RhVi1paXVaN1pZMnpldm9QMVZqMWNyYXFHOGR3cTE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:24:25.000Z",
-      "source": {
-        "name": "شفق نيوز",
-        "url": "https://shafaq.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "shafaq.com"
-    },
-    {
-      "title": "Algérie-Tunisie : un projet d’une centrale électrique de 1 400 MW au menu des discussions - Algerie Eco",
-      "description": "Algérie-Tunisie : un projet d’une centrale électrique de 1 400 MW au menu des discussions Algerie Eco",
-      "content": "Algérie-Tunisie : un projet d’une centrale électrique de 1 400 MW au menu des discussions Algerie Eco",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa0dNMVl2ZndyalpOdWtBbWhsekJ6dlNuWGY4R25YbVZrTlcyR3VuQWZqZWxEMWVka0dxZndtSVFITFloUmFybGFHLXMyemx1VTVEUWRzVEdERXpJeks0VlJ0QVZOWkpOeGtYTGo2dFlNbkgzY2U1b1pGMkpxckJHeFBmcHhBbElxdHNqajJZWVJEMDF6eFk5c0hVYzdZY2k2SU8tQ0hrakNmRXA0VHVBcm9Mc19wamlmcXdFbUZsNA?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:24:09.000Z",
-      "source": {
-        "name": "Algerie Eco",
-        "url": "https://algerie-eco.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": "algerie-eco.com"
-    },
-    {
-      "title": "موريتانيا.. تحذيرات من خطورة سوء استخدام الكهرباء خلال فصل الخريف - mithak.com",
-      "description": "موريتانيا.. تحذيرات من خطورة سوء استخدام الكهرباء خلال فصل الخريف mithak.com",
-      "content": "موريتانيا.. تحذيرات من خطورة سوء استخدام الكهرباء خلال فصل الخريف mithak.com",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZHJmSllpdGtDT3NtZjJKMGo0d0l5REpCMFFZVGs4RTNXc2JiNmJDV0trbVRBMG9rNHgzaHhZV1UxVDdaVzc0TGRxSVE5bU5hRGJIM1VycUI1ZXNyXzY2T2Zobk5lamZTdVpEV0N3Z3hwdWotODlPV2JzT3hDRkg1bWY0MUMwSEdDSVc3UmU0dVgwWS0xQnQ5eVZBRWNfXzJoaEtDYzJiU2JROXh5SnpPUWtMbDUxMXRoMldrR2RfcFloVXN2b0ctSXItakVIcFRUZGVzTFBkWTFBdVgwdDRwd0lLbjBpQXg5anhlUW1QLVlqYWZFTmFrbnh3blBGQ2dxd1BHdmFGZVNpV2czTzh4VHRkZnYzNmY0elpuM190bFVmTEpDVk0yRkpQeUV3NklQSFo4TmJFdDhpVnJXOHc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:17:24.000Z",
-      "source": {
-        "name": "mithak.com",
-        "url": "https://mithak.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "mauritania"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "Masdar signs PPA on 400MW floating solar plant in Malaysia - Asset Publishing and Research",
-      "description": "Masdar signs PPA on 400MW floating solar plant in Malaysia Asset Publishing and Research",
-      "content": "Masdar signs PPA on 400MW floating solar plant in Malaysia Asset Publishing and Research",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjA4a1JCT0JxN3N6QUV5VWRFUnVqX2NHc3A5YXhuZzF3WFlmUHNIUVRaUzNYMklMQU14R2RXSFRha1hJbmxXY1VMRDhVU1haRng2UjhMQUU2RWFqamcxcFR3d2xhSVk1WDI3b2tXWkFrcGtIMW5DbVpTLUxacWotdjNFend5STR0SndkVktuZDRqaHBCNDRzVUJYalE4UQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:12:45.000Z",
-      "source": {
-        "name": "Asset Publishing and Research",
-        "url": "https://www.theasset.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "UAE"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "الجزائر وتونس: مشاريع طاقوية جديدة لتعزيز الربط الكهربائي - الموعد اليومي",
-      "description": "الجزائر وتونس: مشاريع طاقوية جديدة لتعزيز الربط الكهربائي الموعد اليومي",
-      "content": "الجزائر وتونس: مشاريع طاقوية جديدة لتعزيز الربط الكهربائي الموعد اليومي",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOWG5mYUd4WkhQMXVsRElHT2hFWjludEE0c091OHhvQ3ZtYXc3QTExUVR3Ul9RalVfUUhQU01kbWszQVc2em5TNzFIRVJnUU80WVdaaG01cGJSQ2VnekNEc29ONUw4N3p4alZPRDBfR0g0cDZpZFZPR2dWU01MSnR5VFRjdGRta211N3BhcHJxb2FTYUNQTFEwQU5hTHVPNlJTRmItMmZTa1BPZ0ROZ3FFcjctYi1XdHlKLWF2SEY4RUxZV2NDU01yY21PaTBkNGtkbkpfeWVhWERjbHBFZHRHVXhjMFlEOXB1bGhQTmxaX1hqLVRWNUdaQm1DZ3AwMDBfT0ZQZ3YtSzNQZHF1ZUV3b2pwdDExRy1INWNkcDFVbFJ3U2pFblE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:09:06.000Z",
-      "source": {
-        "name": "الموعد اليومي",
-        "url": "https://elmaouid.dz"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "Electricity Barter with Turkey Extended Through December and January - BM.GE",
-      "description": "Electricity Barter with Turkey Extended Through December and January BM.GE",
-      "content": "Electricity Barter with Turkey Extended Through December and January BM.GE",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkZDNm1VV1FTSUw0YUJaczd3d3dXSGtJb3FpaWtzOU5icVJ3NkxuVEZudlBXMzBLcVplcm1iWkxQa0FlWUZoQTZFUTlPdjk4X1l3bEtsOGJJNUhqc0RtOHpQX01neDRESC1GM2UwRFlUOGxmZ1VLSzdHakp0U1ktYmQ3dkt6ZUxmOV9iMFowLXRWVEhG?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:07:21.000Z",
-      "source": {
-        "name": "BM.GE",
-        "url": "https://bm.ge"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "turkey"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "ترامب لقادة العشرين: ارتفاع أسعار الطاقة «ثمن زهيد» لمنع «نووي إيران» - صحيفة الخليج",
-      "description": "ترامب لقادة العشرين: ارتفاع أسعار الطاقة «ثمن زهيد» لمنع «نووي إيران» صحيفة الخليج",
-      "content": "ترامب لقادة العشرين: ارتفاع أسعار الطاقة «ثمن زهيد» لمنع «نووي إيران» صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxORW5LckNfSzZNOURCVjhUZElJWFNsTl82SFV4NnVNWUhfMU9PRG5iWkgtem9LdktGWkN2dzdJVnEtSnNNMTZDWlVRWk85TDFlaGRxR1JiY3NueVgtNjNmMzQ2UmNrSXlvaXJnSTJxS0EtZm9kYkdQejh0N1FmQm5iTG9hYVRSQUZhbXNUa1lDV1VjT05kdElGTVd1c05zaFVsa1JDZ2tuNU5KVV91cUxRY0oyandmbjNPbjBqNDd2WTN5SjNuM0V4bWItQlFZLW82WXR0SFNpTG91ckZsY0trR2hpS2tvbEI4MUUtU01FdHY0U2k2cWRlSlRGdm9GM3BNZVFKY0VHU2Y3S1VnSUVubjV2amFQYUJ6V3lNeTJ2RHdYb0MybzFPN0hLaURpZDkzeG5LcWFxd29DRGtmMUVPS0NVbERCZDhySHBqUllPbjM1enZrS29OaUY2cWdCOTJGZVRmTkxlNlFNTjM1S3ZRTTZDSXJ2Vkxfc3ZTVHp0T0JjZVFUcm9va01aUERPcUZRTVJ3RXdjcjRydnMwV0ZZdWM4SzNGUEJPUWpGTGNXN3lqcnNYTUM1eWw1QW9aR2lfUF9UR1BfQVY5RzZYREJqeElFdnJYNHVLWm9LNFFfOEM3anN6OE0wbWZFcVMwWV82SVlhVlBfbEdZcnJaU3NCLWZtVXRvSktzS25Ldk5tMUFwekZ5bWFsQnNhLWxZdFE3UXVXV0xXTmhHc2h4Y1c0TjdVT0ZaZzF2QXg2c2VnSjB2Nmt3WnVtNFZCcmNWVG1FanpiRk1xSlN5VWpGOVNCckRNSWNQai1GM3BORHdxNnduYzRyVTRNc1gzUFN2dw?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:04:11.000Z",
-      "source": {
-        "name": "صحيفة الخليج",
-        "url": "https://www.alkhaleej.ae"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "alkhaleej.ae"
-    },
-    {
-      "title": "تونس-الجزائر: نحو إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط على التراب التونسي - Tunisien.tn",
-      "description": "تونس-الجزائر: نحو إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط على التراب التونسي Tunisien.tn",
-      "content": "تونس-الجزائر: نحو إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط على التراب التونسي Tunisien.tn",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxONW5uNHVqRFF0SXJ6bm9TQlUxQXNydHdnMm02S1FMM2xpUEpYRXNWTkEwNk5BdmMxZU1pQTQxUkhGMUdTME1PTW11SnZVQ001U3dTY1h1MTdnNzFZQkp3cFhQRjJhUXJFTkVKM3pfYkszVVZOTldYMHBkc2dwNUNwTnRvWV9MR1BxeHdLeE1BNmZic0JiOENTdFZ0OWRGX2RfMFFhcE5XUWVXT3V0UWFmWHRydDNrU1poVWFrYjdXemNDdXZKQnV3U1RUbmw4YmJtbmRHeFhWTmpwb0R5VGE1bjMyRUV4TmFyMkU4NUh5QkJPSUFWSWptRm9pU3lxa3g4MFlqcTJqclJYUUJQdW1CbExmeFNRcHRRR29sMHpuVXU2dl9zSGFxUVpsZlUyM0tpXy1JRS1fcXdBdWg2UDZxZDBlOU5lcC1hTkdmbWlrMG5qYi05aFFwNVVraGhaTGFE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:03:48.000Z",
-      "source": {
-        "name": "Tunisien.tn",
-        "url": "https://tunisien.tn"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "محلل اقتصادي: التوترات الجيوسياسية المحرك الرئيسي لأسعار النفط.. وهدوء متوقع خلال 2027 - المصري اليوم",
-      "description": "محلل اقتصادي: التوترات الجيوسياسية المحرك الرئيسي لأسعار النفط.. وهدوء متوقع خلال 2027 المصري اليوم",
-      "content": "محلل اقتصادي: التوترات الجيوسياسية المحرك الرئيسي لأسعار النفط.. وهدوء متوقع خلال 2027 المصري اليوم",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZN0FMR2tnZzM4RFFVYmhSTTlKdmtFYTNCWXBYZVJGaGY4Ql9IT3NVWnJuLXgxNEpkTkQ5ZFRGYTdmRGMzaThDVDZBRXlFdXJhNU9fTlZta01wZmQxRkVV?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T17:02:00.000Z",
-      "source": {
-        "name": "المصري اليوم",
-        "url": "https://www.almasryalyoum.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "almasryalyoum.com"
-    },
-    {
-      "title": "نقص الغاز يهدد الصناعة في إيران مع ارتفاع الطلب على تدفئة المنازل - بوابة الشروق",
-      "description": "نقص الغاز يهدد الصناعة في إيران مع ارتفاع الطلب على تدفئة المنازل بوابة الشروق",
-      "content": "نقص الغاز يهدد الصناعة في إيران مع ارتفاع الطلب على تدفئة المنازل بوابة الشروق",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnNrQ2JBRVg5SUM0dGxOanViU0YwWThseWgtUGxBc3FCTkFBMkp3OG1ueWlXbzNwcWpLS0dLNGpURnJsdUFIX0ZmV0FmeV9ZVVREeFdPMFRYVHhReXN0YnRrMDFLWWRZS2dnUzV0UHpJMlNaVFR4Y0ZUTHl1ZS1ndlZaaWtPOGtmUF83UUsyc09QeXNUS3VGNl93Mll4S29aYlVvNW5BWQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:59:23.000Z",
-      "source": {
-        "name": "بوابة الشروق",
-        "url": "https://www.shorouknews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": ""
-    },
-    {
-      "title": "نقص الغاز في إيران يتسبب بانقطاع الكهرباء عن مدن صناعية لما يصل لـ3 أيام أسبوعياً - https://www.youlyou.com/",
-      "description": "نقص الغاز في إيران يتسبب بانقطاع الكهرباء عن مدن صناعية لما يصل لـ3 أيام أسبوعياً https://www.youlyou.com/",
-      "content": "نقص الغاز في إيران يتسبب بانقطاع الكهرباء عن مدن صناعية لما يصل لـ3 أيام أسبوعياً https://www.youlyou.com/",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxN2RtbGlUMzN1eEVVUGZYa1d5a3VvbWRCbGpPNExIWnlVZHBtZGQyX2dlbFpwVGRkSGN4TmJvazRMZkI2?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:57:28.000Z",
-      "source": {
-        "name": "https://www.youlyou.com/",
-        "url": "https://www.youlyou.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iran"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "المصدر - الجزائر تدرس إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط في تونس - almasdar dz",
-      "description": "المصدر - الجزائر تدرس إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط في تونس almasdar dz",
-      "content": "المصدر - الجزائر تدرس إنجاز محطة لإنتاج الكهرباء بقدرة 1400 ميغاواط في تونس almasdar dz",
-      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOeGoxSW9iTkRLNFktLU81RHFsaE9heUNZcXM0ejBVZGl4bE96aUx6M1cyS3pIT19na3pYbUJEVnVqeUY5WEMtdFNBcG1RSFNhTVhMRVVIdFpnU0cwb05TeUl5S2hJdTN6RGJTeFd1ckRRdTkzd3R3VzBRSzBWMUxIN3RZMm5tbmtqSHJTemU3dVB5WXRwdzRVWTRmZndGck9aRVhJZDJrSlQxdWxORm0wRVFlRVZJTkxoLWthVEFHa0FVTnY3Y0JYTDFYVjBlZHNiZDNKRHJVdkcwTVozMWxmc2F6RmhFUTVQbEI1U1NiODRwczc5TnNvTWh4ckJ3LTFZUzlLT1I4TTBUbHNyMEx0cFJTZHhRYTNtNGVNZlFwSTBZZFRDeGo0VzNJbmpucVFkc2wtMXNfbTBOa05VY2NreWlTMi03OEh1a2gwTG9WZEdya0lhUFZPV1p0V3F4b1FjNWJIYjhidGl5Vm4tenNaMVZFNlp4bnZjYmpDdTRmUGdZQWJqUzlCOXJBT0xSM2ZaMWItcUpycUl0bFpvbkFRLUIxN3B1UWZCX3RTWmxpYTNLdjFvaDhEWXYzb2VuTDJ3T0U0clplQjRRMkwxLTJCMEh3SmMyWWwtNmlhWFFnSDlybzlibTNseXRua3FVbGtuWHc?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:49:55.000Z",
-      "source": {
-        "name": "almasdar dz",
-        "url": "https://almasdar-dz.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "المصري لنقل الكهرباء تُسند مناقصة إنذار مبكر لـ8 محطات بالدلتا إلى «الوطنية للحرائق» - جريدة المال",
-      "description": "المصري لنقل الكهرباء تُسند مناقصة إنذار مبكر لـ8 محطات بالدلتا إلى «الوطنية للحرائق» جريدة المال",
-      "content": "المصري لنقل الكهرباء تُسند مناقصة إنذار مبكر لـ8 محطات بالدلتا إلى «الوطنية للحرائق» جريدة المال",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNVG5XUE5WeWFiWkRsdnBjUG41THVPbGxJSDhrbFJMZ0FhOWdLNnJCSjg4SW1OMXZ2N2VKazlTSGhfRHp4Z1E4S0FIcEkzMFlxcXdUM1NaUW12VXR4aTM3MnMzTk9vc0ZYRHpJWG9GLV84U2dURlJJOHZfM0R1bC1iNlBFbURkLTRhbV91Ym5pTGIyWjBNRFJlaTFMNEVoUF9TdU1QSDAxdnVwRW5manNHMUFfZzFVT0VrYnFmTkpHVDJoc1RGQVI2QjhkVEtuV1JwR0FadGg2MW41cHhDUl9nS091dlY5dHhlV0YwLXN3anRKTWJ1MXlrbURub21aejZ2NGk3anhhRWNqZXdPblZJaEt4ZVBHSEdRRkg0MUFZNXE5VXpxOGN5bE1zZTlEaHAwNGtCZUxhZndsc05Janh0LWxNOFZyZ2xoUS12enJybUJNdkt1bmdMQkRCZmVKQzNzRUtpdk5UZnMyQ0k3bzdQRUJPSWxjamNhQ0JJR1ln?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:49:06.000Z",
-      "source": {
-        "name": "جريدة المال",
-        "url": "https://almalnews.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": "almalnews.com"
-    },
-    {
-      "title": "بنك السودان المركزي يدشّن محفظة لتمويل مشروعات الطاقة الشمسية ومدخلات الإنتاج الزراعي بمشاركة خمسة مصارف - تاق برس",
-      "description": "بنك السودان المركزي يدشّن محفظة لتمويل مشروعات الطاقة الشمسية ومدخلات الإنتاج الزراعي بمشاركة خمسة مصارف تاق برس",
-      "content": "بنك السودان المركزي يدشّن محفظة لتمويل مشروعات الطاقة الشمسية ومدخلات الإنتاج الزراعي بمشاركة خمسة مصارف تاق برس",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNT3FXeUNGMF9QY2JKVU05RUlkb3RlMkI1ZzZJNndKaVV0cG52VjY2MFlnaXdwVnhlVE1seGxuc3BxdU5yV0k0Vm50Wjlha2ZUdWQtWkFzR3ZIVHFWdmF1NGpIRmE4bmEybkNwd0tWeDNoYk9aS0tpYkNKVlcteDN0N0NWOWZGRGROTUZieTZDTW8wdUZQY1NBR1Z4QndUbEdIOWZFUWxCa29LbmFBUGVPMHQxb2xoRjJGVURpX3htd0dCb0k5UGpiWG1CWDFjbElKby1fZUxCSVpmdUpHSVVUMFBQRmhyejZHTTl0ZU5xeFdfQ1lqeENldkJKeUU1YWxxclFiaU11UEx5dFVaQTh4N2F1bC1uanVqV1F6X0VrNjZVSWIwWG1Tc19TQ0pnam9kTTRnS19BTGlvY01fMUJDX1AzSHQyX2VWZmMtMTd5QQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:44:37.000Z",
-      "source": {
-        "name": "تاق برس",
-        "url": "https://www.tagpress.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "sudan"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "قبل صيف 2027.. الجزائر تعلن موقفها من إمدادات الكهرباء إلى تونس - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "description": "قبل صيف 2027.. الجزائر تعلن موقفها من إمدادات الكهرباء إلى تونس الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "content": "قبل صيف 2027.. الجزائر تعلن موقفها من إمدادات الكهرباء إلى تونس الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNY2RJV0JaZTlYbmI0LU43bVhrUGYwRzBsUUxRek1KaTlnZnBNN05ldEc0c2l6clhvWXVqLXpCdFFpUUxlWXhkU2l5MmswYUdnRE1OTk05QTlPcUJNakdtYmZFNFFNQkx5TUtiSUZyTHpTTVpjUHZhMXJMZFJOdVhuT1RsMDYweDV6cEVCLTV0dnR0bWc4Z0JVVFpNVHVpNHdUbUx3cFVBbTVPUDFrV0JEUUNHU2xfTEh2M25yMGpXVjJzNmZNTV9abmZmWjAteXU1QzJ3cDhEcTJYdFdaWTdxTDJQTjF2YUxxaGR3YUdwN0NtSklIOG5FclJxX2VJenZZekJ0Slh6bklJc2xYQ0lOeExhRHFwYUM3WTRpZGVUSm9CSHplZGxvOExZbTM3UTc4b3pSYWNyS3p2M09FQ1h3Mk96enA3LTRhMmpDSQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:42:11.000Z",
-      "source": {
-        "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-        "url": "https://attaqa.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": "attaqa.net"
-    },
-    {
-      "title": "Électricité : Tunis demande à Alger 500 MW de plus pour éviter les délestages de l’été 2027 - Points Chauds Online",
-      "description": "Électricité : Tunis demande à Alger 500 MW de plus pour éviter les délestages de l’été 2027 Points Chauds Online",
-      "content": "Électricité : Tunis demande à Alger 500 MW de plus pour éviter les délestages de l’été 2027 Points Chauds Online",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSFdEdjd4TmE0blhRMzlpd2FBUy1zaG9mREVqSi04NmZXTTZ4RlJ4T2ZaRnRndDZKVzVGbHF5M1pDbXhsUUpUZzNjeTRUandWTUl2UEJ0eWtmb1NGNjludncyb2dTcUV4TzRpWG5vVDZROXZVMjc1V1VLcXNUM3lZR3JTdlBQazVvZmYzXzhwZ2g1V1drX0pzMGZpWkQ4U2RnRzl5M1FDX0JNc2lPSW1TM2JKbnI4UQ?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:42:00.000Z",
-      "source": {
-        "name": "Points Chauds Online",
-        "url": "https://pointschauds.info"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "algeria",
-        "tunisia"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "سدد مقايسة العداد ومستحقات الكهرباء من موبايلك.. خدمة جديدة من القابضة لكهرباء مصر - اخبارك نت",
-      "description": "سدد مقايسة العداد ومستحقات الكهرباء من موبايلك.. خدمة جديدة من القابضة لكهرباء مصر اخبارك نت",
-      "content": "سدد مقايسة العداد ومستحقات الكهرباء من موبايلك.. خدمة جديدة من القابضة لكهرباء مصر اخبارك نت",
-      "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxQY3JlOWhlN1RadVM2bG83bXJiaUl1d1QyUm54VTB3NW1ZZnFuSGdvdlMxSVMza0NIT181dHpOTDVkek1sZkdfUXBzcG45WGRScDhXWW9IbkhHSmJHX2pWRGRMM0YxbHEyNkoxQTFjS09CaTgxcnpWaGRYUE9kTUVJNktOS2lZNm5qTUs1bm5oa09OaGtiSVlqTXFJSU1JNjFZcUsxRHRlY09Hc2k3NHdudnMycnlmMFRMa0d5VUJIdUhEajlUaGFFeGNfOHl3Qk1tWDBfa1AtX2FWTUtzbWdDVE5Gd1hGbWFaX25wUDJSY1dEenM1QTdfaDhqdWVYVTBPZFB6dUU5RjhtSFMwU3NCTS16c3lmN0dMNEhQX0tfNjZscTBaUHR3WVVhNzdkUTRBdHNZUEpraG5QbWxublpPdTMwcE1kZ1RQal85cVRrYndBSnVBTnJUbE5vRzNUNUp4QU5sd1QzMmlxLXlMbUQtOUt1SU45REh6eEhDV3B3bC1OM09UTWJvMEtRQnNvVU8tU19oOU9DTEdTeTk0TmhhNHNFTEpZUGgtbGFQMVdzWmVmR1FTdlNlWWxmaDZNYy1FZkRYNGY1MHpEb3pFUW5xYkdMVnBIT21DWjdzNF84SkhtOGtkSTlocTVhMTFOcEl2SGZOcmFjN2U5bGtQTUpkT2JSYWxGTFZTVTNmS2ZZQ1JGZGZkVHUxX0dXVDAwWmNyanptNWhvLXZBcUVrU2F1eHBFNGdxZFNZTVU3a0dWRnNOaTB3d1NOWnl1NU9UM3B4VHpuTllvMDhWdkdtMVp4OTIzbkpQeWNkUEtocVo5a2ljdU5SamZyQ1JHTVA0am0yX2kxVlpGMmE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:41:19.000Z",
-      "source": {
-        "name": "اخبارك نت",
-        "url": "http://akhbarak.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "egypt"
-      ],
-      "topic": "power",
-      "preferredSite": ""
-    },
-    {
-      "title": "رئيس هيئة الربط الكهربائي الخليجي لـ أرقام: 4 مليارات دولار استثمارات خلال السنوات العشر المقبلة - Argaam",
-      "description": "رئيس هيئة الربط الكهربائي الخليجي لـ أرقام: 4 مليارات دولار استثمارات خلال السنوات العشر المقبلة Argaam",
-      "content": "رئيس هيئة الربط الكهربائي الخليجي لـ أرقام: 4 مليارات دولار استثمارات خلال السنوات العشر المقبلة Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BbVhIVzkwR2tTVm00a1pVTVM3Sm9TWHROd1ltSWdtcmZaLXZaZzhBVHFITGxWVWk0aDQtUW9leWlGdjd4bUJxSmc1X1ZXUVV5VkhoY2VSQ3dLMnFoYWkxc0RWc29sSTV4RkE?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:39:00.000Z",
-      "source": {
-        "name": "Argaam",
-        "url": "https://www.argaam.com"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "mena"
-      ],
-      "topic": "power",
-      "preferredSite": "argaam.com"
-    },
-    {
-      "title": "Zaidi touts 10M bpd oil target in talks with ExxonMobil, Chevron ahead of contract signings - Rudaw",
-      "description": "Zaidi touts 10M bpd oil target in talks with ExxonMobil, Chevron ahead of contract signings Rudaw",
-      "content": "Zaidi touts 10M bpd oil target in talks with ExxonMobil, Chevron ahead of contract signings Rudaw",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzJhbFJMV3dNYVNQY3paeTZpUUotTE8xdVNMT0lqdXZSM0dnYnh4SVZSSDg2RFUzcVozeXpDamlreUhpZ3ZfR2xFS0U2bGxzbkZ0aXFKbUZzRXU2Z3VaQ0F5aHdGdlBaTmQxTm1KZ1ZyS2gyVXJ3cnpLTjgwYnB5bjhUc0NQWXY0eXZXcUVnckNiOGNkbG9TamNlSGJSZzlUbW45SVBldTgxTGstdGxsQlVfMWNQUHI1NmpUclR2MGhNc00tanFaVUR6d04yRlZ1dWliNmsyWjFES3FOSlladlVn?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:33:47.000Z",
-      "source": {
-        "name": "Rudaw",
-        "url": "https://www.rudaw.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "iraq"
-      ],
-      "topic": "oil-gas",
-      "preferredSite": "rudaw.net"
-    },
-    {
-      "title": "السعودية تدرس زيادة سعة تخزين الكهرباء بالبطاريات فوق 42 غيغاواط ساعة - العربية",
-      "description": "السعودية تدرس زيادة سعة تخزين الكهرباء بالبطاريات فوق 42 غيغاواط ساعة العربية",
-      "content": "السعودية تدرس زيادة سعة تخزين الكهرباء بالبطاريات فوق 42 غيغاواط ساعة العربية",
-      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPanFHem1ucXdJTXo0dmxZQU9Bak5PeGpDajV3TlduOTlrYW9TSVNXRUVtR1g3NkliVE9WcGd5bG5RNTRkQWNMSmluRWJOdUw4Q01PV2FFc3NiRFZXbGlTbEdtZkxUZlFrTmRWaDhRSnFXOU53ckoyRDVYc21CYngyNzhNZV9JTjhyOG4xUDkycTAxYnkwejhUbkZ3OVk1NExfR3A2cWFTTVNIQ1MtMWlBUjJsLXZRMnRwT0haeTB5R0V4RXMzSHo5ZzVmV2NhMnNuREdrMnUwaEdYQ2VGMnVJSkVuQWtpMklCNjF5azBxYnhyX25jdk00MVVOMF9MbS1lYUpuWktwTnNETkk4eDZJcGljb19wMDFlWUdDc0ZCTlpxbjdidDJnb3pVckJFTjkwaHJjUmZUQ1Qtekp0XzljY1luSWs1S0JRT0plT2pvRTh1alJreGx6WVBHT2pmLTktc2VKaktLRmJHRS0tMmRfS0NsRHVZX1FhQ21DZjVMX0hkWFdsU0JiWlc5dmZLWUZWNUpuZUNLZGdGNGRwMjdMajVId3FyZTlGcy1SbGFjdjFfenRFdjFKNHU4ZGFnd2ZOOHR2dzZCWTdhRlRJWGxHX0VqQzdHdEpya3pTYTlmSkI1YWxxdVZUQ1I2N0RrVFlyYkxPXzBYZkI3cEhRS2hiNXlvdkUtOHNQeWRDbzFoSG9ScnlDdjhVbXFKbzMyMmhqUWhOcDFNUXk0U3lsVDlHS09xRGxKMU0?oc=5",
-      "image": "",
-      "publishedAt": "2026-12-15T16:33:00.000Z",
-      "source": {
-        "name": "العربية",
-        "url": "https://www.alarabiya.net"
-      },
-      "provider": "Scheduled Google News index",
-      "regions": [
-        "saudi arabia"
-      ],
-      "topic": "power",
-      "preferredSite": "alarabiya.net"
     }
   ]
 }
